@@ -1,0 +1,31 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "冰弹飞行",
+  "layers": [
+    {
+      "id": "ice-bolt-flight",
+      "type": "vfxgen",
+      "name": "冰弹飞行",
+      "visible": true,
+      "presetId": "vfxgen/ice-bolt-flight",
+      "options": {
+        "palette": "ice-bolt-flight",
+        "seed": 1
+      }
+    }
+  ],
+  "activeId": "ice-bolt-flight",
+  "canvas": {
+    "w": 32,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 32,
+    "h": 16
+  },
+  "savedAt": "2026-12-11T06:12:48.309Z"
+}

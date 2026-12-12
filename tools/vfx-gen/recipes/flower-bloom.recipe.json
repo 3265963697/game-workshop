@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fx": "fx/plant/flower-bloom.js",
+  "opts": {
+    "seed": 12,
+    "height": 1,
+    "petals": 6,
+    "sway": 1
+  },
+  "render": { "fps": 30, "seed": 12, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 6, "maxLightPct": 1, "minEdgePx": 3, "maxColors": 24 }
+}

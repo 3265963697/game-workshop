@@ -1,0 +1,489 @@
+{
+ "id": "windscar2026",
+ "name": "逐风 · 挥剑",
+ "frames": [
+  {
+   "path": "assets/windscar2026/000.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/001.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/002.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/003.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/004.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/005.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/006.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/007.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/008.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/009.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/010.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/011.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/012.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/013.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/014.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/015.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/016.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/017.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/018.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/019.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/020.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/021.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/022.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/023.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/024.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/025.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/026.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/027.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/028.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/029.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/030.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  },
+  {
+   "path": "assets/windscar2026/031.png",
+   "w": 244,
+   "h": 244,
+   "duration": 40
+  }
+ ],
+ "count": 32,
+ "keys": [
+  {
+   "index": 0,
+   "stick": {
+    "ax": 118,
+    "ay": 119,
+    "bx": 158,
+    "by": 77
+   }
+  },
+  {
+   "index": 1,
+   "stick": {
+    "ax": 118,
+    "ay": 118,
+    "bx": 157,
+    "by": 75
+   }
+  },
+  {
+   "index": 2,
+   "stick": {
+    "ax": 117,
+    "ay": 115,
+    "bx": 153,
+    "by": 69
+   }
+  },
+  {
+   "index": 3,
+   "stick": {
+    "ax": 115,
+    "ay": 111,
+    "bx": 147,
+    "by": 62
+   }
+  },
+  {
+   "index": 4,
+   "stick": {
+    "ax": 111,
+    "ay": 103,
+    "bx": 134,
+    "by": 50
+   }
+  },
+  {
+   "index": 5,
+   "stick": {
+    "ax": 103,
+    "ay": 94,
+    "bx": 112,
+    "by": 36
+   }
+  },
+  {
+   "index": 6,
+   "stick": {
+    "ax": 93,
+    "ay": 85,
+    "bx": 88,
+    "by": 27
+   }
+  },
+  {
+   "index": 7,
+   "stick": {
+    "ax": 80,
+    "ay": 78,
+    "bx": 60,
+    "by": 24
+   }
+  },
+  {
+   "index": 8,
+   "stick": {
+    "ax": 66,
+    "ay": 73,
+    "bx": 31,
+    "by": 27
+   }
+  },
+  {
+   "index": 9,
+   "stick": {
+    "ax": 58,
+    "ay": 71,
+    "bx": 15,
+    "by": 32
+   }
+  },
+  {
+   "index": 10,
+   "stick": {
+    "ax": 56,
+    "ay": 72,
+    "bx": 11,
+    "by": 35
+   }
+  },
+  {
+   "index": 11,
+   "stick": {
+    "ax": 55,
+    "ay": 72,
+    "bx": 9,
+    "by": 37
+   }
+  },
+  {
+   "index": 12,
+   "stick": {
+    "ax": 62,
+    "ay": 70,
+    "bx": 18,
+    "by": 32
+   }
+  },
+  {
+   "index": 13,
+   "stick": {
+    "ax": 77,
+    "ay": 67,
+    "bx": 38,
+    "by": 24
+   }
+  },
+  {
+   "index": 14,
+   "stick": {
+    "ax": 101,
+    "ay": 67,
+    "bx": 81,
+    "by": 13
+   }
+  },
+  {
+   "index": 15,
+   "stick": {
+    "ax": 132,
+    "ay": 72,
+    "bx": 144,
+    "by": 15
+   }
+  },
+  {
+   "index": 16,
+   "stick": {
+    "ax": 161,
+    "ay": 91,
+    "bx": 207,
+    "by": 56
+   }
+  },
+  {
+   "index": 17,
+   "stick": {
+    "ax": 179,
+    "ay": 128,
+    "bx": 237,
+    "by": 131
+   }
+  },
+  {
+   "index": 18,
+   "stick": {
+    "ax": 175,
+    "ay": 156,
+    "bx": 227,
+    "by": 182
+   }
+  },
+  {
+   "index": 19,
+   "stick": {
+    "ax": 169,
+    "ay": 164,
+    "bx": 216,
+    "by": 198
+   }
+  },
+  {
+   "index": 20,
+   "stick": {
+    "ax": 164,
+    "ay": 168,
+    "bx": 209,
+    "by": 205
+   }
+  },
+  {
+   "index": 21,
+   "stick": {
+    "ax": 163,
+    "ay": 169,
+    "bx": 207,
+    "by": 206
+   }
+  },
+  {
+   "index": 22,
+   "stick": {
+    "ax": 162,
+    "ay": 169,
+    "bx": 206,
+    "by": 207
+   }
+  },
+  {
+   "index": 23,
+   "stick": {
+    "ax": 160,
+    "ay": 167,
+    "bx": 206,
+    "by": 203
+   }
+  },
+  {
+   "index": 24,
+   "stick": {
+    "ax": 157,
+    "ay": 163,
+    "bx": 206,
+    "by": 194
+   }
+  },
+  {
+   "index": 25,
+   "stick": {
+    "ax": 154,
+    "ay": 157,
+    "bx": 206,
+    "by": 183
+   }
+  },
+  {
+   "index": 26,
+   "stick": {
+    "ax": 147,
+    "ay": 150,
+    "bx": 203,
+    "by": 166
+   }
+  },
+  {
+   "index": 27,
+   "stick": {
+    "ax": 137,
+    "ay": 141,
+    "bx": 195,
+    "by": 144
+   }
+  },
+  {
+   "index": 28,
+   "stick": {
+    "ax": 129,
+    "ay": 133,
+    "bx": 186,
+    "by": 122
+   }
+  },
+  {
+   "index": 29,
+   "stick": {
+    "ax": 123,
+    "ay": 126,
+    "bx": 175,
+    "by": 101
+   }
+  },
+  {
+   "index": 30,
+   "stick": {
+    "ax": 120,
+    "ay": 122,
+    "bx": 166,
+    "by": 86
+   }
+  },
+  {
+   "index": 31,
+   "stick": {
+    "ax": 119,
+    "ay": 120,
+    "bx": 161,
+    "by": 80
+   }
+  }
+ ]
+}

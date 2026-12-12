@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>像素方块转场 · 游戏工坊</title>
+<style>
+  :root{color-scheme:dark;color:#f1e8d9;background:#12111a;font:15px system-ui,"Microsoft YaHei",sans-serif}
+  *{box-sizing:border-box}body{margin:0}
+  main{max-width:714px;margin:auto;padding:32px 28px}
+  header{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
+  h1{font-size:clamp(26px,5vw,38px);margin:2px 0 0;letter-spacing:.04em}
+  .kicker,.size{color:#e7b584;font-size:12px;letter-spacing:.13em}
+  .screen{border:1px solid #474252;padding:8px;background:#201e2b}
+  canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#15141d;image-rendering:pixelated}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 16px}
+  .steps div{background:#1e1c2a;color:#c0b5af;border:1px solid #312e40;padding:8px 12px;display:flex;justify-content:space-between;gap:8px;font-size:13px}
+  .steps .on{color:#ffe3ba;border-color:#b27d58;background:#33273a}
+  .steps span{font:12px ui-monospace,monospace;align-self:center}
+  .controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  button{font:inherit;border:1px solid #ab805d;background:#f1ba80;color:#2b211b;padding:8px 14px;border-radius:4px;cursor:pointer;font-weight:650}
+  button.secondary{background:#2f2537;color:#f4dfc3}
+  button:disabled{opacity:.45;cursor:default}
+  #status{margin:2px 0 2px auto;color:#c7b9cc;font-size:13px}
+  p.note{margin:13px 0 0;font-size:13px;color:#aaa1b4}
+  @media(max-width:580px){main{padding:22px 14px}.size{display:none}.steps div{display:block;padding:8px}.steps span{display:block;margin-top:4px}#status{width:100%;margin:5px 0}}
+</style>
+<main>
+  <header><div><div class="kicker">游戏工坊 / 全屏转场</div><h1>像素方块转场</h1></div><div class="size">320 × 180 · 10 PX</div></header>
+  <div class="screen"><canvas id="screen" width="320" height="180" aria-label="转场预览画面"></canvas></div>
+  <div class="steps"><div id="cover">四周向内<span>300 ms</span></div><div id="hold">全屏遮挡<span>等就绪信号</span></div><div id="reveal">中心向外<span>300 ms</span></div></div>
+  <div class="controls"><button id="start">开始转场</button><button id="ready" class="secondary" disabled>新场景已就绪</button><p id="status" role="status">当前场景：夕照山谷</p></div>
+  <p class="note">盖满后可以一直等。按下「新场景已就绪」才会揭开；两幅地图只用于演示。</p>
+</main>
+<script type="module">
+// Device-pixel grid, with a symmetric overscan when the viewport isn't tile-aligned.
+const inward = (i, count, mid) => mid ? Math.min(i, count - 1 - i) / mid : 1;
+
+export function buildBlockGrid(width, height, tilePx = 10) {
+  if (![width, height, tilePx].every(n => Number.isInteger(n) && n > 0)) {
+    throw new RangeError("Viewport and block size must be positive integers");
+  }
+  const cols = Math.ceil(width / tilePx), rows = Math.ceil(height / tilePx);
+  const midX = Math.floor((cols - 1) / 2), midY = Math.floor((rows - 1) / 2);
+  const rings = Math.min(midX || Infinity, midY || Infinity);
+  const last = Number.isFinite(rings) ? rings : 0;
+  const scores = new Float32Array(cols * rows);
+  for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+    const distance = Math.min(inward(x, cols, midX), inward(y, rows, midY));
+    const ring = Math.floor(distance * last + 1e-9);
+    // Stagger adjacent tiles only within their own ring. Distant tiles still
+    // obey the same outside-to-center order; reveal uses the reverse order.
+    let hash = Math.imul(x + 1, 1597334677) ^ Math.imul(y + 1, 3812015801);
+    hash = Math.imul(hash ^ (hash >>> 16), 2246822519);
+    const shuffle = ((hash ^ (hash >>> 13)) >>> 0) / 4294967296;
+    scores[y * cols + x] = (ring + 0.12 + 0.76 * shuffle) / (last + 1);
+  }
+  return { width, height, tilePx, cols, rows, scores,
+    left: -Math.floor((cols * tilePx - width) / 2), top: -Math.floor((rows * tilePx - height) / 2) };
+}
+
+// Neighboring filled tiles can be drawn as one span without changing their pixels.
+export function paintBlockMask(grid, amount, rect) {
+  if (amount <= 0) return;
+  const { width, height, tilePx, cols, rows, scores, left, top } = grid;
+  if (amount >= 1) { rect(0, 0, width, height); return; }
+  for (let y = 0; y < rows; y++) {
+    let start = -1;
+    for (let x = 0; x <= cols; x++) {
+      if (x < cols && scores[y * cols + x] <= amount) {
+        if (start < 0) start = x;
+      } else if (start >= 0) {
+        rect(left + start * tilePx, top + y * tilePx, (x - start) * tilePx, tilePx);
+        start = -1;
+      }
+    }
+  }
+}
+
+export function createBlockTransition({
+  tilePx = 10, color = "#15141d", phaseMs = 300, onCovered, onRevealed,
+} = {}) {
+  if (!Number.isInteger(tilePx) || tilePx < 1 || !Number.isFinite(phaseMs) || phaseMs <= 0
+      || !/^#[a-f\d]{6}$/i.test(color)) throw new RangeError("Invalid opaque block transition settings");
+  let phase = "idle", since = 0, ready = false, grid;
+  const now = () => performance.now();
+  return {
+    get phase() { return phase; },
+    start(time = now()) {
+      if (!Number.isFinite(time) || phase !== "idle") return false;
+      phase = "covering"; since = time; ready = false;
+      return true;
+    },
+    signalReady() {
+      if (phase !== "covering" && phase !== "covered") return false;
+      ready = true;
+      return true;
+    },
+    // Call after drawing the current scene, using the same clock as start().
+    draw(ctx, time = now()) {
+      if (phase === "idle" || !Number.isFinite(time)) return;
+      const { width, height } = ctx.canvas;
+      if (!width || !height) return;
+      let coveredNow = false;
+      if (phase === "covering" && time - since >= phaseMs) {
+        phase = "covered";
+        coveredNow = true;
+      }
+      if (phase === "covered" && ready && !coveredNow) {
+        phase = "revealing"; since = time;
+      }
+      let amount = 1;
+      if (phase === "covering") amount = Math.max(0, (time - since) / phaseMs);
+      if (phase === "revealing") {
+        amount = Math.min(1, 1 - (time - since) / phaseMs);
+        if (amount <= 0) {
+          phase = "idle"; ready = false;
+          onRevealed?.();
+          return;
+        }
+      }
+      if (grid?.width !== width || grid?.height !== height) grid = buildBlockGrid(width, height, tilePx);
+      ctx.save();
+      ctx.resetTransform();
+      ctx.globalAlpha = 1;
+      ctx.globalCompositeOperation = "source-over";
+      ctx.filter = "none";
+      ctx.shadowColor = "transparent";
+      ctx.fillStyle = color;
+      paintBlockMask(grid, amount, (x, y, w, h) => ctx.fillRect(x, y, w, h));
+      ctx.restore();
+      if (coveredNow) onCovered?.();
+    },
+  };
+}
+
+
+const canvas = document.querySelector("#screen"), ctx = canvas.getContext("2d");
+const get = (id) => document.getElementById(id);
+const themes = [
+  ["夕照山谷","#ca785e","#dfa07a","#f6ca83","#876078","#9b685c","#523c54","#392f45","#d58f6d","#f2b785","#272731"],
+  ["月下湖岸","#252e51","#344b68","#c4e0da","#394567","#456477","#293a54","#263442","#415f70","#85b0af","#1c283b"],
+];
+let scene = 0, pending = 1;
+const shape = (g, c, points) => {
+  // Scan convert at the 160×90 scene grid so the silhouettes stay pixel-sharp.
+  g.fillStyle = c;
+  const top=Math.min(...points.map(([,y])=>y)), bottom=Math.max(...points.map(([,y])=>y));
+  for (let y=top; y<bottom; y++) {
+    const hits=[];
+    for (let i=0,j=points.length-1;i<points.length;j=i++) {
+      const [a,b]=points[j],[x,yy]=points[i],scan=y+.5;
+      if ((b>scan)!==(yy>scan)) hits.push(a+(x-a)*(scan-b)/(yy-b));
+    }
+    hits.sort((a,b)=>a-b);
+    for(let i=0;i+1<hits.length;i+=2) {
+      const left=Math.ceil(hits[i]-.5),right=Math.ceil(hits[i+1]-.5);
+      g.fillRect(left,y,right-left,1);
+    }
+  }
+};
+function sceneArt(key) {
+  const [label,sky,glow,sun,far,middle,near,earth,water,foam,deep]=themes[key];
+  const c=document.createElement("canvas");c.width=160;c.height=90;
+  const g=c.getContext("2d");
+  const rect=(x,y,w,h,color)=>{g.fillStyle=color;g.fillRect(x,y,w,h)};
+  rect(0,0,160,90,sky);rect(0,key?36:26,160,24,glow);
+  const sx=key?121:38,sy=key?20:29,r=key?8:13;
+  shape(g,sun,[[sx-r,sy-4],[sx-4,sy-r],[sx+4,sy-r],[sx+r,sy-4],[sx+r,sy+4],[sx+4,sy+r],[sx-4,sy+r],[sx-r,sy+4]]);
+  if(key) shape(g,sky,[[125,10],[133,10],[135,29],[128,28],[123,22],[123,15]]);
+  const ridges=key ?
+    [[0,44],[15,38],[31,28],[40,26],[61,43],[74,33],[88,39],[102,31],[123,43],[143,33],[160,45]] :
+    [[0,45],[16,37],[31,45],[53,34],[73,22],[86,33],[104,50],[126,43],[142,31],[160,46]];
+  shape(g,far,[...ridges,[160,67],[0,67]]);
+  for(const [x,y,w] of key?[[14,14,2],[53,17,1],[68,12,2],[96,20,1],[140,12,2]]:[[47,10,9],[65,14,19],[104,21,13],[134,12,8]]) rect(x,y,w,1,key?sun:glow);
+  shape(g,middle,[[0,56],[21,47],[35,51],[51,45],[61,47],[77,40],[95,53],[107,50],[118,46],[135,50],[160,43],[160,70],[0,70]]);
+  shape(g,near,[[0,52],[23,57],[37,53],[53,61],[64,61],[73,63],[86,62],[107,55],[126,59],[143,53],[160,49],[160,90],[0,90]]);
+  shape(g,water,[[71,62],[91,62],[87,65],[99,69],[123,74],[122,85],[148,90],[48,90],[67,84],[63,77],[81,72],[70,66]]);
+  for (const [x,y,w] of [[76,65,9],[82,70,12],[75,75,7],[90,76,19],[70,81,15],[103,82,10],[72,87,25],[115,88,11]]) rect(x,y,w,1,foam);
+  shape(g,earth,[[0,72],[15,74],[29,69],[42,73],[57,78],[63,90],[0,90]]);
+  shape(g,earth,[[160,70],[148,67],[137,73],[131,80],[132,90],[160,90]]);
+  function tree(x,y,h) {
+    rect(x,y-h,1,h+3,deep);
+    for(let j=0;j<3;j++) {
+      const a=y-h+4+j*4,w=2+j*2+Math.floor(h/9);
+      shape(g,deep,[[x,a-5],[x+w,a+3],[x+1,a+2],[x-w,a+3]]);
+    }
+  }
+  for(const [x,y,h] of [[9,78,26],[21,80,16],[33,77,12],[146,79,20],[155,78,28]]) tree(x,y,h);
+  for(const [x,y,w] of [[0,87,17],[23,86,8],[41,86,12],[140,84,20],[136,88,26]]) rect(x,y,w,1,deep);
+  return c;
+}
+const scenes=[sceneArt(0),sceneArt(1)];
+const transition=createBlockTransition({
+  onCovered() {
+    scene=pending;
+    get("ready").disabled=false;
+    get("status").textContent="遮挡中，等待新场景就绪";
+  },
+  onRevealed() {
+    get("start").disabled=false;
+    get("status").textContent="当前场景："+themes[scene][0];
+  },
+});
+const draw=(time)=>{
+  ctx.imageSmoothingEnabled=false;
+  ctx.drawImage(scenes[scene],0,0,320,180);
+  transition.draw(ctx,time);
+  for(const [id,phase] of [["cover","covering"],["hold","covered"],["reveal","revealing"]])
+    get(id).classList.toggle("on",transition.phase===phase);
+  requestAnimationFrame(draw);
+};
+get("start").onclick=()=>{
+  if(transition.start()) {
+    pending=1-scene;get("start").disabled=true;
+    get("status").textContent="正在盖住旧场景";
+  }
+};
+get("ready").onclick=()=>{
+  if(transition.signalReady()) {
+    get("ready").disabled=true;get("status").textContent="正在揭开新场景";
+  }
+};
+requestAnimationFrame(draw);
+</script>
+</html>

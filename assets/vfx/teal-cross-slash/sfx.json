@@ -1,0 +1,93 @@
+{
+ "file": "sfx.wav",
+ "durationMs": 800,
+ "sampleRate": 44100,
+ "channels": 2,
+ "material": "steel",
+ "element": "none",
+ "source": "hybrid-foley",
+ "profile": "slash",
+ "designNote": "第一刀轻掠，留一拍空隙；反挑更重，交点白闪时叠一声短促的金属脆响。",
+ "clips": {
+  "blade-sweep": "sfx-blade-sweep.wav",
+  "blade-return": "sfx-blade-return.wav",
+  "blade-hit": "sfx-blade-hit.wav"
+ },
+ "events": [
+  {
+   "timeMs": 0,
+   "soundId": "blade-sweep",
+   "gain": 0.69,
+   "pan": -0.46341463414634143,
+   "motion": [
+    {
+     "offsetMs": 0,
+     "pan": -0.014390243902439148,
+     "speed": 582.9486879603198
+    },
+    {
+     "offsetMs": 33,
+     "pan": 0.15939024390243883,
+     "speed": 588.8370585457776
+    },
+    {
+     "offsetMs": 67,
+     "pan": 0.3679268292682927,
+     "speed": 702.6436737622491
+    },
+    {
+     "offsetMs": 100,
+     "pan": 0.5,
+     "speed": 468.5113483367635
+    },
+    {
+     "offsetMs": 133,
+     "pan": 0.5,
+     "speed": 0
+    }
+   ],
+   "clipId": "blade-sweep"
+  },
+  {
+   "timeMs": 233,
+   "soundId": "blade-return",
+   "gain": 0.94,
+   "pan": -0.46341463414634143,
+   "motion": [
+    {
+     "offsetMs": 0,
+     "pan": -0.046341463414634076,
+     "speed": 714.4604851237465
+    },
+    {
+     "offsetMs": 34,
+     "pan": 0.19512195121951215,
+     "speed": 700.4514560036729
+    },
+    {
+     "offsetMs": 67,
+     "pan": 0.5902439024390245,
+     "speed": 1339.1255483223956
+    },
+    {
+     "offsetMs": 100,
+     "pan": 0.7439024390243902,
+     "speed": 582.147078938635
+    },
+    {
+     "offsetMs": 134,
+     "pan": 0.7439024390243902,
+     "speed": 0
+    }
+   ],
+   "clipId": "blade-return"
+  },
+  {
+   "timeMs": 300,
+   "soundId": "blade-hit",
+   "gain": 0.85,
+   "pan": 0.2195121951219512,
+   "clipId": "blade-hit"
+  }
+ ]
+}

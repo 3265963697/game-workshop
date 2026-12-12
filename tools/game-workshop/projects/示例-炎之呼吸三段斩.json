@@ -1,0 +1,18 @@
+{
+  "app": "meowa-vfx-local",
+  "version": 2,
+  "name": "示例-炎之呼吸三段斩",
+  "layers": [
+    {
+      "id": "flame-breath-triple-slash",
+      "type": "vfxgen",
+      "name": "炎之呼吸 · 三段斩",
+      "visible": true,
+      "presetId": "vfxgen/flame-breath-triple-slash",
+      "options": { "palette": "flame-breath", "seed": 19, "intensity": 1, "embers": 1 }
+    }
+  ],
+  "activeId": "flame-breath-triple-slash",
+  "canvas": { "w": 288, "h": 208, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 288, "h": 208 }
+}

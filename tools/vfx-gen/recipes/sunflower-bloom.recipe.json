@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "fx": "fx/plant/sunflower-bloom.js",
+  "opts": { "seed": 47, "height": 1, "sway": 1, "pollen": 1 },
+  "render": { "fps": 30, "seed": 47, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 19, "maxLightPct": 1, "minEdgePx": 3, "maxColors": 22 }
+}

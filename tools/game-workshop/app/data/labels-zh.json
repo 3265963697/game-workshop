@@ -1,0 +1,22 @@
+{
+  "_note": "官方词条未覆盖的参数名与色板名补译。口径：官方优先，缺失由本地补译，可逐条否决。",
+  "afterimage:pixel": "像素对齐",
+  "trail:dissolveMs": "结束消散时长（毫秒）",
+  "trail:lengthPx": "拖尾长度（像素）",
+  "trail:palette": "主配色",
+  "trail:seed": "随机种子",
+  "trail:subdivisions": "轨迹细分",
+
+  "_note_palette": "27 组色阶中，官方给了 17 个中文名（fx.paletteName.*），以下 11 个为本地补译。",
+  "palette:ember": "余烬",
+  "palette:lava": "熔岩",
+  "palette:dust": "尘土",
+  "palette:stone": "岩石",
+  "palette:leaf": "翠叶",
+  "palette:wood": "原木",
+  "palette:metal": "金属",
+  "palette:bone": "骸骨",
+  "palette:matrix": "矩阵",
+  "palette:candy": "糖果",
+  "palette:night": "夜色"
+}

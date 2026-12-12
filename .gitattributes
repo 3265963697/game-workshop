@@ -1,0 +1,2 @@
+# Preserve the GBK-encoded Windows launcher byte for byte.
+*.bat -text whitespace=cr-at-eol

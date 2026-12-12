@@ -1,0 +1,18 @@
+{
+  "app": "meowa-vfx-local",
+  "version": 2,
+  "name": "示例-霹雳一闪",
+  "layers": [
+    {
+      "id": "thunder-breath-first-form",
+      "type": "vfxgen",
+      "name": "雷之呼吸 · 霹雳一闪",
+      "visible": true,
+      "presetId": "vfxgen/thunder-breath-first-form",
+      "options": { "palette": "electric-gold", "seed": 43, "chargeFrames": 10, "reach": 154, "intensity": 1 }
+    }
+  ],
+  "activeId": "thunder-breath-first-form",
+  "canvas": { "w": 256, "h": 144, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 256, "h": 144 }
+}

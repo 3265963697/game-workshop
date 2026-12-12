@@ -1,0 +1,188 @@
+{
+ "id": "amxhbyaclfbs",
+ "name": "赤狐短扑",
+ "frames": [
+  {
+   "path": "assets/amxhbyaclfbs/000.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/001.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/002.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/003.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/004.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/005.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/006.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/007.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/008.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/009.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/010.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/011.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/012.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/013.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/014.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/015.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/016.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/017.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/018.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/019.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/020.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/021.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/022.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/023.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/024.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/025.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/026.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/027.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/028.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxhbyaclfbs/029.png",
+   "w": 128,
+   "h": 96,
+   "duration": 40
+  }
+ ],
+ "count": 30,
+ "savedAt": "2026-12-10T09:03:47.711Z"
+}

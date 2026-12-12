@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "extends": "./z-dragon-slash.recipe.json",
+  "vars": {
+    "variantSeed": 23,
+    "palette": [
+      "#061023",
+      "#0b244e",
+      "#153673",
+      "#225499",
+      "#2676bb",
+      "#379cda",
+      "#67cbf7",
+      "#b2edff",
+      "#ffffff",
+      "#71e4dc",
+      "#d6fff8"
+    ]
+  },
+  "opts": {
+    "palette": "{{palette}}",
+    "soundElement": "ice"
+  },
+  "render": {
+    "seed": "{{variantSeed}}",
+    "bg": "sky"
+  }
+}

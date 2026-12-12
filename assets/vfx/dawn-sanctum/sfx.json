@@ -1,0 +1,124 @@
+{
+ "file": "sfx.wav",
+ "durationMs": 2400,
+ "sampleRate": 44100,
+ "channels": 2,
+ "material": "steel",
+ "element": "holy",
+ "source": "hybrid-foley",
+ "profile": "holy",
+ "clips": {
+  "radiant-chime": "sfx-radiant-chime.wav",
+  "ice-crack": "sfx-ice-crack.wav",
+  "blade-dive": "sfx-blade-dive.wav",
+  "verdict-impact": "sfx-verdict-impact.wav",
+  "ground-hit": "sfx-ground-hit.wav",
+  "blade-return": "sfx-blade-return.wav",
+  "radiant-chime-2": "sfx-radiant-chime-2.wav",
+  "shear-chips": "sfx-shear-chips.wav"
+ },
+ "events": [
+  {
+   "timeMs": 0,
+   "soundId": "radiant-chime",
+   "gain": 0.54,
+   "pan": 0,
+   "clipId": "radiant-chime"
+  },
+  {
+   "timeMs": 400,
+   "soundId": "ice-crack",
+   "gain": 0.3,
+   "pan": 0,
+   "clipId": "ice-crack"
+  },
+  {
+   "timeMs": 667,
+   "soundId": "blade-dive",
+   "gain": 0.93,
+   "pan": 0,
+   "motion": [
+    {
+     "offsetMs": 0,
+     "pan": 0,
+     "speed": 23.299089753076316
+    },
+    {
+     "offsetMs": 33,
+     "pan": 0,
+     "speed": 23.53443409401648
+    },
+    {
+     "offsetMs": 66,
+     "pan": 0,
+     "speed": 129.39276982400696
+    },
+    {
+     "offsetMs": 100,
+     "pan": 0,
+     "speed": 295.1447451229536
+    },
+    {
+     "offsetMs": 133,
+     "pan": 0,
+     "speed": 536.7081736075677
+    },
+    {
+     "offsetMs": 166,
+     "pan": 0,
+     "speed": 821.468944191289
+    },
+    {
+     "offsetMs": 200,
+     "pan": 0,
+     "speed": 1120.5481190930113
+    },
+    {
+     "offsetMs": 233,
+     "pan": 0,
+     "speed": 0
+    }
+   ],
+   "clipId": "blade-dive"
+  },
+  {
+   "timeMs": 867,
+   "soundId": "verdict-impact",
+   "gain": 1.14,
+   "pan": 0,
+   "strength": 1,
+   "debris": 0.25,
+   "clipId": "verdict-impact"
+  },
+  {
+   "timeMs": 900,
+   "soundId": "ground-hit",
+   "gain": 0.48,
+   "pan": 0,
+   "strength": 0.6,
+   "debris": 0.15,
+   "clipId": "ground-hit"
+  },
+  {
+   "timeMs": 1000,
+   "soundId": "blade-return",
+   "gain": 0.45,
+   "pan": 0,
+   "clipId": "blade-return"
+  },
+  {
+   "timeMs": 1167,
+   "soundId": "radiant-chime",
+   "gain": 0.74,
+   "pan": 0,
+   "clipId": "radiant-chime-2"
+  },
+  {
+   "timeMs": 1800,
+   "soundId": "shear-chips",
+   "gain": 0.27,
+   "pan": 0,
+   "clipId": "shear-chips"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "炎之呼吸-伍之型-炎虎-关键帧版",
+  "layers": [
+    {
+      "id": "flame-breath-flame-tiger-keyframe",
+      "type": "vfxgen",
+      "name": "炎之呼吸 · 伍之型 炎虎（关键帧版）",
+      "visible": true,
+      "presetId": "vfxgen/flame-breath-flame-tiger-keyframe",
+      "options": { "palette": "flame-tiger-keyframe", "seed": 52, "intensity": 1, "embers": 1 }
+    }
+  ],
+  "activeId": "flame-breath-flame-tiger-keyframe",
+  "canvas": { "w": 384, "h": 216, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 384, "h": 216 }
+}

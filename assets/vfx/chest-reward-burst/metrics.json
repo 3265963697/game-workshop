@@ -1,0 +1,70 @@
+{
+ "effect": "宝箱开启奖励喷发",
+ "size": [
+  64,
+  64
+ ],
+ "origin": [
+  32,
+  64
+ ],
+ "fps": 50,
+ "frames": 26,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 384,
+  "h": 320
+ },
+ "columns": 6,
+ "rows": 5,
+ "peakFrame": 5,
+ "peakInk": 2.66,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 2,
+ "nearEmptyFrames": 8,
+ "deadTailFrames": 6,
+ "bleed": false,
+ "bounds": {
+  "x": -13,
+  "y": -42,
+  "width": 27,
+  "height": 41
+ },
+ "firstLastInk": [
+  0.17,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 5,
+   "maxLightPct": 0,
+   "minEdgePx": 1,
+   "maxColors": 7
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 2.6611,
+    "frame": 5
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 1,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 6,
+    "frame": 5
+   }
+  }
+ },
+ "warnings": [
+  "2 帧完全空白（首尾空帧在播放时会闪一下）",
+  "峰值墨量仅 2.66%，主体过小",
+  "尾段 6 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

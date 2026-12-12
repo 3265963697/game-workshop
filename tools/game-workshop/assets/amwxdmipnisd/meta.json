@@ -1,0 +1,80 @@
+{
+ "id": "amwxdmipnisd",
+ "name": "000",
+ "frames": [
+  {
+   "path": "assets/amwxdmipnisd/000.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/001.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/002.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/003.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/004.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/005.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/006.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/007.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/008.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/009.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/010.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdmipnisd/011.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  }
+ ],
+ "count": 12,
+ "savedAt": "2026-11-26T09:55:14.394Z"
+}

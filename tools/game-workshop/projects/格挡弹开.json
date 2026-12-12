@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "app": "game-workshop-local",
+  "name": "格挡弹开",
+  "savedAt": "2026-12-11T03:59:46.8525598Z",
+  "activeId": "shield-deflect",
+  "base": {
+    "h": 40,
+    "w": 40
+  },
+  "canvas": {
+    "h": 40,
+    "w": 40,
+    "auto": true,
+    "oy": 0,
+    "ox": 0
+  },
+  "layers": [
+    {
+      "id": "shield-deflect",
+      "type": "vfxgen",
+      "name": "格挡弹开",
+      "presetId": "vfxgen/shield-deflect",
+      "visible": true,
+      "options": {
+        "seed": 1,
+        "palette": "shield-deflect",
+        "shieldAngle": 0
+      }
+    }
+  ]
+}

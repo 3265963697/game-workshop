@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "fx": "fx/thunder/thunder-breath-first-form.js",
+  "opts": { "seed": 43, "chargeFrames": 10, "reach": 154, "intensity": 1 },
+  "render": { "fps": 30, "seed": 43, "gif": true, "bg": "ground" },
+  "budget": { "maxInkPct": 18, "maxLightPct": 13, "minEdgePx": 3, "maxColors": 640 }
+}

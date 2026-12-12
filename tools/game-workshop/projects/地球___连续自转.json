@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "地球 · 连续自转",
+  "layers": [
+    {
+      "id": "earth-rotation",
+      "type": "vfxgen",
+      "name": "地球 · 连续自转",
+      "visible": true,
+      "presetId": "vfxgen/earth-rotation",
+      "options": { "palette": "earth-rotation", "seed": 1, "startLongitude": 110, "latitude": -9, "tilt": -14, "atmosphere": 1 }
+    }
+  ],
+  "activeId": "earth-rotation",
+  "canvas": { "w": 168, "h": 168, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 168, "h": 168 },
+  "savedAt": "2026-12-11T09:01:34.485Z"
+}

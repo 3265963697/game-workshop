@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fx": "fx/water/water-breath-water-wheel.js",
+  "opts": {
+    "seed": 28,
+    "palette": ["#10214a", "#163978", "#2059a6", "#1b84c7", "#2caeeb", "#66d5fa", "#a1edff", "#e2faff", "#fbffff"],
+    "width": 1,
+    "travel": 1,
+    "spray": 1
+  },
+  "render": { "fps": 30, "seed": 28, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 18, "maxLightPct": 1, "minEdgePx": 3, "maxColors": 180 }
+}

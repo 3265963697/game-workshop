@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "侧视向右，低位蓄电后以明亮刃光迅速横穿。中尾段的雷电起伏收尖，细支电从主干分出并卷向两侧，落点爆发后余电逐渐断开。透明纯特效，单次播放，适用于叠加角色动作。",
+  "assets": [
+    {
+      "id": "thunder-breath-first-form",
+      "role": "蓄势、向右突进、落点与余电的像素特效",
+      "path": "tools/vfx-gen/fx/thunder/thunder-breath-first-form.js",
+      "status": "verified",
+      "technical": {
+        "dimensions": "256x144",
+        "alpha": true,
+        "anchor": [57, 109],
+        "frames": 33,
+        "fps": 30,
+        "loop": false,
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "procedurally authored",
+        "creator": "游戏工坊 / Codex",
+        "created_at": "2026-12-04",
+        "license": "游戏工坊项目本地原创制作。第三方参考仅用于记录演出来源。",
+        "reference": [
+          "https://kimetsu.com/anime/risshihen/story/?story=12",
+          "https://kimetsu.com/anime/risshihen/story/?story=17",
+          "https://tamashiiweb.com/special/demon_slayer/proplica/zenitsu/"
+        ]
+      },
+      "verification": { "native_scale_reviewed": true, "technical_checks_passed": true }
+    },
+    {
+      "id": "thunder-breath-first-form-sfx",
+      "role": "蓄电、划过与雷击的同步音效",
+      "path": "sfx.wav",
+      "status": "verified",
+      "technical": { "sample_rate": 44100, "channels": 2, "format": "PCM WAV", "duration_ms": 1100 },
+      "source": {
+        "kind": "procedurally authored",
+        "creator": "游戏工坊 / Codex",
+        "created_at": "2026-12-04",
+        "license": "游戏工坊项目本地原创合成。"
+      },
+      "verification": { "technical_checks_passed": true }
+    }
+  ]
+}

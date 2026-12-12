@@ -1,0 +1,230 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "赤狐短扑_MiniMaxM4",
+  "layers": [
+    {
+      "id": "Cmxhdz4tt9g",
+      "type": "image",
+      "name": "赤狐短扑_MiniMaxM4",
+      "visible": true,
+      "assetId": "amxhdwut7dxm",
+      "srcFrames": [
+        {
+          "path": "assets/amxhdwut7dxm/000.png",
+          "url": "/assets/amxhdwut7dxm/000.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/001.png",
+          "url": "/assets/amxhdwut7dxm/001.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/002.png",
+          "url": "/assets/amxhdwut7dxm/002.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/003.png",
+          "url": "/assets/amxhdwut7dxm/003.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/004.png",
+          "url": "/assets/amxhdwut7dxm/004.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/005.png",
+          "url": "/assets/amxhdwut7dxm/005.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/006.png",
+          "url": "/assets/amxhdwut7dxm/006.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/007.png",
+          "url": "/assets/amxhdwut7dxm/007.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/008.png",
+          "url": "/assets/amxhdwut7dxm/008.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/009.png",
+          "url": "/assets/amxhdwut7dxm/009.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/010.png",
+          "url": "/assets/amxhdwut7dxm/010.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/011.png",
+          "url": "/assets/amxhdwut7dxm/011.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/012.png",
+          "url": "/assets/amxhdwut7dxm/012.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/013.png",
+          "url": "/assets/amxhdwut7dxm/013.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/014.png",
+          "url": "/assets/amxhdwut7dxm/014.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/015.png",
+          "url": "/assets/amxhdwut7dxm/015.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/016.png",
+          "url": "/assets/amxhdwut7dxm/016.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/017.png",
+          "url": "/assets/amxhdwut7dxm/017.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/018.png",
+          "url": "/assets/amxhdwut7dxm/018.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/019.png",
+          "url": "/assets/amxhdwut7dxm/019.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/020.png",
+          "url": "/assets/amxhdwut7dxm/020.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/021.png",
+          "url": "/assets/amxhdwut7dxm/021.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/022.png",
+          "url": "/assets/amxhdwut7dxm/022.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/023.png",
+          "url": "/assets/amxhdwut7dxm/023.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/024.png",
+          "url": "/assets/amxhdwut7dxm/024.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/025.png",
+          "url": "/assets/amxhdwut7dxm/025.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/026.png",
+          "url": "/assets/amxhdwut7dxm/026.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/027.png",
+          "url": "/assets/amxhdwut7dxm/027.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/028.png",
+          "url": "/assets/amxhdwut7dxm/028.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhdwut7dxm/029.png",
+          "url": "/assets/amxhdwut7dxm/029.png",
+          "w": 128,
+          "h": 96,
+          "duration": 40
+        }
+      ]
+    }
+  ],
+  "activeId": "Cmxhdz4tt9g",
+  "canvas": null,
+  "base": null,
+  "savedAt": "2026-12-10T10:00:26.417Z"
+}

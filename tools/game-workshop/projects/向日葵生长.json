@@ -1,0 +1,18 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "向日葵生长",
+  "layers": [
+    {
+      "id": "sunflower-bloom",
+      "type": "vfxgen",
+      "name": "向日葵 · 从种子到盛开",
+      "visible": true,
+      "presetId": "vfxgen/sunflower-bloom",
+      "options": { "palette": "sunflower-bloom", "seed": 47, "height": 1, "sway": 1, "pollen": 1 }
+    }
+  ],
+  "activeId": "sunflower-bloom",
+  "canvas": { "w": 144, "h": 144, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 144, "h": 144 }
+}

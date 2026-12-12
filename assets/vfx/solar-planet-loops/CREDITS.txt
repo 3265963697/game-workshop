@@ -1,0 +1,15 @@
+Planet and Saturn ring textures: Solar System Scope Textures.
+https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+Original files at https://www.solarsystemscope.com/textures/download/ :
+2k_mercury.jpg, 2k_venus_atmosphere.jpg, 2k_mars.jpg, 2k_jupiter.jpg,
+2k_saturn.jpg, 2k_saturn_ring_alpha.png, 2k_uranus.jpg, 2k_neptune.jpg.
+
+Texture edits: wrap-aware resampling; light sharpening for Mercury; color
+balance for Venus and Neptune; faint stylized cloud streaks on Saturn and
+Uranus. Saturn's ring alpha image was reduced to a radial profile.
+Animations: orthographic reprojection, fixed lighting, rim and ring shading,
+and frames sampled at one turn per three seconds for use as game sprites.
+No implication of endorsement by Solar System Scope.

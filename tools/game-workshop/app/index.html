@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>游戏工坊 · 本地版</title>
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/sprite-pixels.css">
+</head>
+<body>
+<div id="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span class="brand-name">游戏工坊</span>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="top-actions">
+      <button class="ghost sprite-entry" id="btn-sprite-pixels" disabled>图片转像素</button>
+      <span class="proj-name" id="projName">未命名工程</span>
+      <button class="ghost history-btn" id="btn-undo" title="撤销（Ctrl / ⌘ + Z）" aria-label="撤销" disabled>↶</button>
+      <button class="ghost history-btn" id="btn-redo" title="重做（Ctrl / ⌘ + Shift + Z）" aria-label="重做" disabled>↷</button>
+      <button class="ghost" id="btn-save" disabled>保存</button>
+      <button class="ghost works-entry" id="btn-works" disabled>我的作品</button>
+      <div class="menu-wrap">
+        <button class="primary" id="btn-export">导出 ▾</button>
+        <div class="dropdown" id="exportMenu" hidden></div>
+      </div>
+    </div>
+  </header>
+  <div class="draft-notice" id="draftNotice" hidden>
+    <span id="draftNoticeText" role="status"></span>
+    <button class="primary" id="draftRestore">恢复</button>
+    <button class="ghost" id="draftDiscard">放弃</button>
+  </div>
+
+  <main class="workspace">
+    <aside class="pane pane-left">
+      <div class="pane-head">
+        <span>图层</span>
+        <button class="mini" id="btn-import">导入图层</button>
+      </div>
+      <div class="layer-list" id="layerList"></div>
+      <div class="pane-foot">
+        <button class="mini wide" id="btn-add-carrier">＋ 导入动画</button>
+      </div>
+    </aside>
+
+    <section class="stage">
+      <div class="stage-toolbar">
+        <div class="menu-wrap">
+          <button class="mini" id="btn-canvas-menu">画布 ▾</button>
+        </div>
+        <button class="mini" id="btn-trim">裁剪空白</button>
+        <button class="mini" id="btn-center">居中裁剪</button>
+        <button class="mini" id="btn-restore-canvas">还原画布</button>
+        <span class="spacer"></span>
+        <button class="mini" id="btn-zoom-out" aria-label="缩小画布">－</button>
+        <span class="zoom-label" id="zoomLabel">800%</span>
+        <button class="mini" id="btn-zoom-in" aria-label="放大画布">＋</button>
+        <button class="mini" id="btn-fit">适配</button>
+      </div>
+
+      <div class="viewport" id="viewport">
+        <div class="stage-wrap" id="stageWrap">
+          <canvas id="stage-canvas"></canvas>
+          <div class="trail-layer" id="trailLayer" hidden>
+            <div class="stick-line" id="stickLine"></div>
+            <div class="stick-dot a" id="dotA">A</div>
+            <div class="stick-dot b" id="dotB">B</div>
+          </div>
+        </div>
+        <div class="stage-empty" id="stageEmpty">
+          <p>还没有图层</p>
+          <div class="row-btns">
+            <button class="primary" id="btn-new-fx">新建特效</button>
+            <button class="ghost" id="btn-import-2">导入动画</button>
+          </div>
+          <p class="tiny">选中一个图层，就能给它加残影、图层特效或发光。</p>
+        </div>
+      </div>
+
+      <div class="stage-foot">
+        <div class="bg-swatches" id="bgSwatches"></div>
+        <span class="size-readout">输出 <b id="outSize">—</b></span>
+      </div>
+    </section>
+
+    <aside class="pane pane-right" id="inspector"></aside>
+  </main>
+
+  <footer class="timeline">
+    <div class="tl-toolbar">
+      <button class="mini on" id="btn-frame-mode">帧</button>
+      <button class="mini" id="btn-track-mode">轨道视图</button>
+      <span class="divider"></span>
+      <button class="mini icon" id="btn-prev" aria-label="上一帧">⏮</button>
+      <button class="mini icon" id="btn-play" aria-label="播放">▶</button>
+      <button class="mini icon" id="btn-next" aria-label="下一帧">⏭</button>
+      <button class="mini on" id="btn-sound" aria-label="预览声音" aria-pressed="true" title="切换预览静音，不影响导出" hidden>静音预览</button>
+      <button class="mini" id="btn-sound-edit" aria-controls="vfx-audio-panel" hidden>编辑音效</button>
+      <audio id="vfx-audio" preload="auto" hidden></audio>
+      <button class="mini" id="btn-onion">洋葱皮</button>
+      <span class="divider"></span>
+      <span class="meter"><b id="frameLabel">01 / 01</b></span>
+      <span class="meter">时长(ms) <b id="frameMsLabel">33</b></span>
+      <span class="meter">FPS <b id="fpsLabel">30</b></span>
+      <span class="divider"></span>
+      <button class="mini" id="btn-ref-frame">设为参考帧</button>
+      <button class="mini" id="btn-select-all">全选</button>
+      <button class="mini" id="btn-dup-frame">复制帧</button>
+      <button class="mini" id="btn-del-frame">删除帧</button>
+      <button class="mini" id="btn-reset-view">回到首帧</button>
+      <span class="spacer"></span>
+      <span class="meter sel" id="selLabel">已选 1 帧</span>
+    </div>
+    <div class="tl-strip" id="strip"></div>
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="dropdown fixed" id="canvasMenu" hidden></div>
+<div class="busy" id="busy" hidden><span class="spin"></span>渲染中…</div>
+
+<dialog class="sprite-dialog" id="spritePixels" aria-labelledby="spriteTitle">
+  <header class="modal-head">
+    <div>
+      <h2 id="spriteTitle">图片转像素</h2>
+      <p>保留原图的造型与配色，生成可调的像素精灵。图片在本地处理。</p>
+    </div>
+    <span class="spacer"></span>
+    <button class="mini" id="spriteClose" aria-label="关闭图片转像素">✕</button>
+  </header>
+  <div class="sprite-layout">
+    <div class="sprite-compare">
+      <section class="sprite-panel" aria-labelledby="spriteSourceTitle">
+        <div class="sprite-panel-head">
+          <h3 id="spriteSourceTitle">原图</h3>
+          <button class="mini" id="spriteUpload" autofocus>选择图片</button>
+          <input type="file" id="spriteFile" accept=".png,.jpg,.jpeg,.webp,.bmp,.avif" hidden>
+        </div>
+        <div class="sprite-preview" id="spriteDrop">
+          <div class="sprite-empty" id="spriteEmpty">
+            <span class="sprite-empty-icon" aria-hidden="true">▧</span>
+            <strong>拖入图片，或粘贴截图</strong>
+            <span>PNG / JPG / WebP / BMP / AVIF</span>
+          </div>
+          <div class="sprite-picture" id="spriteSourceView" data-mode="" hidden>
+            <canvas id="spriteSource" aria-label="原图预览"></canvas>
+            <canvas id="spriteSourceCrop" aria-label="裁剪后的原图预览" hidden></canvas>
+            <div class="sprite-outline" id="spriteOutline" hidden></div>
+          </div>
+        </div>
+        <div class="sprite-panel-foot">
+          <span id="spriteSourceInfo">等待导入</span>
+          <button class="mini" id="spriteCropToggle" aria-pressed="false" disabled>框选裁剪</button>
+          <button class="mini" id="spriteCropReset" hidden>取消裁剪</button>
+        </div>
+        <div class="sprite-crop-values" id="spriteCropValues" hidden aria-label="裁剪范围">
+          <label>X <input id="spriteCropX" type="number" min="0" aria-label="裁剪 X"></label>
+          <label>Y <input id="spriteCropY" type="number" min="0" aria-label="裁剪 Y"></label>
+          <label>宽 <input id="spriteCropW" type="number" min="1" aria-label="裁剪宽度"></label>
+          <label>高 <input id="spriteCropH" type="number" min="1" aria-label="裁剪高度"></label>
+        </div>
+      </section>
+      <section class="sprite-panel" aria-labelledby="spriteOutputTitle">
+        <div class="sprite-panel-head">
+          <h3 id="spriteOutputTitle">像素预览</h3>
+          <button class="mini" id="spriteNative" aria-pressed="false" disabled>1× 原寸</button>
+          <button class="mini" id="spriteGrid" aria-pressed="false" disabled>网格</button>
+        </div>
+        <div class="sprite-preview" id="spriteOutputView">
+          <div class="sprite-empty" id="spriteOutputEmpty">
+            <span class="sprite-empty-icon" aria-hidden="true">▦</span>
+            <strong>像素结果会显示在这里</strong>
+            <span>可查看放大细节与 1× 实际尺寸</span>
+          </div>
+          <div class="sprite-picture sprite-result" id="spriteResult" hidden>
+            <canvas id="spriteOutput" aria-label="像素精灵预览"></canvas>
+            <div class="sprite-grid" id="spriteGridOverlay" hidden></div>
+          </div>
+        </div>
+        <div class="sprite-panel-foot" id="spriteOutputInfo">等待生成</div>
+      </section>
+    </div>
+    <aside class="sprite-options" aria-label="像素转换设置">
+      <fieldset>
+        <legend>像素网格</legend>
+        <div class="sprite-presets">
+          <button class="mini" id="spriteFine" aria-pressed="true">精细 · 68 px / 32 色</button>
+          <button class="mini" id="spriteCoarse" aria-pressed="false">复古 · 46 px / 24 色</button>
+        </div>
+        <div class="sprite-fields">
+          <label>宽度 <input id="spriteWidth" type="number" min="1" max="256" placeholder="自动"></label>
+          <label>高度 <input id="spriteHeight" type="number" min="1" max="256" value="68"></label>
+          <label>颜色上限 <input id="spriteColors" type="number" min="2" max="64" value="32"></label>
+        </div>
+        <p class="sprite-note">宽度留空时按原比例计算；尺寸以实际像素为单位。</p>
+        <label class="sprite-row">采样方式
+          <select id="spriteSampling">
+            <option value="detail">细节保留</option>
+            <option value="nearest">中心取样（已放大的像素图）</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>背景与轮廓</legend>
+        <label class="sprite-row">背景
+          <select id="spriteBg">
+            <option value="auto">识别纯色 / 棋盘格</option>
+            <option value="keep">保留原图背景</option>
+            <option value="color">移除指定颜色</option>
+          </select>
+        </label>
+        <div class="sprite-row" id="spriteMatteRow" hidden>
+          <label for="spriteMatte">背景色</label>
+          <input id="spriteMatte" type="color" value="#ffffff">
+          <button class="mini" id="spritePick" aria-pressed="false">原图取色</button>
+        </div>
+        <label class="sprite-row">去底容差 <input id="spriteTolerance" type="range" min="0" max="96" value="12"><output id="spriteToleranceValue">12</output></label>
+        <label class="sprite-row">轮廓阈值 <input id="spriteAlpha" type="range" min="5" max="95" value="45"><output id="spriteAlphaValue">45%</output></label>
+        <label class="sprite-check"><input id="spriteTrim" type="checkbox" checked> 裁掉四周的透明留白</label>
+      </fieldset>
+      <fieldset>
+        <legend>结果调色板</legend>
+        <div class="sprite-swatches" id="spritePalette"></div>
+        <p class="sprite-note" id="spritePaletteHint">生成后可点色块替换颜色。</p>
+        <button class="mini" id="spritePaletteReset" hidden>还原调色板</button>
+      </fieldset>
+    </aside>
+  </div>
+  <footer class="sprite-footer">
+    <span id="spriteStatus" role="status">如果是对比截图，请先框选一个角色并留少量背景。</span>
+    <div class="sprite-actions">
+      <button class="ghost" id="spriteAdd" disabled>加入工坊图层</button>
+      <button class="primary" id="spriteDownload" disabled>导出 PNG</button>
+    </div>
+  </footer>
+</dialog>
+
+<!-- 预设选择 -->
+<div class="modal-mask" id="pickerMask" role="dialog" aria-modal="true" aria-labelledby="pickerTitle" hidden>
+  <div class="modal wide">
+    <div class="modal-head">
+      <span class="modal-title" id="pickerTitle">添加特效</span>
+      <span class="modal-sub" id="pickerCount"></span>
+      <span class="spacer"></span>
+      <input class="search" id="pickerSearch" placeholder="搜索：暗影之火 / 爆炸 / fire">
+      <span class="hover-tip" id="pickerHoverTip" hidden>悬停卡片看动画</span>
+      <button class="mini" id="pickerClose" aria-label="关闭特效选择">✕</button>
+    </div>
+    <div class="picker-sources" role="group" aria-label="特效来源">
+      <button class="mini" id="pickerFactory" aria-pressed="true">工坊特效</button>
+      <button class="mini" id="pickerPersonal" aria-pressed="false">我存的预设</button>
+      <button class="mini" id="pickerRemoved" aria-pressed="false" hidden>已删除原创</button>
+      <button class="mini picker-item-action remove" id="pickerClearRemoved" hidden>清空回收区</button>
+      <a class="mini audio-download" id="pickerAudioReview" href="/audio-review.html" target="_blank" rel="noopener" hidden>音效试听</a>
+      <button class="mini original-category-tools" id="pickerCreateCategory" aria-describedby="pickerHint" hidden>＋ 添加分类</button>
+      <button class="mini" id="pickerAddToCategory" hidden>＋ 添加特效到分类</button>
+      <button class="mini" id="pickerRetryCategories" hidden>重试分类</button>
+    </div>
+    <div class="picker-hint" id="pickerHint" role="status"></div>
+    <div class="carrier-bar" id="pickerCarrier">
+      <button class="carrier-add" id="pickerCarrierAdd" title="上传动画">＋</button>
+      <div class="carrier-info">
+        <div class="carrier-name">效果加到<b id="pickerCarrierName"></b></div>
+        <div class="carrier-sub" id="pickerCarrierSub">从画布选择一个图层，或上传动画。</div>
+      </div>
+      <div class="carrier-acts">
+        <button class="mini" id="pickerCarrierPick">从画布选择</button>
+        <button class="mini" id="pickerCarrierUpload">上传</button>
+      </div>
+      <div class="carrier-list" id="pickerCarrierList" hidden></div>
+    </div>
+    <div class="modal-body">
+      <div class="picker-side" id="pickerSide" role="group" aria-label="特效分类"></div>
+      <div class="picker-groups" id="pickerGroups"></div>
+      <div class="picker-preview" id="pickerPreview"></div>
+    </div>
+  </div>
+</div>
+
+<dialog class="modal compact-modal original-category-dialog" id="originalCategoryDialog" aria-labelledby="originalCategoryTitle">
+  <form id="originalCategoryForm">
+    <div class="modal-head"><h2 class="modal-title" id="originalCategoryTitle"></h2></div>
+    <div class="original-category-fields" id="originalCategoryFields"></div>
+    <div class="original-category-footer">
+      <span class="preset-error" id="originalCategoryError" role="alert"></span>
+      <button class="ghost" id="originalCategoryCancel" type="button">取消</button>
+      <button class="primary" id="originalCategorySubmit" type="submit"></button>
+    </div>
+  </form>
+</dialog>
+
+<div class="modal-mask" id="savePresetMask" role="dialog" aria-modal="true" aria-labelledby="savePresetTitle" hidden>
+  <div class="modal compact-modal">
+    <div class="modal-head">
+      <span class="modal-title" id="savePresetTitle">存为预设</span>
+      <span class="spacer"></span>
+      <button class="mini" id="savePresetClose" aria-label="关闭预设保存">✕</button>
+    </div>
+    <form class="modal-body col" id="savePresetForm">
+      <p class="hint" id="savePresetHint"></p>
+      <label class="row-inline">预设名称
+        <input class="search grow" id="savePresetName" maxlength="60" required>
+      </label>
+      <label class="row-inline" id="savePresetSourceRow" hidden>
+        <input type="checkbox" id="savePresetSource"> 同时保存来源图层，可直接添加到空白画布
+      </label>
+      <p class="hint preset-error" id="savePresetError" role="status"></p>
+      <div class="row-btns right">
+        <button class="ghost" id="savePresetCancel" type="button">取消</button>
+        <button class="primary" id="savePresetSubmit">保存预设</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 导入 -->
+<div class="modal-mask" id="importMask" role="dialog" aria-modal="true" aria-label="导入图层" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <span class="modal-title">导入图层</span>
+      <span class="spacer"></span>
+      <button class="mini" id="importClose" aria-label="关闭导入">✕</button>
+    </div>
+    <div class="modal-body col">
+      <p class="hint">支持 PNG 序列、GIF、动图 WebP、APNG、以及 mp4 / mov / webm 视频。整段素材会按原时序切成逐帧图片。</p>
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" multiple accept=".png,.jpg,.jpeg,.gif,.webp,.avif,.mp4,.mov,.webm,.m4v">
+        <span class="dz-icon">⬆</span>
+        <span class="dz-main">点击选择文件，或把文件拖到这里</span>
+        <span class="dz-sub">PNG 多选＝一帧一张；其余格式自动拆帧</span>
+      </label>
+      <div class="import-preview" id="importPreview"></div>
+      <div class="row-btns right">
+        <button class="ghost" id="importCancel">取消</button>
+        <button class="primary" id="importConfirm" disabled>导入为图层</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 导出 -->
+<div class="modal-mask" id="exportMask" role="dialog" aria-modal="true" aria-label="导出" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <span class="modal-title">导出</span>
+      <span class="modal-sub" id="exportSub"></span>
+      <span class="spacer"></span>
+      <button class="mini" id="exportClose" aria-label="关闭导出">✕</button>
+    </div>
+    <div class="modal-body col">
+      <label class="row-inline export-scope">导出范围
+        <select id="exportScope">
+          <option value="canvas">整个画布 · 所有可见图层</option>
+          <option value="layer">选中图层</option>
+        </select>
+      </label>
+      <div class="export-list" id="exportList"></div>
+      <div class="export-out" id="exportOut"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 保存 -->
+<div class="modal-mask" id="projectMask" role="dialog" aria-modal="true" aria-label="保存作品" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <span class="modal-title">保存作品</span>
+      <span class="spacer"></span>
+      <button class="mini" id="projectClose" aria-label="关闭保存">✕</button>
+    </div>
+    <div class="modal-body col">
+      <p class="hint">保存当前的画布、图层和参数，之后可在「我的作品」里找到。覆盖前会提示，保留最近 10 个旧版本。另存为请填写新名称。</p>
+      <div class="row-inline">
+        <input class="search grow" id="projInput" aria-label="作品名称" placeholder="作品名称">
+        <button id="projCopy">另存为</button>
+        <button class="primary" id="projSave">保存</button>
+      </div>
+      <div class="row-inline work-tools-row">
+        <button id="projectPack">导出工程包</button>
+        <span class="hint">包含当前编辑、图片、导入音轨和自定义外观，可在「我的作品」中导入。</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<dialog class="modal compact-modal original-category-dialog" id="workDialog" aria-labelledby="workDialogTitle">
+  <div class="modal-head"><h2 class="modal-title" id="workDialogTitle"></h2>
+    <span class="spacer"></span><button class="mini" id="workDialogClose" aria-label="关闭">✕</button>
+  </div>
+  <div class="modal-body col" id="workDetails"></div>
+</dialog>
+
+<!-- 我的作品 -->
+<div class="modal-mask" id="workMask" role="dialog" aria-modal="true" aria-labelledby="workTitle" aria-describedby="workHint" hidden>
+  <div class="modal works-modal">
+    <div class="modal-head">
+      <span class="modal-title" id="workTitle">我的作品</span>
+      <span class="modal-sub" id="workCount" aria-live="polite"></span>
+      <span class="spacer"></span>
+      <button class="mini" id="workClose" aria-label="关闭我的作品">✕</button>
+    </div>
+    <div class="modal-body col works-body">
+      <div class="works-tools">
+        <p class="hint" id="workHint">打开编辑会切换到作品的画布；悬停可播放预览。添加到当前工程会复制所有图层和挂载关系。</p>
+        <div class="row-inline work-tools-row">
+          <input class="search" type="search" id="workSearch" aria-label="搜索作品" placeholder="搜索作品，例如飞鸟、水龙卷">
+          <span class="spacer"></span>
+          <button id="workImport">导入工程包</button>
+          <input type="file" accept=".gwork" hidden id="packageInput">
+          <button id="cacheSettings">缓存管理</button>
+        </div>
+        <p class="hint" id="workStatus" role="status"></p>
+      </div>
+      <div class="work-list" id="workList"></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

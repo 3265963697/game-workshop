@@ -1,0 +1,68 @@
+{
+ "effect": "月球 · 自转",
+ "size": [
+  64,
+  64
+ ],
+ "origin": [
+  32,
+  32
+ ],
+ "fps": 15,
+ "frames": 48,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 448,
+  "h": 448
+ },
+ "columns": 7,
+ "rows": 7,
+ "peakFrame": 0,
+ "peakInk": 55.96,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -27,
+  "y": -27,
+  "width": 54,
+  "height": 54
+ },
+ "firstLastInk": [
+  55.96,
+  55.96
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 60,
+   "maxLightPct": 0,
+   "minEdgePx": 4,
+   "maxColors": 7
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 55.957,
+    "frame": 0
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 5,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 7,
+    "frame": 2
+   }
+  }
+ },
+ "warnings": [
+  "峰值墨量 55.96% 偏高，可能糊成一团"
+ ]
+}

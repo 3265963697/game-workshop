@@ -1,0 +1,80 @@
+{
+ "id": "amwxdnyzqg2f",
+ "name": "挥剑角色",
+ "frames": [
+  {
+   "path": "assets/amwxdnyzqg2f/000.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/001.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/002.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/003.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/004.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/005.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/006.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/007.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/008.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/009.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/010.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxdnyzqg2f/011.png",
+   "w": 64,
+   "h": 64,
+   "duration": 42
+  }
+ ],
+ "count": 12,
+ "savedAt": "2026-11-26T09:56:22.145Z"
+}

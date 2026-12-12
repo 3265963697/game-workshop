@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fx": "fx/fire/flame-tiger-reference-pounce-no-slash.js",
+  "opts": {
+    "seed": 74,
+    "reach": 84,
+    "hitStop": 2,
+    "intensity": 1,
+    "embers": 1,
+    "impactStyle": "wave"
+  },
+  "render": { "fps": 30, "seed": 74, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 15, "maxLightPct": 0, "minEdgePx": 2, "maxColors": 24 }
+}

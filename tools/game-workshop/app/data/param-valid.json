@@ -1,0 +1,28 @@
+{
+ "swords/flying-sword": [
+  "gatecolor",
+  "runes",
+  "spin",
+  "motes"
+ ],
+ "swords/sword-gate": [
+  "runes",
+  "spin",
+  "motes"
+ ],
+ "holy/resurrection": [
+  "ash"
+ ],
+ "shadow/life-steal": [
+  "dark"
+ ],
+ "spawn/dissolve-burn": [
+  "height"
+ ],
+ "scifi/scanner": [
+  "density"
+ ],
+ "scifi/warp-out": [
+  "spread"
+ ]
+}

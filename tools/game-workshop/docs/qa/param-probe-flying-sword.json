@@ -1,0 +1,553 @@
+[
+ {
+  "id": "swords/sky-sword",
+  "name": "天降巨剑",
+  "base": "41e833d75ec5",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击范围",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 28,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/sword-rain",
+  "name": "剑雨",
+  "base": "2cbf6f7d9d03",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "飞剑数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "覆盖范围",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "下落速度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/giant-slash",
+  "name": "巨剑劈斩",
+  "base": "6ebc2b77637e",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击范围",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 6,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 12,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 24,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/flying-sword",
+  "name": "飞剑一击",
+  "base": "70ac27020fa9",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "射程",
+    "type": "range",
+    "from": 220,
+    "to": 480,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatesize",
+    "zh": "门大小（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatecolor",
+    "zh": "门颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数（法阵）",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "粒子数量",
+    "type": "int",
+    "from": 0,
+    "to": 60,
+    "changed": false,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/sword-volley",
+  "name": "万剑齐发",
+  "base": "6563ce0663b3",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "飞剑数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "上下分布",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/sword-gate",
+  "name": "千剑之门",
+  "base": "3556d62de166",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": false,
+    "failed": true
+   },
+   {
+    "key": "portals",
+    "zh": "传送门数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rate",
+    "zh": "发射频率",
+    "type": "range",
+    "from": 2,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扇面高度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatesize",
+    "zh": "门大小（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatecolor",
+    "zh": "门颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数（法阵）",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "粒子数量",
+    "type": "int",
+    "from": 0,
+    "to": 60,
+    "changed": false,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/sword-rise",
+  "name": "万剑破土",
+  "base": "b295a58ea874",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "飞剑数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "队列宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "升起高度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatesize",
+    "zh": "门大小（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatecolor",
+    "zh": "门颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数（法阵）",
+    "type": "int",
+    "from": 16,
+    "to": 32,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "粒子数量",
+    "type": "int",
+    "from": 60,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "swords/sword-orbit",
+  "name": "万剑环绕",
+  "base": "41099c8ed1c3",
+  "params": [
+   {
+    "key": "scale",
+    "zh": "飞剑缩放（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "飞剑数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "环绕范围",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "旋转速度（圈/2秒）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatesize",
+    "zh": "法阵大小（1=原尺寸）",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gatecolor",
+    "zh": "法阵颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数",
+    "type": "int",
+    "from": 16,
+    "to": 32,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "法阵转速",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "粒子数量",
+    "type": "int",
+    "from": 60,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ }
+]

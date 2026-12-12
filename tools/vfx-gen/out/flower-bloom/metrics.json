@@ -1,0 +1,66 @@
+{
+ "effect": "小花生长 · 种子到绽放",
+ "size": [
+  160,
+  160
+ ],
+ "origin": [
+  80,
+  136
+ ],
+ "fps": 30,
+ "frames": 84,
+ "scale": 1,
+ "seed": 12,
+ "sheet": {
+  "w": 1600,
+  "h": 1440
+ },
+ "columns": 10,
+ "rows": 9,
+ "peakFrame": 74,
+ "peakInk": 3.71,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -20,
+  "y": -108,
+  "width": 41,
+  "height": 115
+ },
+ "firstLastInk": [
+  1.11,
+  3.68
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 6,
+   "maxLightPct": 1,
+   "minEdgePx": 3,
+   "maxColors": 24
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 3.7109,
+    "frame": 76
+   },
+   "maxLightPct": {
+    "value": 0.0039,
+    "frame": 63
+   },
+   "minEdgePx": {
+    "value": 17,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 13,
+    "frame": 63
+   }
+  }
+ },
+ "warnings": []
+}

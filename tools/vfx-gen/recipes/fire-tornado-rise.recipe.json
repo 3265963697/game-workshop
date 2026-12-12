@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/fire/fire-tornado-rise.js",
+  "render": { "seed": 37, "shake": 0 },
+  "budget": { "maxInkPct": 21, "maxLightPct": 28, "minEdgePx": 2, "maxColors": 1800 }
+}

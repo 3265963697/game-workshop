@@ -1,0 +1,857 @@
+{
+  "frames": [
+    {
+      "filename": "black-sun-000.png",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-001.png",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-002.png",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-003.png",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-004.png",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-005.png",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-006.png",
+      "frame": {
+        "x": 0,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-007.png",
+      "frame": {
+        "x": 192,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-008.png",
+      "frame": {
+        "x": 384,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-009.png",
+      "frame": {
+        "x": 576,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-010.png",
+      "frame": {
+        "x": 768,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-011.png",
+      "frame": {
+        "x": 960,
+        "y": 160,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-012.png",
+      "frame": {
+        "x": 0,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-013.png",
+      "frame": {
+        "x": 192,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-014.png",
+      "frame": {
+        "x": 384,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-015.png",
+      "frame": {
+        "x": 576,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-016.png",
+      "frame": {
+        "x": 768,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-017.png",
+      "frame": {
+        "x": 960,
+        "y": 320,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-018.png",
+      "frame": {
+        "x": 0,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-019.png",
+      "frame": {
+        "x": 192,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-020.png",
+      "frame": {
+        "x": 384,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-021.png",
+      "frame": {
+        "x": 576,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-022.png",
+      "frame": {
+        "x": 768,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-023.png",
+      "frame": {
+        "x": 960,
+        "y": 480,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-024.png",
+      "frame": {
+        "x": 0,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-025.png",
+      "frame": {
+        "x": 192,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-026.png",
+      "frame": {
+        "x": 384,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-027.png",
+      "frame": {
+        "x": 576,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-028.png",
+      "frame": {
+        "x": 768,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-029.png",
+      "frame": {
+        "x": 960,
+        "y": 640,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-030.png",
+      "frame": {
+        "x": 0,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-031.png",
+      "frame": {
+        "x": 192,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-032.png",
+      "frame": {
+        "x": 384,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-033.png",
+      "frame": {
+        "x": 576,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-034.png",
+      "frame": {
+        "x": 768,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    },
+    {
+      "filename": "black-sun-035.png",
+      "frame": {
+        "x": 960,
+        "y": 800,
+        "w": 192,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 160
+      },
+      "duration": 40
+    }
+  ],
+  "meta": {
+    "app": "vfx-gen",
+    "version": "1",
+    "image": "black-sun-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1152,
+      "h": 960
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "animation",
+        "from": 0,
+        "to": 35,
+        "direction": "forward"
+      }
+    ],
+    "vfxgen": {
+      "effect": "black-sun-rebound.mjs",
+      "version": "黑日反爆",
+      "bounds": {
+        "x": -86,
+        "y": -68,
+        "width": 174,
+        "height": 132
+      },
+      "anchor": {
+        "x": 96,
+        "y": 80
+      },
+      "durationMs": 1440,
+      "frameMs": 40,
+      "loop": false,
+      "sampling": "point",
+      "seed": 2718
+    },
+    "gameWorkshop": {
+      "bounds": {
+        "x": -86,
+        "y": -68,
+        "width": 174,
+        "height": 132
+      },
+      "anchor": {
+        "x": 96,
+        "y": 80
+      },
+      "durationMs": 1440,
+      "loop": false,
+      "sampling": "nearest"
+    },
+    "provenance": {
+      "kind": "original-procedural",
+      "source": "black-sun-rebound.mjs",
+      "tool": "repository vfx-gen",
+      "externalAssets": false,
+      "rights": "Original work created for this workspace; no third-party assets.",
+      "technical_checks_passed": true
+    }
+  }
+}

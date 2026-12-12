@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "月球 · 自转",
+  "layers": [
+    {
+      "id": "moon-rotation",
+      "type": "vfxgen",
+      "name": "月球 · 自转",
+      "visible": true,
+      "presetId": "vfxgen/moon-rotation",
+      "options": { "palette": "moon-rotation", "seed": 1, "startLongitude": 2, "latitude": 5, "tilt": -8 }
+    }
+  ],
+  "activeId": "moon-rotation",
+  "canvas": { "w": 64, "h": 64, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 64, "h": 64 },
+  "savedAt": "2026-12-11T08:51:11.208Z"
+}

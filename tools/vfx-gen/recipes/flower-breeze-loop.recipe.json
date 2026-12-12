@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/plant/flower-breeze-loop.js",
+  "render": { "seed": 12, "shake": 0 },
+  "budget": { "maxInkPct": 6, "maxLightPct": 1, "minEdgePx": 3, "maxColors": 24 }
+}

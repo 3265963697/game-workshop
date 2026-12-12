@@ -1,0 +1,224 @@
+{
+ "id": "amxha15qemv6",
+ "name": "黑日反爆 · 黑日核心 · 聚合与压缩",
+ "frames": [
+  {
+   "path": "assets/amxha15qemv6/000.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/001.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/002.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/003.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/004.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/005.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/006.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/007.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/008.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/009.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/010.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/011.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/012.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/013.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/014.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/015.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/016.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/017.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/018.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/019.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/020.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/021.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/022.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/023.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/024.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/025.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/026.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/027.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/028.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/029.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/030.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/031.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/032.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/033.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/034.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qemv6/035.png",
+   "w": 192,
+   "h": 160,
+   "duration": 40
+  }
+ ],
+ "count": 36,
+ "savedAt": "2026-12-10T08:10:02.505Z"
+}

@@ -1,0 +1,66 @@
+{
+ "effect": "Z dragon slash / sword act",
+ "size": [
+  232,
+  168
+ ],
+ "origin": [
+  116,
+  140
+ ],
+ "fps": 24,
+ "frames": 59,
+ "scale": 1,
+ "seed": 5,
+ "sheet": {
+  "w": 1624,
+  "h": 1512
+ },
+ "columns": 7,
+ "rows": 9,
+ "peakFrame": 53,
+ "peakInk": 10.3,
+ "lightPeakFrame": 9,
+ "lightPeakPct": 5.99,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -106,
+  "y": -114,
+  "width": 211,
+  "height": 132
+ },
+ "firstLastInk": [
+  4.61,
+  4.64
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 12.4,
+   "maxLightPct": 7.2,
+   "minEdgePx": 2,
+   "maxColors": 576
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 10.2986,
+    "frame": 53
+   },
+   "maxLightPct": {
+    "value": 5.9909,
+    "frame": 9
+   },
+   "minEdgePx": {
+    "value": 10,
+    "frame": 43
+   },
+   "maxColors": {
+    "value": 480,
+    "frame": 20
+   }
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "samurai-soldier-long-katana",
+      "path": "samurai-soldier-long-katana.png",
+      "role": "Standing idle frame for a side-scrolling samurai foot soldier",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "alpha_mode": "binary",
+        "anchor": [
+          27,
+          121
+        ],
+        "anchor_rule": "body center, ground edge, measured from top left",
+        "direction": "right",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "ai_generated",
+        "provider": "PocketCity",
+        "model": "gpt-image-2.5-sunburst",
+        "original": "generated/samurai-soldier-long-katana-gpt-image-2.5-sunburst-20261208T090331Z-61b7f2db-1.png",
+        "prompt_or_source_record": "generated/samurai-soldier-long-katana-gpt-image-2.5-sunburst-20261208T090331Z-61b7f2db.json",
+        "license": "Subject to the applicable PocketCity/model terms; no third-party asset used."
+      },
+      "processing": "Remove fringe with binary alpha threshold, nearest-neighbor scale, reduce palette, and align standing figure to a 128px canvas.",
+      "verification": {
+        "native_scale_reviewed": false,
+        "technical_checks_passed": false,
+        "in_engine_reviewed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "魔刀千刃 · 碎刃归位",
+  "layers": [
+    {
+      "id": "thousand-shard-reform",
+      "type": "vfxgen",
+      "name": "魔刀千刃 · 碎刃归位",
+      "visible": true,
+      "presetId": "vfxgen/thousand-shard-reform",
+      "options": { "palette": "thousand-shard-reform", "seed": 7, "spread": 1, "glow": 0.9 }
+    }
+  ],
+  "activeId": "thousand-shard-reform",
+  "canvas": { "w": 232, "h": 320, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 232, "h": 320 },
+  "savedAt": "2026-12-11T09:50:12.505Z"
+}

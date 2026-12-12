@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "fx": "fx/water/water-tornado.js",
+  "opts": {
+    "seed": 314,
+    "turns": 2,
+    "direction": "clockwise",
+    "height": 1,
+    "width": 1,
+    "band": 1,
+    "foam": 1,
+    "spray": 1
+  },
+  "render": { "fps": 30, "seed": 314, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 30, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 12 }
+}

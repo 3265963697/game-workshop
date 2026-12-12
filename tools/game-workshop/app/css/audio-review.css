@@ -1,0 +1,26 @@
+body{overflow:auto;user-select:auto}
+.review{max-width:1030px;margin:auto;padding:24px clamp(14px,4vw,38px) 42px}
+.review header h1{font-size:clamp(1.55rem,4vw,2.25rem);margin:14px 0 4px}
+.review header p,.review-info p{color:var(--txt-dim);margin:0 0 16px}
+.review a{color:#beaaff;text-underline-offset:3px}
+.review-grid{display:grid;grid-template-columns:minmax(236px,1fr) minmax(0,2fr);gap:14px}
+.review-list,.review-card{min-width:0;background:var(--pane);border:1px solid var(--line-2);border-radius:12px;overflow:hidden}
+.review-list{padding:13px}
+.review-list label{display:block;font-weight:600;margin:2px 0 8px}
+.review-list select{background:var(--bg-2);color:var(--txt);border:1px solid var(--line-2);border-radius:6px;width:100%;padding:5px}
+.review-list option{line-height:1.4;padding:6px 5px;white-space:normal}
+.review-stage{height:clamp(195px,46vh,370px);padding:6px;display:grid;place-items:center;background:#0a0e16}
+.review-stage canvas{display:block;image-rendering:pixelated;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.review-info{padding:16px}
+.review-info h2{font-size:1.1rem;margin:0 0 6px}
+.review-info audio{width:100%;display:block}
+.review-actions,.review-cues{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.review-actions a{text-decoration:none}
+.review-cues:not(:empty){padding-top:10px;border-top:1px solid var(--line)}
+.review-cues button{border:1px solid var(--line-2);border-radius:6px;padding:4px 8px;text-align:left}
+.review-cues button:hover{background:var(--pane-2)}
+.review [hidden]{display:none}
+@media(max-width:680px){
+  .review-grid{grid-template-columns:minmax(0,1fr)}
+  .review-list select{height:6rem}
+}

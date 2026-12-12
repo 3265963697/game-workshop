@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/impact/landing-dust.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 9, "maxLightPct": 0, "minEdgePx": 0, "maxColors": 4 }
+}

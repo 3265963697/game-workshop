@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "水护盾 · 回潮",
+  "layers": [
+    {
+      "id": "tideglass-shield",
+      "type": "vfxgen",
+      "name": "水护盾 · 回潮",
+      "visible": true,
+      "presetId": "vfxgen/tideglass-shield",
+      "options": { "palette": "tideglass-shield", "seed": 1, "membrane": 0.7, "spray": 1 }
+    }
+  ],
+  "activeId": "tideglass-shield",
+  "canvas": { "w": 128, "h": 128, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 128, "h": 128 },
+  "savedAt": "2026-12-11T07:45:36.471Z"
+}

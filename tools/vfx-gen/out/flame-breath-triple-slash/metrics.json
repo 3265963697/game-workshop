@@ -1,0 +1,69 @@
+{
+ "effect": "炎之呼吸 · 三段斩",
+ "size": [
+  288,
+  208
+ ],
+ "origin": [
+  141,
+  171
+ ],
+ "fps": 30,
+ "frames": 48,
+ "scale": 1,
+ "seed": 19,
+ "sheet": {
+  "w": 1728,
+  "h": 1664
+ },
+ "columns": 6,
+ "rows": 8,
+ "peakFrame": 34,
+ "peakInk": 7.31,
+ "lightPeakFrame": 30,
+ "lightPeakPct": 0.6,
+ "emptyFrames": 5,
+ "nearEmptyFrames": 9,
+ "deadTailFrames": 6,
+ "bleed": false,
+ "bounds": {
+  "x": -116,
+  "y": -144,
+  "width": 227,
+  "height": 162
+ },
+ "firstLastInk": [
+  0,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 20,
+   "maxLightPct": 3,
+   "minEdgePx": 3,
+   "maxColors": 320
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 7.3067,
+    "frame": 34
+   },
+   "maxLightPct": {
+    "value": 0.6026,
+    "frame": 30
+   },
+   "minEdgePx": {
+    "value": 19,
+    "frame": 35
+   },
+   "maxColors": {
+    "value": 122,
+    "frame": 31
+   }
+  }
+ },
+ "warnings": [
+  "5 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 6 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

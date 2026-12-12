@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [{
+    "id": "eightfold-prison",
+    "role": "可替换剑体的八剑合击特效",
+    "path": "sheet.png",
+    "source": "../../../tools/game-workshop/lib/eightfold-prison.cjs",
+    "appearance": "pixel-vermilion-phoenix",
+    "appearance_provenance": "../../sprites/xianxia-longswords-pixel/manifest.json",
+    "technical": {
+      "dimensions": "2889x2576", "frame_size": "321x322",
+      "alpha": true, "anchor": [160, 161], "frames": 72,
+      "duration_ms": 2376, "filtering": "nearest"
+    }
+  }]
+}

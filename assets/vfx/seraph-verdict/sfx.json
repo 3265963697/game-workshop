@@ -1,0 +1,75 @@
+{
+ "file": "sfx.wav",
+ "durationMs": 2200,
+ "sampleRate": 44100,
+ "channels": 2,
+ "material": "glass",
+ "element": "holy",
+ "source": "hybrid-foley",
+ "profile": "holy",
+ "clips": {
+  "radiant-chime": "sfx-radiant-chime.wav",
+  "radiant-chime-2": "sfx-radiant-chime-2.wav",
+  "blade-dive": "sfx-blade-dive.wav",
+  "verdict-impact": "sfx-verdict-impact.wav"
+ },
+ "events": [
+  {
+   "timeMs": 67,
+   "soundId": "radiant-chime",
+   "gain": 0.6930000000000001,
+   "pan": 0,
+   "clipId": "radiant-chime"
+  },
+  {
+   "timeMs": 567,
+   "soundId": "radiant-chime",
+   "gain": 0.8800000000000001,
+   "pan": 0,
+   "clipId": "radiant-chime-2"
+  },
+  {
+   "timeMs": 1067,
+   "soundId": "blade-dive",
+   "gain": 0.759,
+   "pan": 0,
+   "motion": [
+    {
+     "offsetMs": 0,
+     "pan": 0,
+     "speed": 196.66666666666757
+    },
+    {
+     "offsetMs": 33,
+     "pan": 0,
+     "speed": 198.65319865319955
+    },
+    {
+     "offsetMs": 66,
+     "pan": 0,
+     "speed": 595.9595959595987
+    },
+    {
+     "offsetMs": 100,
+     "pan": 0,
+     "speed": 964.0522875816957
+    },
+    {
+     "offsetMs": 133,
+     "pan": 0,
+     "speed": 0
+    }
+   ],
+   "clipId": "blade-dive"
+  },
+  {
+   "timeMs": 1167,
+   "soundId": "verdict-impact",
+   "gain": 1.089,
+   "pan": 0,
+   "strength": 1,
+   "debris": 0.32,
+   "clipId": "verdict-impact"
+  }
+ ]
+}

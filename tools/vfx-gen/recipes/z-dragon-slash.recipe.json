@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "fx": "fx/dragon/z-dragon-slash-act.js",
+  "opts": {
+    "seed": 5,
+    "palette": [
+      "#0a0714",
+      "#1a0f2e",
+      "#331650",
+      "#521f7a",
+      "#7a2aa6",
+      "#a83ad0",
+      "#d060f0",
+      "#f0a8ff",
+      "#ffffff",
+      "#ffd25c",
+      "#fff0b8"
+    ],
+    "sweepAt": 0,
+    "reverseAt": 0.34,
+    "diveAt": 0.9,
+    "debris": 19
+  },
+  "render": {
+    "fps": 24,
+    "frames": 59,
+    "scale": 1,
+    "seed": 5,
+    "shake": 1,
+    "gif": true,
+    "bg": "ground"
+  },
+  "budget": {
+    "maxInkPct": 12.4,
+    "maxLightPct": 7.2,
+    "minEdgePx": 2,
+    "maxColors": 576
+  }
+}

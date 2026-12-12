@@ -1,0 +1,27 @@
+{
+  "asset": "flame-tiger-pixels",
+  "files": [
+    "../fx/fire/assets/flame-tiger-pixels.json",
+    "../fx/fire/assets/flame-tiger-pixels-open.png",
+    "../fx/fire/assets/flame-tiger-pixels-wide.png",
+    "../fx/fire/assets/flame-tiger-pixels-closing.png",
+    "../fx/fire/assets/flame-tiger-pixels-hit.png"
+  ],
+  "source": {
+    "kind": "original-pixel-drawing",
+    "authoring": "../tools/paint-flame-tiger.py",
+    "visual_reference": "User-selected Gemini concept; no reference raster is included in the runtime art."
+  },
+  "license": "Created for this project; no third-party image file is embedded.",
+  "size": [224, 110],
+  "anchor": [199, 49],
+  "palette_colors": 12,
+  "animation": {
+    "frames": "../fx/fire/assets/flame-tiger-leap.json",
+    "size": [250, 153],
+    "anchor": [219, 70],
+    "fps": 30
+  },
+  "transparent": true,
+  "technical_checks_passed": true
+}

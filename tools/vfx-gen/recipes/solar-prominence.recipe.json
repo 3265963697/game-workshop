@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/fire/solar-prominence.js",
+  "render": { "seed": 37, "shake": 0 },
+  "budget": { "maxInkPct": 57, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 1536 }
+}

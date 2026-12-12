@@ -1,0 +1,68 @@
+{
+ "effect": "火龙卷 · 烈焰升腾",
+ "size": [
+  192,
+  196
+ ],
+ "origin": [
+  96,
+  168
+ ],
+ "fps": 30,
+ "frames": 72,
+ "scale": 1,
+ "seed": 37,
+ "sheet": {
+  "w": 1728,
+  "h": 1568
+ },
+ "columns": 9,
+ "rows": 8,
+ "peakFrame": 36,
+ "peakInk": 15.4,
+ "lightPeakFrame": 31,
+ "lightPeakPct": 22.13,
+ "emptyFrames": 2,
+ "nearEmptyFrames": 7,
+ "deadTailFrames": 2,
+ "bleed": false,
+ "bounds": {
+  "x": -53,
+  "y": -142,
+  "width": 122,
+  "height": 153
+ },
+ "firstLastInk": [
+  0,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 21,
+   "maxLightPct": 28,
+   "minEdgePx": 2,
+   "maxColors": 1800
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 15.3965,
+    "frame": 36
+   },
+   "maxLightPct": {
+    "value": 22.1274,
+    "frame": 31
+   },
+   "minEdgePx": {
+    "value": 17,
+    "frame": 9
+   },
+   "maxColors": {
+    "value": 1348,
+    "frame": 35
+   }
+  }
+ },
+ "warnings": [
+  "2 帧完全空白（首尾空帧在播放时会闪一下）"
+ ]
+}

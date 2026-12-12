@@ -1,0 +1,40 @@
+{
+ "effect": "Meteor impact",
+ "size": [
+  192,
+  144
+ ],
+ "origin": [
+  96,
+  116
+ ],
+ "fps": 24,
+ "frames": 20,
+ "scale": 1,
+ "seed": 3,
+ "sheet": {
+  "w": 768,
+  "h": 720
+ },
+ "columns": 4,
+ "rows": 5,
+ "peakFrame": 12,
+ "peakInk": 8.04,
+ "lightPeakFrame": 13,
+ "lightPeakPct": 2.43,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 7,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -62,
+  "y": -102,
+  "width": 124,
+  "height": 122
+ },
+ "firstLastInk": [
+  0.45,
+  4.37
+ ],
+ "warnings": []
+}

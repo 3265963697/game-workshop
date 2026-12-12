@@ -1,0 +1,30 @@
+# Local assistant memory
+.workbuddy/
+
+# Local agent skills (installed per-project, not shared)
+.trae/skills/
+
+# Generated rendering caches, scratch files and logs
+**/.cache/
+**/.work/
+**/.probe/
+**/.tmp-thumbs/
+tools/game-workshop/probe-h90/
+tools/game-workshop/probe-ice2/
+tools/game-workshop/.job-thumb.json
+tools/game-workshop/user-presets/
+tools/game-workshop/sword-appearances/
+tools/game-workshop/.workshop-state/
+*.log
+
+# Dependencies and local configuration
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fx": "fx/fire/flame-breath-flame-tiger-pounce.js",
+  "opts": {
+    "seed": 52,
+    "palette": ["#3d0a18", "#611020", "#921520", "#c42820", "#e33e1f", "#f65b19",
+      "#ff7e20", "#ffac31", "#ffd15b", "#ffe990", "#fff5c4", "#fffbe5"],
+    "intensity": 1,
+    "embers": 1
+  },
+  "render": { "fps": 30, "seed": 52, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 24, "maxLightPct": 2, "minEdgePx": 3, "maxColors": 48 }
+}

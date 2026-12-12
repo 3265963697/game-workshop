@@ -1,0 +1,12151 @@
+[
+ {
+  "id": "melee/claw-swipe",
+  "name": "爪击",
+  "base": "1105abc0c270",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "爪痕数量",
+    "type": "int",
+    "from": 3,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "弧半径",
+    "type": "range",
+    "from": 40,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "滴落数量",
+    "type": "int",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/dagger-flurry",
+  "name": "匕首连刺",
+  "base": "bd9ff5a4992f",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "刀光数",
+    "type": "int",
+    "from": 6,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "刀光大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "收尾刀光半径",
+    "type": "range",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/double-slash",
+  "name": "双重斩",
+  "base": "33a334453f53",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "弧半径",
+    "type": "range",
+    "from": 62,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arc",
+    "zh": "弧度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "交叉闪光大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/hammer-smash",
+  "name": "重锤砸地",
+  "base": "f1ee7edfe4d5",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击波半径",
+    "type": "range",
+    "from": 42,
+    "to": 126,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 5,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 15,
+    "to": 45,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/heavy-cleave",
+  "name": "重劈",
+  "base": "2074c5f8d039",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 52,
+    "to": 156,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/scythe-reap",
+  "name": "镰刀收割",
+  "base": "d780af8d6284",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "弧半径",
+    "type": "range",
+    "from": 52,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arc",
+    "zh": "弧度",
+    "type": "range",
+    "from": 1,
+    "to": 1.7,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "幽魂丝密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/spear-sweep",
+  "name": "长枪横扫",
+  "base": "9a9dcbf13973",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "横扫半径",
+    "type": "range",
+    "from": 50,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arc",
+    "zh": "弧度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "扬尘密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/spin-slash",
+  "name": "回旋斩",
+  "base": "fe3e7be88f3a",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 46,
+    "to": 138,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "tilt",
+    "zh": "倾角",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 25,
+    "to": 75,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "光屑密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 6,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/sword-slash",
+  "name": "剑斩",
+  "base": "16961337babc",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 42,
+    "to": 126,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arc",
+    "zh": "弧度",
+    "type": "range",
+    "from": 1,
+    "to": 1.7,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 10,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/flame-slash",
+  "name": "不规则火焰刀光",
+  "base": "40d27fc7db58",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arc",
+    "zh": "弧度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "tongues",
+    "zh": "火舌强度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "trail",
+    "zh": "尾迹长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 24,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/thrust",
+  "name": "突刺",
+  "base": "12946687b6f4",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 66,
+    "to": 198,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "速度线密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/uppercut",
+  "name": "上挑斩",
+  "base": "921022f1206e",
+  "params": [
+   {
+    "key": "outline",
+    "zh": "描边颜色",
+    "type": "color",
+    "from": "#2a0a08",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "弧半径",
+    "type": "range",
+    "from": 27,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "冲击星大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 10,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "melee/whip-crack",
+  "name": "鞭击",
+  "base": "53c2e9091107",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 76,
+    "to": 228,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "卷曲",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆响大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/blunt-hit",
+  "name": "钝击",
+  "base": "085c126df43d",
+  "params": [
+   {
+    "key": "warm",
+    "zh": "闪光颜色",
+    "type": "color",
+    "from": "#ffc98a",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "dust",
+    "zh": "尘土颜色",
+    "type": "color",
+    "from": "#b7a8a6",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "clod",
+    "zh": "土块颜色",
+    "type": "color",
+    "from": "#6e5a5a",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 22,
+    "to": 44,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 9,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "尘雾密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 5,
+    "to": 15,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/bullet-impact",
+  "name": "弹着点",
+  "base": "a8be541dec7f",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#5b5079",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 24,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/crit-hit",
+  "name": "暴击",
+  "base": "c338396ec78b",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 26,
+    "to": 52,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "aim",
+    "zh": "方向",
+    "type": "range",
+    "from": 0.12,
+    "to": 1.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 14,
+    "to": 28,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击环半径",
+    "type": "range",
+    "from": 40,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 36,
+    "to": 108,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/ground-slam",
+  "name": "重击地面",
+  "base": "90c4b623c3c3",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 312,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "冲击波高度",
+    "type": "range",
+    "from": 34,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 58,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 56,
+    "to": 168,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/heavy-landing",
+  "name": "重落地",
+  "base": "43d234720e94",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "尘圈半径",
+    "type": "range",
+    "from": 64,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "尘雾密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 6,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/hit-spark",
+  "name": "命中火花",
+  "base": "2b26c9222cd2",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 20,
+    "to": 35,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "aim",
+    "zh": "方向",
+    "type": "range",
+    "from": 0.1,
+    "to": 1.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "光芒长度",
+    "type": "range",
+    "from": 37,
+    "to": 111,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 9,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 6,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/impact-frame",
+  "name": "冲击帧",
+  "base": "369a9554460c",
+  "params": [
+   {
+    "key": "lines",
+    "zh": "集中线数量",
+    "type": "int",
+    "from": 64,
+    "to": 192,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "留白半径",
+    "type": "range",
+    "from": 70,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆点大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/parry",
+  "name": "格挡反击",
+  "base": "84c0d5b91c50",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 30,
+    "to": 53,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击环半径",
+    "type": "range",
+    "from": 32,
+    "to": 96,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/ricochet",
+  "name": "跳弹",
+  "base": "cb14a2ad910a",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#5b5079",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "尾迹长度",
+    "type": "range",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 7,
+    "to": 28,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/shield-block",
+  "name": "盾挡",
+  "base": "46946b0c68c3",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "护盾高度",
+    "type": "range",
+    "from": 44,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "护盾厚度",
+    "type": "range",
+    "from": 28,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "网格密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "impacts/hit-flash",
+  "name": "受击闪光",
+  "base": "3fcf54e60067",
+  "params": [
+   {
+    "key": "lines",
+    "zh": "打击线数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "打击线长度",
+    "type": "range",
+    "from": 9,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆点大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/shockwave",
+  "name": "冲击波",
+  "base": "5e9d4069fc18",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "冲击环范围",
+    "type": "range",
+    "from": 64,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎石数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火星数量",
+    "type": "int",
+    "from": 28,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/slam",
+  "name": "重击地面",
+  "base": "90c4b623c3c3",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 312,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 34,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 58,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 56,
+    "to": 168,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/dirt",
+  "name": "泥土爆炸",
+  "base": "e61c2ed5641c",
+  "params": [
+   {
+    "key": "fire",
+    "zh": "火焰颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/lightning",
+  "name": "落雷",
+  "base": "cffea1c4450b",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 1,
+    "to": 5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 224,
+    "to": 440,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 52,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/plasma",
+  "name": "电浆爆炸",
+  "base": "579bd8f55362",
+  "params": [
+   {
+    "key": "accent",
+    "zh": "点缀色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 6,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 46,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/cleave",
+  "name": "重劈落地",
+  "base": "8a76b98193a8",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "石块颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火星数量",
+    "type": "int",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/hammer",
+  "name": "重锤砸地",
+  "base": "d063f3a31871",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "石块颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 5,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎石数量",
+    "type": "int",
+    "from": 15,
+    "to": 45,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火星数量",
+    "type": "int",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/frost",
+  "name": "霜冻击地",
+  "base": "beea0f4f1d2b",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 208,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "冰晶高度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "冰晶密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎冰数量",
+    "type": "int",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/thunder",
+  "name": "雷霆击地",
+  "base": "4bd6a75883e2",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 208,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arcs",
+    "zh": "地面电弧数",
+    "type": "int",
+    "from": 5,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "电弧曲折",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "电弧粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 64,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "groundhits/smite",
+  "name": "圣光击地",
+  "base": "bb0caa9412d7",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "石块颜色",
+    "type": "color",
+    "from": "#5a5066",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 90,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "石屑数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/small-explosion",
+  "name": "爆炸",
+  "base": "0c50230cec39",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 26,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 80,
+    "to": 240,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/big-explosion",
+  "name": "大爆炸",
+  "base": "e49a78786269",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 26,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 80,
+    "to": 240,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/barrel-explosion",
+  "name": "油桶爆炸",
+  "base": "c72434d63557",
+  "params": [
+   {
+    "key": "barrel",
+    "zh": "木桶颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆炸大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "桶板数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 90,
+    "to": 270,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/dirt-explosion",
+  "name": "泥土爆炸",
+  "base": "e61c2ed5641c",
+  "params": [
+   {
+    "key": "fire",
+    "zh": "火焰颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "碎石密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/plasma-explosion",
+  "name": "等离子爆炸",
+  "base": "579bd8f55362",
+  "params": [
+   {
+    "key": "accent",
+    "zh": "点缀色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 6,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 46,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/implosion",
+  "name": "内爆",
+  "base": "81bc10f7ab3b",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 70,
+    "to": 210,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "光环数量",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 34,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/smoke-bomb",
+  "name": "烟雾弹",
+  "base": "d880ced6d482",
+  "params": [
+   {
+    "key": "canister",
+    "zh": "罐体颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "烟云大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "烟团数量",
+    "type": "int",
+    "from": 52,
+    "to": 104,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/cartoon-pow",
+  "name": "漫画爆字",
+  "base": "75a11bbba604",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 14,
+    "to": 32,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "速度线数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "小星数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/firework-burst",
+  "name": "烟花绽放",
+  "base": "ced894c1b9cf",
+  "params": [
+   {
+    "key": "core",
+    "zh": "核心颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆炸大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星火数量",
+    "type": "int",
+    "from": 66,
+    "to": 200,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "升空高度",
+    "type": "range",
+    "from": 72,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gravity",
+    "zh": "重力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/grenade",
+  "name": "手雷",
+  "base": "0321bf9945a5",
+  "params": [
+   {
+    "key": "body",
+    "zh": "主体颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆炸大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 38,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "弹片数量",
+    "type": "int",
+    "from": 12,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 60,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/firework-rocket",
+  "name": "升空烟花",
+  "base": "f21e7709da3e",
+  "params": [
+   {
+    "key": "tips",
+    "zh": "尾焰颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆炸大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "升空高度",
+    "type": "range",
+    "from": 192,
+    "to": 320,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "枝条数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gravity",
+    "zh": "重力",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "explosions/nuke",
+  "name": "蘑菇云",
+  "base": "8239f4d70596",
+  "params": [
+   {
+    "key": "dust",
+    "zh": "尘土颜色",
+    "type": "color",
+    "from": "#8a7466",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 90,
+    "to": 270,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 50,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/fireball",
+  "name": "火球",
+  "base": "4171551ffa37",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 5,
+    "to": 15,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 120,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "拖尾长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "火星数量",
+    "type": "int",
+    "from": 26,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/fire-breath",
+  "name": "火焰吐息",
+  "base": "2c04c8d551b9",
+  "params": [
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 0.24,
+    "to": 0.48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 320,
+    "to": 640,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 18,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/flamethrower",
+  "name": "喷火",
+  "base": "bdcc886b748c",
+  "params": [
+   {
+    "key": "pilot",
+    "zh": "引火颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 112,
+    "to": 240,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 280,
+    "to": 840,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "卷曲",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "火滴数量",
+    "type": "int",
+    "from": 10,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/flame-pillar",
+  "name": "火柱",
+  "base": "9271411d580f",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 140,
+    "to": 230,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 70,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 18,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/fire-ring",
+  "name": "火环",
+  "base": "8aacfd2c5f09",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 92,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/meteor",
+  "name": "陨石",
+  "base": "845d528282da",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rock",
+    "zh": "岩石颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 90,
+    "to": 220,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 36,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 28,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/fire-tornado",
+  "name": "火焰龙卷",
+  "base": "152f4824a769",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 80,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/spirit-flame",
+  "name": "灵火",
+  "base": "3ef26c851c6b",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 44,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 34,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/brazier",
+  "name": "火盆",
+  "base": "07b36c2a81c2",
+  "params": [
+   {
+    "key": "iron",
+    "zh": "铁器颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 32,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 60,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/campfire",
+  "name": "篝火",
+  "base": "9037e2cfb03f",
+  "params": [
+   {
+    "key": "wood",
+    "zh": "木材颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 22,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 36,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smoke",
+    "zh": "烟雾量",
+    "type": "range",
+    "from": 48,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "pops",
+    "zh": "爆裂次数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/candle",
+  "name": "烛火",
+  "base": "918cd803592b",
+  "params": [
+   {
+    "key": "root",
+    "zh": "烛芯颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wax",
+    "zh": "蜡体颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "brass",
+    "zh": "黄铜颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 12,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sway",
+    "zh": "摇摆",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "尘粒数量",
+    "type": "int",
+    "from": 10,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "fire/torch",
+  "name": "火把",
+  "base": "1e09e59d9952",
+  "params": [
+   {
+    "key": "wood",
+    "zh": "木材颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "iron",
+    "zh": "铁器颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 20,
+    "to": 56,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 7,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sway",
+    "zh": "摇摆",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/frost-nova",
+  "name": "冰霜新星",
+  "base": "4528050571e6",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 208,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "冰晶密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/ice-shatter",
+  "name": "碎冰",
+  "base": "f5b3089502f5",
+  "params": [
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 46,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "碎块密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 6,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/ice-spikes",
+  "name": "冰刺",
+  "base": "105f1b90d01a",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 172,
+    "to": 344,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 56,
+    "to": 168,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "冰刺密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lean",
+    "zh": "倾斜",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/ice-lance",
+  "name": "冰枪",
+  "base": "bebe8e26e193",
+  "params": [
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "trail",
+    "zh": "尾迹长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/icicle-fall",
+  "name": "冰锥坠落",
+  "base": "1a31d27b6f73",
+  "params": [
+   {
+    "key": "length",
+    "zh": "冰锥长度",
+    "type": "range",
+    "from": 36,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 12,
+    "to": 26,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "霜溅半径",
+    "type": "range",
+    "from": 26,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 52,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/snowflake-burst",
+  "name": "雪花爆散",
+  "base": "08c70ee69b2a",
+  "params": [
+   {
+    "key": "count",
+    "zh": "雪花数量",
+    "type": "int",
+    "from": 9,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/frost-breath",
+  "name": "冰霜吐息",
+  "base": "fb5902be4bfd",
+  "params": [
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 0.21,
+    "to": 0.63,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "霜雾大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "风线数量",
+    "type": "int",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/blizzard-vortex",
+  "name": "暴雪漩涡",
+  "base": "89a2144c8b85",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 80,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "漏斗口半径",
+    "type": "range",
+    "from": 32,
+    "to": 64,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wobble",
+    "zh": "摆动幅度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/freeze",
+  "name": "冰封",
+  "base": "e7e672c81bad",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 38,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 50,
+    "to": 150,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 6,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ice/ice-crystal",
+  "name": "冰晶",
+  "base": "adfcf928f92e",
+  "params": [
+   {
+    "key": "height",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 34,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "霜粒数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bob",
+    "zh": "浮动幅度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/lightning-strike",
+  "name": "落雷",
+  "base": "cffea1c4450b",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 1,
+    "to": 5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "落雷高度",
+    "type": "range",
+    "from": 224,
+    "to": 440,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 52,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/zap-hit",
+  "name": "电击命中",
+  "base": "8f9078df75bc",
+  "params": [
+   {
+    "key": "length",
+    "zh": "电弧长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "灼痕范围",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/chain-lightning",
+  "name": "连锁闪电",
+  "base": "9264dda3dbcf",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "每段股数",
+    "type": "int",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 2,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bow",
+    "zh": "弯曲",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/spark-arc",
+  "name": "电弧",
+  "base": "45a9ad7bc13b",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "爬升高度",
+    "type": "range",
+    "from": 58,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "电极间距",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 3,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bow",
+    "zh": "弯曲",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/ball-lightning",
+  "name": "球状闪电",
+  "base": "87c6d696377e",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "漂移幅度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "电弧长度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/plasma-ball",
+  "name": "等离子球",
+  "base": "57b0838f2bf0",
+  "params": [
+   {
+    "key": "tendrils",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 24,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "writhe",
+    "zh": "扭动",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 3,
+    "to": 7,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/charge-up",
+  "name": "雷电蓄力",
+  "base": "11431f58cdc0",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "charge",
+    "zh": "蓄力时长",
+    "type": "range",
+    "from": 1.6,
+    "to": 4.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/storm-cloud",
+  "name": "雷云",
+  "base": "9996830e551d",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cloud",
+    "zh": "云层颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rain",
+    "zh": "雨水颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 1,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "雨量",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/tesla-coil",
+  "name": "电弧塔",
+  "base": "9ff219860002",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "copper",
+    "zh": "铜线颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "steel",
+    "zh": "钢铁颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "每波电弧数",
+    "type": "int",
+    "from": 3,
+    "to": 9,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "电弧长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "lightning/thunderclap",
+  "name": "雷霆一击",
+  "base": "4cd21bd5ea44",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 312,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "雷电根数",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/smite",
+  "name": "神圣惩击",
+  "base": "1f46eda9c911",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#5a5066",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "落下高度",
+    "type": "range",
+    "from": 148,
+    "to": 260,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/holy-pillar",
+  "name": "圣光柱",
+  "base": "ee7887edce6c",
+  "params": [
+   {
+    "key": "shafts",
+    "zh": "光束数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 204,
+    "to": 300,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "光束张角",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "圣印半径",
+    "type": "range",
+    "from": 26,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 72,
+    "to": 216,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/heal-aoe",
+  "name": "治疗光环",
+  "base": "fc1691555911",
+  "params": [
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "十字数量",
+    "type": "int",
+    "from": 26,
+    "to": 64,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/sunburst",
+  "name": "日耀",
+  "base": "3d34c6520d46",
+  "params": [
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "光线长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/feather-burst",
+  "name": "羽毛散落",
+  "base": "247954f13648",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "color",
+    "from": "#fff0c0",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "羽毛数量",
+    "type": "int",
+    "from": 20,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "羽毛大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/blessing",
+  "name": "祝福",
+  "base": "fa694d9991c6",
+  "params": [
+   {
+    "key": "width",
+    "zh": "光锥宽度",
+    "type": "range",
+    "from": 20,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "光锥高度",
+    "type": "range",
+    "from": 108,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 20,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/divine-shield",
+  "name": "圣盾",
+  "base": "d056553728a1",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 29,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "经线数量",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/halo",
+  "name": "光环",
+  "base": "bb949bedebad",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 9.5,
+    "to": 22,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 6,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/heal",
+  "name": "治愈",
+  "base": "318381202aef",
+  "params": [
+   {
+    "key": "petals",
+    "zh": "花瓣数量",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "莲花大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "holy/resurrection",
+  "name": "复活",
+  "base": "63968dc0e006",
+  "params": [
+   {
+    "key": "ash",
+    "zh": "灰烬颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "光翼大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "光柱宽度",
+    "type": "range",
+    "from": 25,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 34,
+    "to": 102,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/dark-explosion",
+  "name": "暗影爆炸",
+  "base": "e0f25051deb9",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "黑球半径",
+    "type": "range",
+    "from": 16,
+    "to": 34,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "爆炸范围",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "黑星长度",
+    "type": "range",
+    "from": 60,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 34,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 84,
+    "to": 220,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/shadow-flames",
+  "name": "暗影之火",
+  "base": "7591620ccb95",
+  "params": [
+   {
+    "key": "height",
+    "zh": "火焰高度",
+    "type": "range",
+    "from": 40,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "火舌间距",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 30,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/void-orb",
+  "name": "虚空球",
+  "base": "bb7e4a5478ed",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "漩涡范围",
+    "type": "range",
+    "from": 48,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arms",
+    "zh": "旋臂数量",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/soul-drain",
+  "name": "灵魂汲取",
+  "base": "6007548ca293",
+  "params": [
+   {
+    "key": "soul",
+    "zh": "灵魂颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "流线数量",
+    "type": "int",
+    "from": 11,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "灵魂数量",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "汲取距离",
+    "type": "range",
+    "from": 160,
+    "to": 280,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/necro-skulls",
+  "name": "亡灵骷髅",
+  "base": "cc108863638e",
+  "params": [
+   {
+    "key": "bone",
+    "zh": "骨骼颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "骷髅数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "轨道半径",
+    "type": "range",
+    "from": 42,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "火焰高度",
+    "type": "range",
+    "from": 34,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "tilt",
+    "zh": "轨道倾角",
+    "type": "range",
+    "from": -0.12,
+    "to": 0.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/grasping-hands",
+  "name": "冥手抓取",
+  "base": "b4a0d6f90e1a",
+  "params": [
+   {
+    "key": "arms",
+    "zh": "手臂数量",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "暗池半径",
+    "type": "range",
+    "from": 42,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "手臂长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/shadow-tendrils",
+  "name": "暗影触手",
+  "base": "3c5e9c1733ec",
+  "params": [
+   {
+    "key": "tendrils",
+    "zh": "触手数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 40,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "卷曲",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "writhe",
+    "zh": "扭动",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/hex-sigil",
+  "name": "诅咒法印",
+  "base": "20334941aa5b",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "points",
+    "zh": "星芒数量",
+    "type": "int",
+    "from": 7,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 24,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/black-hole",
+  "name": "黑洞",
+  "base": "dc312757cebf",
+  "params": [
+   {
+    "key": "rock",
+    "zh": "岩石颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "tilt",
+    "zh": "盘面倾角",
+    "type": "range",
+    "from": -0.14,
+    "to": 0.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "open",
+    "zh": "盘面张开度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 22,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "流光数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/curse",
+  "name": "诅咒降临",
+  "base": "8388d2e6822e",
+  "params": [
+   {
+    "key": "bone",
+    "zh": "骨骼颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "骷髅大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 22,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎骨数量",
+    "type": "int",
+    "from": 24,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/eclipse",
+  "name": "日蚀",
+  "base": "038c51c5eb9a",
+  "params": [
+   {
+    "key": "pearl",
+    "zh": "日冕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "月亮半径",
+    "type": "range",
+    "from": 19,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "日冕长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 30,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 26,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "shadow/life-steal",
+  "name": "生命汲取",
+  "base": "42d547044f8c",
+  "params": [
+   {
+    "key": "dark",
+    "zh": "暗部颜色",
+    "type": "color",
+    "from": "#2a1040",
+    "to": "#ff0000",
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "orbs",
+    "zh": "血球数量",
+    "type": "int",
+    "from": 7,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "血球大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "飞散距离",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "血滴数量",
+    "type": "int",
+    "from": 14,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/mana-burst",
+  "name": "法力爆发",
+  "base": "4801f85d5b33",
+  "params": [
+   {
+    "key": "runes",
+    "zh": "符文数量",
+    "type": "int",
+    "from": 9,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "冲击环半径",
+    "type": "range",
+    "from": 62,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 96,
+    "to": 288,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/magic-circle-cast",
+  "name": "魔法阵施法",
+  "base": "28c8564b4830",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "法阵半径",
+    "type": "range",
+    "from": 40,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "光柱高度",
+    "type": "range",
+    "from": 192,
+    "to": 300,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "光柱宽度",
+    "type": "range",
+    "from": 11,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数量",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/rune-circle",
+  "name": "符文法阵",
+  "base": "694513d475de",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 46,
+    "to": 92,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数量",
+    "type": "int",
+    "from": 12,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 76,
+    "to": 228,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/arcane-orb",
+  "name": "奥术球",
+  "base": "2d3816192fe2",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 17,
+    "to": 34,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 52,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/arcane-missiles",
+  "name": "奥术飞弹",
+  "base": "f66a06471d35",
+  "params": [
+   {
+    "key": "bolts",
+    "zh": "飞弹数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 152,
+    "to": 300,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "拖尾长度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "弹头大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/arcane-beam",
+  "name": "奥术光束",
+  "base": "9a940cd993ba",
+  "params": [
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 168,
+    "to": 336,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 6,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "strands",
+    "zh": "光丝数量",
+    "type": "int",
+    "from": 3,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 220,
+    "to": 660,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 64,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/portal",
+  "name": "传送门",
+  "base": "c5b5b2aada4d",
+  "params": [
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 17,
+    "to": 51,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 29,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arms",
+    "zh": "旋臂数量",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 60,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/spell-charge",
+  "name": "法术蓄力",
+  "base": "a99bd7a0f24a",
+  "params": [
+   {
+    "key": "size",
+    "zh": "充能球大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "光环数量",
+    "type": "int",
+    "from": 4,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "光条数量",
+    "type": "int",
+    "from": 110,
+    "to": 330,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 56,
+    "to": 168,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/star-fall",
+  "name": "星落",
+  "base": "3f52c0916e9c",
+  "params": [
+   {
+    "key": "stars",
+    "zh": "坠星数量",
+    "type": "int",
+    "from": 11,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "落点范围",
+    "type": "range",
+    "from": 46,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "坠落高度",
+    "type": "range",
+    "from": 124,
+    "to": 220,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "拖尾长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/blink-in",
+  "name": "闪现",
+  "base": "a63ae47313b1",
+  "params": [
+   {
+    "key": "count",
+    "zh": "光屑数量",
+    "type": "int",
+    "from": 230,
+    "to": 690,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 34,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/blink-out",
+  "name": "闪离",
+  "base": "afd9ec8a9b12",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 34,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 110,
+    "to": 220,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "arcane/time-stop",
+  "name": "时停",
+  "base": "efbfb680b35a",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "钟面半径",
+    "type": "range",
+    "from": 26,
+    "to": 52,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 64,
+    "to": 192,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/arrow",
+  "name": "箭矢",
+  "base": "958458bcf2da",
+  "params": [
+   {
+    "key": "wood",
+    "zh": "木材颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "steel",
+    "zh": "钢铁颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风痕颜色",
+    "type": "color",
+    "from": "#b8c8e8",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 36,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "气流线条",
+    "type": "int",
+    "from": 9,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "气流范围",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/magic-missile",
+  "name": "魔法飞弹",
+  "base": "7a6ebde9d137",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 112,
+    "to": 224,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "丝带宽度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wobble",
+    "zh": "蛇形摆动",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/energy-disc",
+  "name": "能量飞盘",
+  "base": "8f963463bf46",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 9,
+    "to": 22.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "teeth",
+    "zh": "锯齿数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 220,
+    "to": 660,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "速度线数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/laser-bolt",
+  "name": "激光弹",
+  "base": "d238c0e6e6d2",
+  "params": [
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "尾部碎线",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "swirl",
+    "zh": "螺旋",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/plasma-shot",
+  "name": "等离子弹",
+  "base": "cf3514d7c580",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 6,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 200,
+    "to": 600,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 44,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 11,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "表面电弧",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/rocket",
+  "name": "火箭弹",
+  "base": "ed3694f4f20b",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "paint",
+    "zh": "涂装颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 120,
+    "to": 360,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "尾焰长度",
+    "type": "range",
+    "from": 22,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "尾焰粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 9,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "烟雾浓度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/homing-missile",
+  "name": "追踪导弹",
+  "base": "bdb311ae8f0b",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "color",
+    "from": "#4a3f69",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "弹道高度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "爆炸大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 70,
+    "to": 210,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/bullet-tracer",
+  "name": "曳光弹",
+  "base": "274f52035414",
+  "params": [
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 120,
+    "to": 360,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 520,
+    "to": 1560,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wobble",
+    "zh": "摆动幅度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/cannonball",
+  "name": "炮弹",
+  "base": "76e7cc188b4c",
+  "params": [
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "iron",
+    "zh": "铁器颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 12,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "炮弹大小",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "硝烟浓度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/muzzle-pistol",
+  "name": "手枪枪口焰",
+  "base": "042ef8a3b850",
+  "params": [
+   {
+    "key": "brass",
+    "zh": "黄铜颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "枪口焰大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 6,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "火药颗粒",
+    "type": "int",
+    "from": 5,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/muzzle-shotgun",
+  "name": "霰弹枪口焰",
+  "base": "a0c57266b329",
+  "params": [
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shell",
+    "zh": "弹壳颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 26,
+    "to": 46,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "pellets",
+    "zh": "弹丸数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散角",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "枪口焰大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/flare",
+  "name": "信号弹",
+  "base": "ced8908c75f1",
+  "params": [
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 150,
+    "to": 300,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "信号星大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "滴落火花",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "projectiles/muzzle-smg",
+  "name": "连射枪焰",
+  "base": "4713c98520b2",
+  "params": [
+   {
+    "key": "brass",
+    "zh": "黄铜颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 26,
+    "to": 52,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rounds",
+    "zh": "射速",
+    "type": "int",
+    "from": 12,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "枪口焰大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "每发火花",
+    "type": "int",
+    "from": 5,
+    "to": 15,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/acid-splash",
+  "name": "酸液飞溅",
+  "base": "4fca9adfa769",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 30,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 26,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 13,
+    "to": 26,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/earth-spike",
+  "name": "地刺",
+  "base": "3ca587b8c7eb",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 62,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "侧刺数量",
+    "type": "int",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/poison-cloud",
+  "name": "毒雾",
+  "base": "009e285a6836",
+  "params": [
+   {
+    "key": "spread",
+    "zh": "毒云大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 36,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "毒雾团数",
+    "type": "int",
+    "from": 5,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/thorns",
+  "name": "荆棘",
+  "base": "446bb3162e6b",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "soil",
+    "zh": "泥土颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 6,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 48,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 104,
+    "to": 200,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "弯钩",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/vine-whip",
+  "name": "藤鞭",
+  "base": "7bfe8684c5f7",
+  "params": [
+   {
+    "key": "thorn",
+    "zh": "尖刺颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "soil",
+    "zh": "泥土颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "卷曲",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 18,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/quake",
+  "name": "地震",
+  "base": "795ff2ef02bf",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 118,
+    "to": 230,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "裂缝宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/spore-burst",
+  "name": "孢子爆发",
+  "base": "c0ea6a3866d8",
+  "params": [
+   {
+    "key": "cap",
+    "zh": "菌盖颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stem",
+    "zh": "菌柄颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "云团数量",
+    "type": "int",
+    "from": 30,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "孢子数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/boulder",
+  "name": "滚石",
+  "base": "b7c9eb56eee5",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 11,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 9,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/healing-bloom",
+  "name": "治愈之花",
+  "base": "b8624328f8b3",
+  "params": [
+   {
+    "key": "petal",
+    "zh": "花瓣颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "heart",
+    "zh": "花心颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "花茎高度",
+    "type": "range",
+    "from": 36,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "petals",
+    "zh": "花瓣数量",
+    "type": "int",
+    "from": 6,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "花朵大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/leaf-storm",
+  "name": "落叶风暴",
+  "base": "8ecd346dacc7",
+  "params": [
+   {
+    "key": "leaves",
+    "zh": "叶片颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "叶片数量",
+    "type": "int",
+    "from": 28,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 24,
+    "to": 56,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 64,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "风线数量",
+    "type": "int",
+    "from": 16,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/root-snare",
+  "name": "根须缠绕",
+  "base": "bbdd01e8c394",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "树根数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 21,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 19,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "curl",
+    "zh": "缠绕圈数",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/tornado",
+  "name": "龙卷风",
+  "base": "c852f247739d",
+  "params": [
+   {
+    "key": "dust",
+    "zh": "尘土颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "leaves",
+    "zh": "叶片颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 112,
+    "to": 220,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 40,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "writhe",
+    "zh": "扭动",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 24,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "nature/toxic-puddle",
+  "name": "毒沼",
+  "base": "639c8756a929",
+  "params": [
+   {
+    "key": "sheen",
+    "zh": "反光颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 42,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "气泡大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 7,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "毒汽数量",
+    "type": "int",
+    "from": 9,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/poof",
+  "name": "烟雾消失",
+  "base": "8182c8e35794",
+  "params": [
+   {
+    "key": "stars",
+    "zh": "星星颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "烟球数量",
+    "type": "int",
+    "from": 9,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "速度线数量",
+    "type": "int",
+    "from": 12,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "烟球大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/summon-rise",
+  "name": "召唤升起",
+  "base": "d6008932ae25",
+  "params": [
+   {
+    "key": "body",
+    "zh": "主体颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "horn",
+    "zh": "犄角颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 36,
+    "to": 64,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 18,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/spawn-portal",
+  "name": "出生传送门",
+  "base": "6910dc34f0e7",
+  "params": [
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 28,
+    "to": 64,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wisps",
+    "zh": "光团数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 1.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/coin-drop",
+  "name": "金币掉落",
+  "base": "6f52b34ff02a",
+  "params": [
+   {
+    "key": "smoke",
+    "zh": "烟雾颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "coins",
+    "zh": "金币数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.35,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/dissolve-burn",
+  "name": "焚尽",
+  "base": "f0c1a746a3e2",
+  "params": [
+   {
+    "key": "ash",
+    "zh": "灰烬颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "火焰高度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/egg-hatch",
+  "name": "破壳",
+  "base": "6cdf3908fc1f",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speckle",
+    "zh": "斑点颜色",
+    "type": "color",
+    "from": "#9a6a52",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "蛋壳碎块",
+    "type": "int",
+    "from": 6,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 14,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 7,
+    "to": 15,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 36,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "spawn/shatter-death",
+  "name": "冰碎",
+  "base": "7adc2b55e951",
+  "params": [
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 22,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎块数量",
+    "type": "int",
+    "from": 64,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "冰刺数量",
+    "type": "int",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "emerge/portal",
+  "name": "传送门",
+  "base": "746d6d8c7387",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 2.4,
+    "to": 7.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "arms",
+    "zh": "旋臂数",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "吸入光点",
+    "type": "int",
+    "from": 60,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "emerge/magic-circle",
+  "name": "魔法阵",
+  "base": "fd4b6f0a0513",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "上升光点",
+    "type": "int",
+    "from": 10,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "emerge/rune-circle",
+  "name": "符文圈",
+  "base": "da8636853840",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 4,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "runes",
+    "zh": "符文数",
+    "type": "int",
+    "from": 12,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转圈数",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "上升光点",
+    "type": "int",
+    "from": 76,
+    "to": 228,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "emerge/ripples",
+  "name": "涟漪",
+  "base": "26f9f20dd7a7",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "涟漪圈数",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "波峰宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "emerge/dark-pool",
+  "name": "黑水池",
+  "base": "ca00cf36126d",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hold",
+    "zh": "持续时长（秒）",
+    "type": "range",
+    "from": 2,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "churn",
+    "zh": "翻涌程度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/splash",
+  "name": "水花",
+  "base": "e66294508199",
+  "params": [
+   {
+    "key": "stone",
+    "zh": "落石",
+    "type": "toggle",
+    "from": true,
+    "to": false,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "水花数量",
+    "type": "int",
+    "from": 12,
+    "to": 28,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 20,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/wave-crash",
+  "name": "浪涌",
+  "base": "422df1357f6b",
+  "params": [
+   {
+    "key": "height",
+    "zh": "浪高",
+    "type": "range",
+    "from": 38,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 46,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/water-jet",
+  "name": "水柱喷射",
+  "base": "f2563fc2440a",
+  "params": [
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 118,
+    "to": 260,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gravity",
+    "zh": "重力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 70,
+    "to": 160,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/geyser",
+  "name": "间歇泉",
+  "base": "c3e8ac925add",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 100,
+    "to": 200,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 34,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 44,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/bubbles",
+  "name": "气泡",
+  "base": "672567a556a3",
+  "params": [
+   {
+    "key": "height",
+    "zh": "水深",
+    "type": "range",
+    "from": 92,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 96,
+    "to": 200,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 46,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "悬浮颗粒",
+    "type": "int",
+    "from": 26,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/drip",
+  "name": "滴水",
+  "base": "5bf16cb7c770",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 62,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "source",
+    "zh": "钟乳石",
+    "type": "toggle",
+    "from": true,
+    "to": false,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 20,
+    "to": 56,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 3,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/fountain",
+  "name": "喷泉",
+  "base": "b5aee46fb82a",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 54,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 36,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "水流数量",
+    "type": "int",
+    "from": 12,
+    "to": 28,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "水雾量",
+    "type": "int",
+    "from": 16,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/rain-splash",
+  "name": "雨打水面",
+  "base": "eada5587ebca",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 92,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "雨滴数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "细雨数量",
+    "type": "int",
+    "from": 16,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/ripples",
+  "name": "涟漪",
+  "base": "41cdae32ebb4",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 60,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "波纹圈数",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/water-orb",
+  "name": "水球",
+  "base": "44b091e00b09",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 19,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 52,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "环绕水珠",
+    "type": "int",
+    "from": 7,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 8,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/waterfall",
+  "name": "瀑布",
+  "base": "27adf37bbe65",
+  "params": [
+   {
+    "key": "height",
+    "zh": "落差",
+    "type": "range",
+    "from": 92,
+    "to": 180,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 13,
+    "to": 39,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "ledge",
+    "zh": "岩台",
+    "type": "toggle",
+    "from": true,
+    "to": false,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 56,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 18,
+    "to": 50,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "water/whirlpool",
+  "name": "漩涡",
+  "base": "7b5b886a6ff3",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 60,
+    "to": 110,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "swirl",
+    "zh": "螺旋",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "泡沫数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/charmed",
+  "name": "魅惑",
+  "base": "bf40f83820bf",
+  "params": [
+   {
+    "key": "count",
+    "zh": "爱心数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 8,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/confused",
+  "name": "混乱",
+  "base": "4d84728f4cdb",
+  "params": [
+   {
+    "key": "marks",
+    "zh": "符号颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "问号数量",
+    "type": "int",
+    "from": 3,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "螺旋大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/cursed",
+  "name": "诅咒",
+  "base": "8c878771a001",
+  "params": [
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "烟团大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stain",
+    "zh": "侵蚀高度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/rage",
+  "name": "狂怒",
+  "base": "ed64ddbc0be4",
+  "params": [
+   {
+    "key": "heat",
+    "zh": "灼热颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "steam",
+    "zh": "蒸汽颜色",
+    "type": "color",
+    "from": "#f2e8ee",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "怒气线数量",
+    "type": "int",
+    "from": 8,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 7,
+    "to": 14,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/sleep",
+  "name": "睡眠",
+  "base": "9d70761b94ca",
+  "params": [
+   {
+    "key": "count",
+    "zh": "Z 的数量",
+    "type": "int",
+    "from": 3,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "漂移幅度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/slowed",
+  "name": "减速",
+  "base": "fddf71a5b9fb",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "表盘半径",
+    "type": "range",
+    "from": 18,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "ticks",
+    "zh": "跳动次数",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 6,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "status/stunned",
+  "name": "眩晕",
+  "base": "b16e6732df0b",
+  "params": [
+   {
+    "key": "birds",
+    "zh": "小鸟颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "beak",
+    "zh": "鸟喙颜色",
+    "type": "color",
+    "from": "#ffae35",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "环绕数量",
+    "type": "int",
+    "from": 5,
+    "to": 9,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "orbit",
+    "zh": "环绕半径",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/emp-blast",
+  "name": "电磁脉冲",
+  "base": "7758647bcfc2",
+  "params": [
+   {
+    "key": "fringe",
+    "zh": "边缘色",
+    "type": "color",
+    "from": "#ff5ad8",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 56,
+    "to": 70,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 7,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "电弧长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "爬弧频率",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "碎屑数量",
+    "type": "int",
+    "from": 70,
+    "to": 200,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/energy-core",
+  "name": "能量核心",
+  "base": "41dab5ff8f96",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "核心半径",
+    "type": "range",
+    "from": 11,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "reach",
+    "zh": "范围",
+    "type": "range",
+    "from": 34,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bolts",
+    "zh": "电弧数量",
+    "type": "int",
+    "from": 2,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 1,
+    "to": 5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/force-field",
+  "name": "力场护罩",
+  "base": "1cf7158c55fd",
+  "params": [
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 44,
+    "to": 77,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "面板大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cracks",
+    "zh": "裂纹数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "branches",
+    "zh": "分叉数",
+    "type": "int",
+    "from": 2,
+    "to": 5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "裂纹长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "闪光频率",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/hologram",
+  "name": "全息投影",
+  "base": "342ae67219aa",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "split",
+    "zh": "故障色",
+    "type": "color",
+    "from": "#ff4fd8",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 50,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "数据粒子数",
+    "type": "int",
+    "from": 18,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "glitch",
+    "zh": "故障强度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/jetpack",
+  "name": "喷气背包",
+  "base": "6a593b651d11",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "火焰宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 10,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 5,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/laser-grid",
+  "name": "激光栅栏",
+  "base": "3f3df7ba05f7",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "立柱间距",
+    "type": "range",
+    "from": 48,
+    "to": 80,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "立柱高度",
+    "type": "range",
+    "from": 64,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "光束数量",
+    "type": "int",
+    "from": 3,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "浮尘数量",
+    "type": "int",
+    "from": 90,
+    "to": 240,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/scanner",
+  "name": "扫描框",
+  "base": "f8ce99ffed44",
+  "params": [
+   {
+    "key": "length",
+    "zh": "括号长度",
+    "type": "range",
+    "from": 7,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "数据密度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": false,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/teleporter-pad",
+  "name": "传送台",
+  "base": "3648bd1dd725",
+  "params": [
+   {
+    "key": "metal",
+    "zh": "金属颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "台面半径",
+    "type": "range",
+    "from": 31,
+    "to": 46,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "光柱高度",
+    "type": "range",
+    "from": 84,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "光环数量",
+    "type": "int",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/tractor-beam",
+  "name": "牵引光束",
+  "base": "d1178b239086",
+  "params": [
+   {
+    "key": "hull",
+    "zh": "船体颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stone",
+    "zh": "碎石颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "光束长度",
+    "type": "range",
+    "from": 84,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "光束宽度",
+    "type": "range",
+    "from": 32,
+    "to": 56,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "debris",
+    "zh": "岩块数量",
+    "type": "int",
+    "from": 7,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rings",
+    "zh": "光环数量",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "scifi/warp-out",
+  "name": "跃迁离场",
+  "base": "6d51e1bb0ca7",
+  "params": [
+   {
+    "key": "width",
+    "zh": "光束宽度",
+    "type": "range",
+    "from": 9,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "目标环半径",
+    "type": "range",
+    "from": 30,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": false,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 22,
+    "to": 66,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星点数量",
+    "type": "int",
+    "from": 14,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/aurora",
+  "name": "极光",
+  "base": "4f6ad4f35052",
+  "params": [
+   {
+    "key": "upper",
+    "zh": "上层光带颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "fold",
+    "zh": "褶皱",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "亮度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 150,
+    "to": 400,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/blizzard",
+  "name": "暴风雪",
+  "base": "493bf694d27f",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "slant",
+    "zh": "斜度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/cherry-blossoms",
+  "name": "樱花雨",
+  "base": "fd753267836c",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "花朵数量",
+    "type": "int",
+    "from": 7,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/clouds",
+  "name": "流云",
+  "base": "ea46f99f38d5",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/falling-leaves",
+  "name": "落叶",
+  "base": "eb0fb973c30b",
+  "params": [
+   {
+    "key": "reds",
+    "zh": "红叶颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "golds",
+    "zh": "黄叶颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sway",
+    "zh": "摇摆",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/fireflies",
+  "name": "萤火虫",
+  "base": "1525b2399e37",
+  "params": [
+   {
+    "key": "grass",
+    "zh": "草地颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "萤火虫数量",
+    "type": "int",
+    "from": 32,
+    "to": 96,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wander",
+    "zh": "游荡",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "blink",
+    "zh": "闪烁",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/fog",
+  "name": "雾气",
+  "base": "c0921922b88e",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/god-rays",
+  "name": "天光",
+  "base": "f7bca4eb37e4",
+  "params": [
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "亮度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sway",
+    "zh": "摇摆",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 160,
+    "to": 480,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/rain",
+  "name": "雨",
+  "base": "8ca9a0b3512b",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/shooting-stars",
+  "name": "流星",
+  "base": "3bef3b212ac8",
+  "params": [
+   {
+    "key": "sky",
+    "zh": "夜空颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 130,
+    "to": 400,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/snow",
+  "name": "雪",
+  "base": "61118806ac68",
+  "params": [
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风力",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "speed",
+    "zh": "速度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "weather/storm",
+  "name": "暴风雨",
+  "base": "1a591bf91717",
+  "params": [
+   {
+    "key": "bolt",
+    "zh": "闪电颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wind",
+    "zh": "风力",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/chest-open",
+  "name": "开启宝箱",
+  "base": "031a64a07171",
+  "params": [
+   {
+    "key": "wood",
+    "zh": "木材颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "coins",
+    "zh": "金币数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "gems",
+    "zh": "宝石数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 9,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "光芒长度",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "喷出力度",
+    "type": "range",
+    "from": 1,
+    "to": 1.4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/coin-spin",
+  "name": "旋转金币",
+  "base": "aa9505cb0e59",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 17,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 5,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/collect-burst",
+  "name": "拾取闪光",
+  "base": "02bc53102de1",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 14,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 7,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/crystal-shard",
+  "name": "水晶碎片",
+  "base": "c9d7b8d8dcf3",
+  "params": [
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 3,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "环绕半径",
+    "type": "range",
+    "from": 15,
+    "to": 28,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 27,
+    "to": 45,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/gem-spin",
+  "name": "旋转宝石",
+  "base": "18f302d3f4e3",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 19,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 8,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/heart-pickup",
+  "name": "爱心",
+  "base": "c697f3a3ffb7",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 18,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "小心数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/key-glint",
+  "name": "钥匙闪光",
+  "base": "4eeb37c684f1",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 19,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "闪光数量",
+    "type": "int",
+    "from": 4,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/loot-beam",
+  "name": "掉落光柱",
+  "base": "e8c90491d441",
+  "params": [
+   {
+    "key": "height",
+    "zh": "高度",
+    "type": "range",
+    "from": 150,
+    "to": 300,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "光环半径",
+    "type": "range",
+    "from": 24,
+    "to": 46,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 30,
+    "to": 90,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/potion",
+  "name": "药水",
+  "base": "e9c8269c1fe8",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 17,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 10,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/power-star",
+  "name": "能量星",
+  "base": "cf3c5c0be3c6",
+  "params": [
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 10,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "光芒长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 18,
+    "to": 54,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "pickups/xp-orb",
+  "name": "经验球",
+  "base": "7074f00f9709",
+  "params": [
+   {
+    "key": "radius",
+    "zh": "轨迹大小",
+    "type": "range",
+    "from": 16,
+    "to": 32,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "拖尾长度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 16,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/bat",
+  "name": "蝙蝠",
+  "base": "ec51a0a1f6b5",
+  "params": [
+   {
+    "key": "eyes",
+    "zh": "眼睛颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "flaps",
+    "zh": "振翅次数",
+    "type": "int",
+    "from": 6,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "飞行范围",
+    "type": "range",
+    "from": 22,
+    "to": 44,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 9,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/bird",
+  "name": "飞鸟",
+  "base": "d5dbc4b4ff70",
+  "params": [
+   {
+    "key": "breast",
+    "zh": "胸羽颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "flaps",
+    "zh": "振翅次数",
+    "type": "int",
+    "from": 4,
+    "to": 8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/butterfly",
+  "name": "蝴蝶",
+  "base": "06c7493684b4",
+  "params": [
+   {
+    "key": "spots",
+    "zh": "斑纹颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "飞行范围",
+    "type": "range",
+    "from": 30,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "上下范围",
+    "type": "range",
+    "from": 12,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 56,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/eyeball",
+  "name": "魔眼",
+  "base": "926831fa9dff",
+  "params": [
+   {
+    "key": "flesh",
+    "zh": "血肉颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "iris",
+    "zh": "瞳孔颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 48,
+    "to": 144,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 8,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 19,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/fish-school",
+  "name": "鱼群",
+  "base": "83b49dfab8f6",
+  "params": [
+   {
+    "key": "stripe",
+    "zh": "条纹颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "count",
+    "zh": "鱼的数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 9,
+    "to": 27,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/flying-skull",
+  "name": "炎骷髅",
+  "base": "e47258eca2a2",
+  "params": [
+   {
+    "key": "bone",
+    "zh": "骨骼颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 40,
+    "to": 100,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "floor",
+    "zh": "地面效果",
+    "type": "toggle",
+    "from": true,
+    "to": false,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "火焰高度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "embers",
+    "zh": "余烬数量",
+    "type": "int",
+    "from": 24,
+    "to": 72,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/frog",
+  "name": "青蛙",
+  "base": "fc62943216a4",
+  "params": [
+   {
+    "key": "belly",
+    "zh": "腹部颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "起跳高度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/ghost",
+  "name": "幽灵",
+  "base": "9bc7b3de4039",
+  "params": [
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 14,
+    "to": 42,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "飘动幅度",
+    "type": "range",
+    "from": 4,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "motes",
+    "zh": "光点数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/jellyfish",
+  "name": "水母",
+  "base": "c533eaebcc7e",
+  "params": [
+   {
+    "key": "glow",
+    "zh": "光晕颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "tendrils",
+    "zh": "触须数量",
+    "type": "int",
+    "from": 9,
+    "to": 18,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "长度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "bubbles",
+    "zh": "气泡数量",
+    "type": "int",
+    "from": 7,
+    "to": 21,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/slime",
+  "name": "史莱姆",
+  "base": "5971a44b6e71",
+  "params": [
+   {
+    "key": "hop",
+    "zh": "跳跃高度",
+    "type": "range",
+    "from": 24,
+    "to": 96,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "drops",
+    "zh": "液滴数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/snake",
+  "name": "游蛇",
+  "base": "0759d4e7510b",
+  "params": [
+   {
+    "key": "belly",
+    "zh": "腹部颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "length",
+    "zh": "身体长度",
+    "type": "range",
+    "from": 70,
+    "to": 140,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "隆起高度",
+    "type": "range",
+    "from": 7,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "waves",
+    "zh": "波数",
+    "type": "int",
+    "from": 2,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "critters/wisp",
+  "name": "鬼火精灵",
+  "base": "eb2805f6c10d",
+  "params": [
+   {
+    "key": "hover",
+    "zh": "悬浮高度",
+    "type": "range",
+    "from": 36,
+    "to": 63,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "飞行范围",
+    "type": "range",
+    "from": 34,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "火焰尾长",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 26,
+    "to": 78,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/achievement",
+  "name": "成就达成",
+  "base": "9127e2f1397b",
+  "params": [
+   {
+    "key": "ribbon",
+    "zh": "绶带颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/coin-collect",
+  "name": "金币入账",
+  "base": "5e8fb0699a94",
+  "params": [
+   {
+    "key": "count",
+    "zh": "收集金币数",
+    "type": "int",
+    "from": 10,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "from",
+    "zh": "起始总数",
+    "type": "int",
+    "from": 12,
+    "to": 99,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spread",
+    "zh": "扩散",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/combo-counter",
+  "name": "连击数",
+  "base": "b9c2cf3401e9",
+  "params": [
+   {
+    "key": "count",
+    "zh": "连击数",
+    "type": "int",
+    "from": 5,
+    "to": 99,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "速度线数量",
+    "type": "int",
+    "from": 18,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/confetti",
+  "name": "彩带礼花",
+  "base": "9c2766be6388",
+  "params": [
+   {
+    "key": "count",
+    "zh": "纸屑数量",
+    "type": "int",
+    "from": 46,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "ribbons",
+    "zh": "彩带数量",
+    "type": "int",
+    "from": 4,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/countdown",
+  "name": "倒计时",
+  "base": "7bb37e2b005b",
+  "params": [
+   {
+    "key": "go",
+    "zh": "结束字颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "from",
+    "zh": "起始数字",
+    "type": "int",
+    "from": 3,
+    "to": 1,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rays",
+    "zh": "光芒数量",
+    "type": "int",
+    "from": 18,
+    "to": 48,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/crit-number",
+  "name": "暴击数字",
+  "base": "95e013c1a10b",
+  "params": [
+   {
+    "key": "tips",
+    "zh": "尖角数量",
+    "type": "int",
+    "from": 13,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "速度线数量",
+    "type": "int",
+    "from": 18,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/damage-number",
+  "name": "伤害数字",
+  "base": "07c44f69d446",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "rise",
+    "zh": "上升",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "尖刺数量",
+    "type": "int",
+    "from": 9,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/exclamation",
+  "name": "惊叹号",
+  "base": "aa7c4536177c",
+  "params": [
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spring",
+    "zh": "弹跳",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/health-bar-hit",
+  "name": "血条扣减",
+  "base": "0867e229c67c",
+  "params": [
+   {
+    "key": "from",
+    "zh": "扣减前血量",
+    "type": "range",
+    "from": 0.8,
+    "to": 1,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "to",
+    "zh": "扣减后血量",
+    "type": "range",
+    "from": 0.45,
+    "to": 1,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "cells",
+    "zh": "格数",
+    "type": "int",
+    "from": 10,
+    "to": 20,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "chips",
+    "zh": "碎屑数量",
+    "type": "int",
+    "from": 12,
+    "to": 40,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/heart-lost",
+  "name": "失去爱心",
+  "base": "00ef4c5bf0ff",
+  "params": [
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/level-up",
+  "name": "升级",
+  "base": "cd6fd025026b",
+  "params": [
+   {
+    "key": "strands",
+    "zh": "光丝数量",
+    "type": "int",
+    "from": 9,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "宽度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "ui/quest-complete",
+  "name": "任务完成",
+  "base": "07b2b377e194",
+  "params": [
+   {
+    "key": "ribbon",
+    "zh": "绶带颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stars",
+    "zh": "星星数量",
+    "type": "int",
+    "from": 12,
+    "to": 36,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 1.6,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/blinds",
+  "name": "百叶窗",
+  "base": "09134a895f42",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "slats",
+    "zh": "叶片数",
+    "type": "int",
+    "from": 12,
+    "to": 30,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "stagger",
+    "zh": "错落",
+    "type": "range",
+    "from": 1,
+    "to": 1.2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "dust",
+    "zh": "浮尘量",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/burn-away",
+  "name": "烧穿",
+  "base": "390a1031c7f6",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "height",
+    "zh": "火舌高度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/crt-off",
+  "name": "关屏",
+  "base": "7e37457d930a",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "亮度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "wobble",
+    "zh": "摆动幅度",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "crackle",
+    "zh": "噪点",
+    "type": "range",
+    "from": 1,
+    "to": 5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "smear",
+    "zh": "拖影",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/diamond-wipe",
+  "name": "菱格擦除",
+  "base": "5cfc7e9999c3",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "slant",
+    "zh": "斜度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jitter",
+    "zh": "随机错落",
+    "type": "range",
+    "from": 1,
+    "to": 6,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/glitch-wipe",
+  "name": "故障擦除",
+  "base": "a29cc2c886d4",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "split",
+    "zh": "故障色",
+    "type": "color",
+    "from": "#ff2d6f",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "条带粗细",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "jag",
+    "zh": "锯齿",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shift",
+    "zh": "色散",
+    "type": "range",
+    "from": 1,
+    "to": 4,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "lines",
+    "zh": "碎线数量",
+    "type": "int",
+    "from": 4,
+    "to": 16,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/iris",
+  "name": "圆形收拢",
+  "base": "e1d7acdcedb7",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "radius",
+    "zh": "半径",
+    "type": "range",
+    "from": 24,
+    "to": 60,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "边框宽度",
+    "type": "range",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparkcount",
+    "zh": "火花数量",
+    "type": "int",
+    "from": 40,
+    "to": 120,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/pixel-dissolve",
+  "name": "像素溶解",
+  "base": "6cda11eee363",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "size",
+    "zh": "大小",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "glint",
+    "zh": "闪光",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "dust",
+    "zh": "像素尘",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/shatter-wipe",
+  "name": "碎裂擦除",
+  "base": "867dfb35c18a",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "shards",
+    "zh": "碎片数量",
+    "type": "int",
+    "from": 13,
+    "to": 24,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "power",
+    "zh": "力度",
+    "type": "range",
+    "from": 1,
+    "to": 2.5,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/slash-wipe",
+  "name": "斩切擦除",
+  "base": "5c91eb3bec05",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "sparks",
+    "zh": "火花颜色",
+    "type": "palette",
+    "from": "",
+    "to": "fire",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "slant",
+    "zh": "斜度",
+    "type": "range",
+    "from": 1,
+    "to": 2,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "density",
+    "zh": "火花密度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "thickness",
+    "zh": "粗细",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "transitions/star-iris",
+  "name": "星形收拢",
+  "base": "72e650a2d533",
+  "params": [
+   {
+    "key": "color",
+    "zh": "遮幕颜色",
+    "type": "color",
+    "from": "#0b0a10",
+    "to": "#ff0000",
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spikes",
+    "zh": "角数",
+    "type": "int",
+    "from": 5,
+    "to": 12,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "inner",
+    "zh": "内径",
+    "type": "range",
+    "from": 0.46,
+    "to": 0.8,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "spin",
+    "zh": "旋转速度",
+    "type": "range",
+    "from": 1,
+    "to": 3,
+    "changed": true,
+    "failed": false
+   },
+   {
+    "key": "width",
+    "zh": "金边宽度",
+    "type": "range",
+    "from": 4,
+    "to": 10,
+    "changed": true,
+    "failed": false
+   }
+  ]
+ },
+ {
+  "id": "moves/arrow-shot",
+  "name": "箭矢射击",
+  "base": "bf95684298ee",
+  "params": []
+ },
+ {
+  "id": "moves/dash-strike",
+  "name": "冲刺斩",
+  "base": "635ca4f51e36",
+  "params": []
+ },
+ {
+  "id": "moves/fireball-throw",
+  "name": "火球投掷",
+  "base": "70cab40c663d",
+  "params": []
+ },
+ {
+  "id": "moves/ice-lance-throw",
+  "name": "冰枪投掷",
+  "base": "118edf63f4a1",
+  "params": []
+ },
+ {
+  "id": "moves/meteor-call",
+  "name": "陨石召唤",
+  "base": "9045cc250086",
+  "params": []
+ },
+ {
+  "id": "moves/pistol-shots",
+  "name": "手枪连射",
+  "base": "6a786d5fef5f",
+  "params": []
+ },
+ {
+  "id": "moves/rocket-launcher",
+  "name": "火箭轰击",
+  "base": "f960b2820e07",
+  "params": []
+ },
+ {
+  "id": "moves/sword-combo",
+  "name": "剑技连击",
+  "base": "e72af70490a6",
+  "params": []
+ }
+]

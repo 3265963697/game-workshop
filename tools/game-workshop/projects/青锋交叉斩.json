@@ -1,0 +1,31 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "青锋交叉斩",
+  "layers": [
+    {
+      "id": "teal-cross-slash",
+      "type": "vfxgen",
+      "name": "青锋交叉斩",
+      "visible": true,
+      "presetId": "vfxgen/teal-cross-slash",
+      "options": {
+        "palette": "teal-cross-slash",
+        "seed": 1
+      }
+    }
+  ],
+  "activeId": "teal-cross-slash",
+  "canvas": {
+    "w": 164,
+    "h": 108,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 164,
+    "h": 108
+  },
+  "savedAt": "2026-12-11T07:04:40.527Z"
+}

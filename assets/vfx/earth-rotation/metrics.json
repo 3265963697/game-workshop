@@ -1,0 +1,68 @@
+{
+ "effect": "地球 · 连续自转",
+ "size": [
+  168,
+  168
+ ],
+ "origin": [
+  84,
+  84
+ ],
+ "fps": 24,
+ "frames": 192,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 2352,
+  "h": 2352
+ },
+ "columns": 14,
+ "rows": 14,
+ "peakFrame": 0,
+ "peakInk": 67.52,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -79,
+  "y": -79,
+  "width": 156,
+  "height": 156
+ },
+ "firstLastInk": [
+  67.52,
+  67.52
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 72,
+   "maxLightPct": 0,
+   "minEdgePx": 3,
+   "maxColors": 60000
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 67.5241,
+    "frame": 0
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 5,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 7818,
+    "frame": 27
+   }
+  }
+ },
+ "warnings": [
+  "峰值墨量 67.52% 偏高，可能糊成一团"
+ ]
+}

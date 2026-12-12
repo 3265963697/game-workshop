@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/earth/moon-rotation.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 60, "maxLightPct": 0, "minEdgePx": 4, "maxColors": 7 }
+}

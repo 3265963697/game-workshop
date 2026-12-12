@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "https://ai.pocketcity.com/v1/images/generations",
+  "prompt": "Create one standalone game character sprite: a grounded WESTERN EUROPEAN medieval knight, a professional foot soldier wearing visibly Western late medieval steel plate armor, holding one very long Western European straight double-edged longsword. NOT Japanese armor, no katana. Side-view sprite for a 2D side-scrolling game. Stationary relaxed but alert standing idle, full body in strict orthographic side profile, facing SCREEN RIGHT. Face in profile with nose, chin, and one visible eye toward the right, head slightly raised, shoulders and hips also side-on. Both feet planted at the same ground height, mildly staggered, no walking, no running, no lunge or attack. Adult, rugged realistic sprite proportions, about 5.5 to 6 heads tall; not chibi.\nHistorically inspired shape language: open dark steel sallet with a short rear tail and one visible face, layered angular pauldrons, articulated gauntlets, curved Western plate breastplate, short crimson surcoat fabric visible beneath the plate, steel tassets, greaves and sabatons. Clean believable armor silhouette, restrained cool steel color ramps with warm muted burgundy cloth. No crown, horns, oversized pauldrons, cape, shield, extra characters, or bright fantasy ornament.\nBoth hands clearly grasp the nearly horizontal elongated leather hilt at hip height, with the rightmost hand behind the recognizable straight crossguard. The single unsheathed, slender, absolutely straight steel blade with a subtle center fuller extends far in front to the RIGHT at a shallow downward angle. The blade itself is clearly long, about 75 to 85 percent of the soldier's standing height, visibly separate from the silhouette; keep its sharp tip and entire length inside the frame. Classic narrow straight double-edge profile, practical proportions, a small pommel and straight crossguard. No glow, no sparks, no swing or speed lines.\nDeliberate square pixel clusters, authentic detailed hand-pixeled 16-bit game sprite look on an approximately 128 by 128 native grid, restrained color ramps, hard stair-step edges, no smoothing, no gradients. Square composition with left-of-center knight and long sword filling the right half. Character, boots, hands, and blade completely visible, generous clear margin all around. Use genuine alpha transparency for the entire background, including between the legs and around the blade. No cast shadow or glow at all; if alpha is not possible, use a completely flat #FF00FF background. No writing, no scenery, no sheet, no ground line, no panel.\n",
+  "http_status": 200,
+  "requested_size": "1024x1024",
+  "requested_n": 1,
+  "completed_at_utc": "2026-12-08T09:05:34.635708+00:00",
+  "generation_seconds": 37.16,
+  "outputs": [
+    {
+      "path": "knight-soldier-longsword-right-gpt-image-2.5-sunburst-20261208T090534Z-a95e31c9-1.png",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1010222,
+      "sha256": "3231eaf0d31fbd8f419107a87831e5c74bd2a3c3e7a2eeafd609e4ba1f4db7d6",
+      "decoded_rgba_sha256": "0fc2bdc45e4cddc5ea3f68c90abfecbbdd0e6138b014c444c809ac8bba9bc1de"
+    }
+  ]
+}

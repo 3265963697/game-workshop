@@ -1,0 +1,392 @@
+[
+ {
+  "group": "剑身",
+  "key": "length",
+  "zh": "总长",
+  "type": "range",
+  "from": 88,
+  "to": 200,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "bladeWidth",
+  "zh": "剑身宽",
+  "type": "range",
+  "from": 5,
+  "to": 41,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "profile",
+  "zh": "轮廓",
+  "type": "select",
+  "from": "straight",
+  "to": "taper",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "taper",
+  "zh": "轮廓强度",
+  "type": "range",
+  "from": 0.3,
+  "to": 1,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "tip",
+  "zh": "剑尖",
+  "type": "select",
+  "from": "point",
+  "to": "long",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "tipLength",
+  "zh": "剑尖长",
+  "type": "range",
+  "from": 1.2,
+  "to": 4,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "fuller",
+  "zh": "剑脊",
+  "type": "select",
+  "from": "ridge",
+  "to": "flat",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "bevel",
+  "zh": "刃口亮边",
+  "type": "range",
+  "from": 1,
+  "to": 3,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "blade",
+  "zh": "剑身色",
+  "type": "color",
+  "from": "#5fb4ff",
+  "to": "#ff0000",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "bladeTone",
+  "zh": "明暗",
+  "type": "range",
+  "from": 0,
+  "to": 2,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "fade",
+  "zh": "渐变",
+  "type": "range",
+  "from": 0,
+  "to": 1,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑身",
+  "key": "outline",
+  "zh": "描边",
+  "type": "toggle",
+  "from": true,
+  "to": false,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "channelWidth",
+  "zh": "槽宽",
+  "type": "range",
+  "from": 3,
+  "to": 25,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "channelEnd",
+  "zh": "槽尾",
+  "type": "select",
+  "from": "point",
+  "to": "round",
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "runes",
+  "zh": "符文",
+  "type": "select",
+  "from": "none",
+  "to": "futhark",
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "runeScale",
+  "zh": "符文大小",
+  "type": "range",
+  "from": 1,
+  "to": 3,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "runeGap",
+  "zh": "符文间距",
+  "type": "range",
+  "from": 3,
+  "to": 12,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "rune",
+  "zh": "符文色",
+  "type": "color",
+  "from": "#7ff3ff",
+  "to": "#ff0000",
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "runeGlow",
+  "zh": "符文发光",
+  "type": "range",
+  "from": 1,
+  "to": 2,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "符文（需血槽）",
+  "key": "seed",
+  "zh": "符文种子",
+  "type": "range",
+  "from": 1,
+  "to": 99,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "guard",
+  "zh": "样式",
+  "type": "select",
+  "from": "crescent",
+  "to": "none",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "guardWidth",
+  "zh": "宽度",
+  "type": "range",
+  "from": 15,
+  "to": 71,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "guardThick",
+  "zh": "厚度",
+  "type": "range",
+  "from": 2,
+  "to": 7,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "guardCurve",
+  "zh": "弯曲",
+  "type": "range",
+  "from": -3,
+  "to": 8,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "discRing",
+  "zh": "圆盘镂空",
+  "type": "range",
+  "from": 0,
+  "to": 8,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "护手",
+  "key": "metal",
+  "zh": "金属色",
+  "type": "color",
+  "from": "#3b78d8",
+  "to": "#ff0000",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "宝石",
+  "key": "gem",
+  "zh": "显示",
+  "type": "toggle",
+  "from": true,
+  "to": false,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "宝石",
+  "key": "gemShape",
+  "zh": "形状",
+  "type": "select",
+  "from": "round",
+  "to": "square",
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "宝石",
+  "key": "gemSize",
+  "zh": "大小(0自动)",
+  "type": "range",
+  "from": 0,
+  "to": 8,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "宝石",
+  "key": "gemColor",
+  "zh": "宝石色",
+  "type": "color",
+  "from": "#7ff3ff",
+  "to": "#ff0000",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑格（护手下方衔接件）",
+  "key": "collarWidth",
+  "zh": "宽度(0无)",
+  "type": "range",
+  "from": 0,
+  "to": 61,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑格（护手下方衔接件）",
+  "key": "collarHeight",
+  "zh": "高度",
+  "type": "range",
+  "from": 3,
+  "to": 12,
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "剑格（护手下方衔接件）",
+  "key": "collarShape",
+  "zh": "形状",
+  "type": "select",
+  "from": "rect",
+  "to": "taper",
+  "changed": false,
+  "failed": false
+ },
+ {
+  "group": "剑柄",
+  "key": "gripLength",
+  "zh": "柄长",
+  "type": "range",
+  "from": 15,
+  "to": 40,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑柄",
+  "key": "gripWidth",
+  "zh": "柄宽",
+  "type": "range",
+  "from": 3,
+  "to": 6,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑柄",
+  "key": "grip",
+  "zh": "柄色",
+  "type": "color",
+  "from": "#1d2f66",
+  "to": "#ff0000",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑柄",
+  "key": "pommel",
+  "zh": "柄头",
+  "type": "select",
+  "from": "ball",
+  "to": "none",
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "剑柄",
+  "key": "pommelSize",
+  "zh": "柄头大小",
+  "type": "range",
+  "from": 1,
+  "to": 4,
+  "changed": true,
+  "failed": false
+ },
+ {
+  "group": "发光",
+  "key": "glow",
+  "zh": "剑身光",
+  "type": "range",
+  "from": 1,
+  "to": 2,
+  "changed": true,
+  "failed": false
+ }
+]

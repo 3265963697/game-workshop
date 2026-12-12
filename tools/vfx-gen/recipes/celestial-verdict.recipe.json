@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "fx": "fx/holy/celestial-verdict.js",
+  "opts": { "seed": 91, "sealSize": 1, "intensity": 1 },
+  "render": { "fps": 30, "seed": 91, "gif": true, "gifbg": "#0d1118" },
+  "budget": { "maxInkPct": 30, "maxLightPct": 20, "minEdgePx": 3, "maxColors": 750 }
+}

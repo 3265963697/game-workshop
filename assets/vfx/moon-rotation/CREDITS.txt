@@ -1,0 +1,6 @@
+Lunar color map: NASA Goddard Space Flight Center Scientific Visualization Studio / Ernie Wright.
+Source: CGI Moon Kit, https://svs.gsfc.nasa.gov/4720/
+Original map: https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_2k.tif
+Based on Lunar Reconnaissance Orbiter Camera data.
+Use guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+Changes: filtered and downsampled to grayscale, reprojected onto a rotating sphere, shaded with seven swatches, and rendered on a transparent 64x64 grid.

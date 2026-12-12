@@ -1,0 +1,66 @@
+{
+ "effect": "篝火循环",
+ "size": [
+  32,
+  40
+ ],
+ "origin": [
+  16,
+  40
+ ],
+ "fps": 20,
+ "frames": 18,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 160,
+  "h": 160
+ },
+ "columns": 5,
+ "rows": 4,
+ "peakFrame": 3,
+ "peakInk": 39.22,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": true,
+ "bounds": {
+  "x": -11,
+  "y": -38,
+  "width": 23,
+  "height": 38
+ },
+ "firstLastInk": [
+  38.44,
+  37.89
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 40,
+   "maxLightPct": 0,
+   "minEdgePx": 0,
+   "maxColors": 9
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 39.2188,
+    "frame": 3
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 0,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 8,
+    "frame": 7
+   }
+  }
+ },
+ "warnings": []
+}

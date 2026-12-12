@@ -1,0 +1,32 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "像素方块转场",
+  "layers": [
+    {
+      "id": "pixel-block-transition",
+      "type": "vfxgen",
+      "name": "像素方块转场",
+      "visible": true,
+      "presetId": "vfxgen/pixel-block-transition",
+      "options": {
+        "palette": "pixel-block-transition",
+        "seed": 1,
+        "tilePx": 10
+      }
+    }
+  ],
+  "activeId": "pixel-block-transition",
+  "canvas": {
+    "w": 320,
+    "h": 180,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 320,
+    "h": 180
+  },
+  "savedAt": "2026-12-11T06:34:31.127Z"
+}

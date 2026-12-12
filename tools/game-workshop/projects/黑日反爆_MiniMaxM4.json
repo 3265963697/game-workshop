@@ -1,0 +1,272 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "黑日反爆_MiniMaxM4",
+  "layers": [
+    {
+      "id": "Cmxhbi5ppkk",
+      "type": "image",
+      "name": "黑日反爆_MiniMaxM4",
+      "visible": true,
+      "assetId": "amxhbi5n1ioa",
+      "srcFrames": [
+        {
+          "path": "assets/amxhbi5n1ioa/000.png",
+          "url": "/assets/amxhbi5n1ioa/000.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/001.png",
+          "url": "/assets/amxhbi5n1ioa/001.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/002.png",
+          "url": "/assets/amxhbi5n1ioa/002.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/003.png",
+          "url": "/assets/amxhbi5n1ioa/003.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/004.png",
+          "url": "/assets/amxhbi5n1ioa/004.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/005.png",
+          "url": "/assets/amxhbi5n1ioa/005.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/006.png",
+          "url": "/assets/amxhbi5n1ioa/006.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/007.png",
+          "url": "/assets/amxhbi5n1ioa/007.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/008.png",
+          "url": "/assets/amxhbi5n1ioa/008.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/009.png",
+          "url": "/assets/amxhbi5n1ioa/009.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/010.png",
+          "url": "/assets/amxhbi5n1ioa/010.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/011.png",
+          "url": "/assets/amxhbi5n1ioa/011.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/012.png",
+          "url": "/assets/amxhbi5n1ioa/012.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/013.png",
+          "url": "/assets/amxhbi5n1ioa/013.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/014.png",
+          "url": "/assets/amxhbi5n1ioa/014.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/015.png",
+          "url": "/assets/amxhbi5n1ioa/015.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/016.png",
+          "url": "/assets/amxhbi5n1ioa/016.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/017.png",
+          "url": "/assets/amxhbi5n1ioa/017.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/018.png",
+          "url": "/assets/amxhbi5n1ioa/018.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/019.png",
+          "url": "/assets/amxhbi5n1ioa/019.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/020.png",
+          "url": "/assets/amxhbi5n1ioa/020.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/021.png",
+          "url": "/assets/amxhbi5n1ioa/021.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/022.png",
+          "url": "/assets/amxhbi5n1ioa/022.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/023.png",
+          "url": "/assets/amxhbi5n1ioa/023.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/024.png",
+          "url": "/assets/amxhbi5n1ioa/024.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/025.png",
+          "url": "/assets/amxhbi5n1ioa/025.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/026.png",
+          "url": "/assets/amxhbi5n1ioa/026.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/027.png",
+          "url": "/assets/amxhbi5n1ioa/027.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/028.png",
+          "url": "/assets/amxhbi5n1ioa/028.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/029.png",
+          "url": "/assets/amxhbi5n1ioa/029.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/030.png",
+          "url": "/assets/amxhbi5n1ioa/030.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/031.png",
+          "url": "/assets/amxhbi5n1ioa/031.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/032.png",
+          "url": "/assets/amxhbi5n1ioa/032.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/033.png",
+          "url": "/assets/amxhbi5n1ioa/033.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/034.png",
+          "url": "/assets/amxhbi5n1ioa/034.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        },
+        {
+          "path": "assets/amxhbi5n1ioa/035.png",
+          "url": "/assets/amxhbi5n1ioa/035.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40
+        }
+      ]
+    }
+  ],
+  "activeId": "Cmxhbi5ppkk",
+  "canvas": null,
+  "base": null,
+  "savedAt": "2026-12-10T08:53:02.938Z"
+}

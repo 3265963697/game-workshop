@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "flame-breath-triple-slash",
+      "role": "2D 像素游戏特效",
+      "path": "sheet.png",
+      "metadata": "sheet.json",
+      "frame_sequence": "frames/f000.png ～ frames/f047.png",
+      "preview": "preview.gif",
+      "technical": {
+        "frame_dimensions": [288, 208],
+        "atlas_dimensions": [1728, 1664],
+        "alpha": true,
+        "anchor_px": [141, 171],
+        "frames": 48,
+        "fps": 30,
+        "duration_ms": 1600,
+        "loop": false,
+        "filtering": "nearest",
+        "facing": "right",
+        "collision": "none"
+      },
+      "timing_ms": { "sweep_start": 100, "rising_slash_start": 397, "heavy_slash_start": 750, "impact": 1000 },
+      "source": {
+        "kind": "original-procedural",
+        "url_or_tool": "vfx-gen / flame-breath-triple-slash.recipe.json",
+        "reference": "《鬼灭之刃》炎之呼吸的白热刀锋、朱红外焰和余烬",
+        "license": "原创程序绘制，未使用原作截图、角色图或第三方贴图。pixelfx 渲染内核沿用其 MIT 声明。"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "workshop_preview_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

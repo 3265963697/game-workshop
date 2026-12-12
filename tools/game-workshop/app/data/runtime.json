@@ -1,0 +1,11425 @@
+{
+ "trail/moon": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "frost",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "moon",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "frost"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {
+   "moon": [
+    {
+     "id": "shape",
+     "specs": [
+      {
+       "key": "belly",
+       "type": "range",
+       "default": 0.85,
+       "min": 0.2,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "bodyK",
+       "type": "range",
+       "default": 2.2,
+       "min": 1,
+       "max": 6,
+       "step": 0.1
+      },
+      {
+       "key": "tipSharp",
+       "type": "range",
+       "default": 0.85,
+       "min": 0,
+       "max": 2.5,
+       "step": 0.05
+      },
+      {
+       "key": "rootPow",
+       "type": "range",
+       "default": 6,
+       "min": 1,
+       "max": 12,
+       "step": 0.5
+      }
+     ]
+    },
+    {
+     "id": "teeth",
+     "specs": [
+      {
+       "key": "teeth",
+       "type": "range",
+       "default": 0.97,
+       "min": 0,
+       "max": 2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "teethN",
+       "type": "int",
+       "default": 10,
+       "min": 2,
+       "max": 30,
+       "step": 1
+      },
+      {
+       "key": "teethSharp",
+       "type": "range",
+       "default": 1.4,
+       "min": 0.4,
+       "max": 4,
+       "step": 0.1
+      },
+      {
+       "key": "teethHarm",
+       "type": "range",
+       "default": 0.86,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "tipFade",
+       "type": "range",
+       "default": 0.8,
+       "min": 0,
+       "max": 3,
+       "step": 0.05
+      }
+     ]
+    },
+    {
+     "id": "color",
+     "specs": [
+      {
+       "key": "rimTone",
+       "type": "select",
+       "default": "white",
+       "options": [
+        "body",
+        "trans",
+        "white"
+       ]
+      },
+      {
+       "key": "rim",
+       "type": "range",
+       "default": 0.115,
+       "min": 0,
+       "max": 0.4,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "rimPow",
+       "type": "range",
+       "default": 1.1,
+       "min": 0.1,
+       "max": 3,
+       "step": 0.05
+      },
+      {
+       "key": "innerRim",
+       "type": "range",
+       "default": 0,
+       "min": 0,
+       "max": 0.3,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteIn",
+       "type": "range",
+       "default": 0.23,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteOut",
+       "type": "range",
+       "default": 0.5,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transIn",
+       "type": "range",
+       "default": 0.12,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transOut",
+       "type": "range",
+       "default": 0.78,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "colorPow",
+       "type": "range",
+       "default": 1.9,
+       "min": 0.3,
+       "max": 5,
+       "step": 0.05
+      },
+      {
+       "key": "colorJit",
+       "type": "range",
+       "default": 0.485,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "blend",
+       "type": "range",
+       "default": 0.097,
+       "min": 0,
+       "max": 0.5,
+       "step": 0.005,
+       "unit": "percent"
+      }
+     ]
+    },
+    {
+     "id": "sparks",
+     "specs": [
+      {
+       "key": "sparks",
+       "type": "int",
+       "default": 0,
+       "min": 0,
+       "max": 300,
+       "step": 1
+      },
+      {
+       "key": "sparkSize",
+       "type": "range",
+       "default": 1,
+       "min": 0.3,
+       "max": 6,
+       "step": 0.1,
+       "unit": "px"
+      },
+      {
+       "key": "sparkLife",
+       "type": "range",
+       "default": 1.2,
+       "min": 0.1,
+       "max": 4,
+       "step": 0.05
+      },
+      {
+       "key": "sparkSpeed",
+       "type": "range",
+       "default": 0.46,
+       "min": 0,
+       "max": 2,
+       "step": 0.01
+      },
+      {
+       "key": "sparkSpread",
+       "type": "range",
+       "default": 0.3,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "sparkTwinkle",
+       "type": "range",
+       "default": 0.38,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "trail/bloodMoon": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "bloodmoon",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "bloodMoon",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "bloodmoon"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {
+   "moon": [
+    {
+     "id": "shape",
+     "specs": [
+      {
+       "key": "belly",
+       "type": "range",
+       "default": 0.6,
+       "min": 0.2,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "bodyK",
+       "type": "range",
+       "default": 2.2,
+       "min": 1,
+       "max": 6,
+       "step": 0.1
+      },
+      {
+       "key": "tipSharp",
+       "type": "range",
+       "default": 1.6,
+       "min": 0,
+       "max": 2.5,
+       "step": 0.05
+      },
+      {
+       "key": "rootPow",
+       "type": "range",
+       "default": 3,
+       "min": 1,
+       "max": 12,
+       "step": 0.5
+      }
+     ]
+    },
+    {
+     "id": "teeth",
+     "specs": [
+      {
+       "key": "teeth",
+       "type": "range",
+       "default": 0.606,
+       "min": 0,
+       "max": 2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "teethN",
+       "type": "int",
+       "default": 14,
+       "min": 2,
+       "max": 30,
+       "step": 1
+      },
+      {
+       "key": "teethSharp",
+       "type": "range",
+       "default": 1.8,
+       "min": 0.4,
+       "max": 4,
+       "step": 0.1
+      },
+      {
+       "key": "teethHarm",
+       "type": "range",
+       "default": 0.86,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "tipFade",
+       "type": "range",
+       "default": 0.8,
+       "min": 0,
+       "max": 3,
+       "step": 0.05
+      }
+     ]
+    },
+    {
+     "id": "color",
+     "specs": [
+      {
+       "key": "rimTone",
+       "type": "select",
+       "default": "body",
+       "options": [
+        "body",
+        "trans",
+        "white"
+       ]
+      },
+      {
+       "key": "rim",
+       "type": "range",
+       "default": 0.03,
+       "min": 0,
+       "max": 0.4,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "rimPow",
+       "type": "range",
+       "default": 0.2,
+       "min": 0.1,
+       "max": 3,
+       "step": 0.05
+      },
+      {
+       "key": "innerRim",
+       "type": "range",
+       "default": 0.05,
+       "min": 0,
+       "max": 0.3,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteIn",
+       "type": "range",
+       "default": 0.05,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteOut",
+       "type": "range",
+       "default": 0.32,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transIn",
+       "type": "range",
+       "default": 0.2,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transOut",
+       "type": "range",
+       "default": 0.7,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "colorPow",
+       "type": "range",
+       "default": 1.5,
+       "min": 0.3,
+       "max": 5,
+       "step": 0.05
+      },
+      {
+       "key": "colorJit",
+       "type": "range",
+       "default": 0.303,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "blend",
+       "type": "range",
+       "default": 0.061,
+       "min": 0,
+       "max": 0.5,
+       "step": 0.005,
+       "unit": "percent"
+      }
+     ]
+    },
+    {
+     "id": "sparks",
+     "specs": [
+      {
+       "key": "sparks",
+       "type": "int",
+       "default": 0,
+       "min": 0,
+       "max": 300,
+       "step": 1
+      },
+      {
+       "key": "sparkSize",
+       "type": "range",
+       "default": 1,
+       "min": 0.3,
+       "max": 6,
+       "step": 0.1,
+       "unit": "px"
+      },
+      {
+       "key": "sparkLife",
+       "type": "range",
+       "default": 1.2,
+       "min": 0.1,
+       "max": 4,
+       "step": 0.05
+      },
+      {
+       "key": "sparkSpeed",
+       "type": "range",
+       "default": 0.46,
+       "min": 0,
+       "max": 2,
+       "step": 0.01
+      },
+      {
+       "key": "sparkSpread",
+       "type": "range",
+       "default": 0.3,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "sparkTwinkle",
+       "type": "range",
+       "default": 0.38,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "trail/frostMoon": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "frost",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "frostMoon",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "frost"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {
+   "moon": [
+    {
+     "id": "shape",
+     "specs": [
+      {
+       "key": "belly",
+       "type": "range",
+       "default": 0.85,
+       "min": 0.2,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "bodyK",
+       "type": "range",
+       "default": 2.2,
+       "min": 1,
+       "max": 6,
+       "step": 0.1
+      },
+      {
+       "key": "tipSharp",
+       "type": "range",
+       "default": 0.85,
+       "min": 0,
+       "max": 2.5,
+       "step": 0.05
+      },
+      {
+       "key": "rootPow",
+       "type": "range",
+       "default": 6,
+       "min": 1,
+       "max": 12,
+       "step": 0.5
+      }
+     ]
+    },
+    {
+     "id": "teeth",
+     "specs": [
+      {
+       "key": "teeth",
+       "type": "range",
+       "default": 0.97,
+       "min": 0,
+       "max": 2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "teethN",
+       "type": "int",
+       "default": 10,
+       "min": 2,
+       "max": 30,
+       "step": 1
+      },
+      {
+       "key": "teethSharp",
+       "type": "range",
+       "default": 1.4,
+       "min": 0.4,
+       "max": 4,
+       "step": 0.1
+      },
+      {
+       "key": "teethHarm",
+       "type": "range",
+       "default": 0.86,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "tipFade",
+       "type": "range",
+       "default": 0.8,
+       "min": 0,
+       "max": 3,
+       "step": 0.05
+      }
+     ]
+    },
+    {
+     "id": "color",
+     "specs": [
+      {
+       "key": "rimTone",
+       "type": "select",
+       "default": "white",
+       "options": [
+        "body",
+        "trans",
+        "white"
+       ]
+      },
+      {
+       "key": "rim",
+       "type": "range",
+       "default": 0.115,
+       "min": 0,
+       "max": 0.4,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "rimPow",
+       "type": "range",
+       "default": 1.1,
+       "min": 0.1,
+       "max": 3,
+       "step": 0.05
+      },
+      {
+       "key": "innerRim",
+       "type": "range",
+       "default": 0,
+       "min": 0,
+       "max": 0.3,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteIn",
+       "type": "range",
+       "default": 0.23,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "whiteOut",
+       "type": "range",
+       "default": 0.5,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transIn",
+       "type": "range",
+       "default": 0.12,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "transOut",
+       "type": "range",
+       "default": 0.78,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "colorPow",
+       "type": "range",
+       "default": 1.9,
+       "min": 0.3,
+       "max": 5,
+       "step": 0.05
+      },
+      {
+       "key": "colorJit",
+       "type": "range",
+       "default": 0.485,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.005,
+       "unit": "percent"
+      },
+      {
+       "key": "blend",
+       "type": "range",
+       "default": 0.097,
+       "min": 0,
+       "max": 0.5,
+       "step": 0.005,
+       "unit": "percent"
+      }
+     ]
+    },
+    {
+     "id": "sparks",
+     "specs": [
+      {
+       "key": "sparks",
+       "type": "int",
+       "default": 0,
+       "min": 0,
+       "max": 300,
+       "step": 1
+      },
+      {
+       "key": "sparkSize",
+       "type": "range",
+       "default": 1,
+       "min": 0.3,
+       "max": 6,
+       "step": 0.1,
+       "unit": "px"
+      },
+      {
+       "key": "sparkLife",
+       "type": "range",
+       "default": 1.2,
+       "min": 0.1,
+       "max": 4,
+       "step": 0.05
+      },
+      {
+       "key": "sparkSpeed",
+       "type": "range",
+       "default": 0.46,
+       "min": 0,
+       "max": 2,
+       "step": 0.01
+      },
+      {
+       "key": "sparkSpread",
+       "type": "range",
+       "default": 0.3,
+       "min": 0,
+       "max": 1.2,
+       "step": 0.01,
+       "unit": "percent"
+      },
+      {
+       "key": "sparkTwinkle",
+       "type": "range",
+       "default": 0.38,
+       "min": 0,
+       "max": 1,
+       "step": 0.01,
+       "unit": "percent"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "trail/blaze": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "fire",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "blaze",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.8,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.8,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/prism": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "steel",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "prism",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "steel"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/lightning": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "electric",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "lightning",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "electric"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/radiant": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "ice",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "radiant",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/sparkSlash": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "electric",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "sparkSlash",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "electric"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/starSlash": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "arcane",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "starSlash",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "arcane"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/blade": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "steel",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "blade",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "steel"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/claw": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "blood",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "claw",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "blood"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/fire": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "fire",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "fire",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/poison": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "poison",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "poison",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "poison"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/ice": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "ice",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "ice",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/wind": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "steel",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "wind",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "steel"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/shadow": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "shadow",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "shadow",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "shadow"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/holy": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "holy",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "holy",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "holy"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/water": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "electric",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "water",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "electric"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/crimson": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "blood",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "crimson",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "blood"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/petal": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "neon",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "petal",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "neon"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/magma": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "fire",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 3,
+   "pixelMode": "bayer",
+   "skin": "magma",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 3
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "trail/void": {
+  "defaults": {
+   "kind": "trail",
+   "keys": [],
+   "turn": "auto",
+   "plane": "screen",
+   "squash": 0.35,
+   "tilt": 0,
+   "splitDepth": false,
+   "lengthPx": 200,
+   "dissolveMs": 500,
+   "subdivisions": 8,
+   "palette": "arcane",
+   "shape": "head",
+   "width": 1,
+   "taper": 0,
+   "fade": 0.7,
+   "glow": 2,
+   "pixelMode": "bayer",
+   "skin": "void",
+   "seed": 1,
+   "opacity": 1,
+   "particles": 1,
+   "sparkle": 0,
+   "core": 0,
+   "streaks": 0.6,
+   "tailPalette": "",
+   "accentPalette": ""
+  },
+  "parameters": [
+   {
+    "key": "particles",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "sparkle",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "core",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "streaks",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "tailPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "accentPalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "arcane"
+   },
+   {
+    "key": "plane",
+    "type": "select",
+    "options": [
+     "screen",
+     "flat"
+    ],
+    "default": "screen"
+   },
+   {
+    "key": "turn",
+    "type": "select",
+    "options": [
+     "auto",
+     "cw",
+     "ccw"
+    ],
+    "default": "auto"
+   },
+   {
+    "key": "shape",
+    "type": "select",
+    "options": [
+     "head",
+     "crescent",
+     "even"
+    ],
+    "default": "head"
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ],
+    "default": "bayer"
+   },
+   {
+    "key": "splitDepth",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "squash",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.35
+   },
+   {
+    "key": "tilt",
+    "type": "range",
+    "min": -60,
+    "max": 60,
+    "unit": "deg",
+    "default": 0
+   },
+   {
+    "key": "lengthPx",
+    "type": "range",
+    "min": 1,
+    "max": 1000,
+    "unit": "px",
+    "default": 200
+   },
+   {
+    "key": "dissolveMs",
+    "type": "range",
+    "min": 0,
+    "max": 3000,
+    "unit": "ms",
+    "default": 500
+   },
+   {
+    "key": "width",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "taper",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "fade",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.7
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "min": 0,
+    "max": 8,
+    "unit": "px",
+    "default": 2
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "subdivisions",
+    "type": "int",
+    "min": 1,
+    "max": 16,
+    "default": 8
+   }
+  ],
+  "fields": [
+   {
+    "key": "keys",
+    "type": "array",
+    "required": true,
+    "minItems": 2,
+    "item": {
+     "index": "zero-based frame index",
+     "stick": {
+      "ax": "grip x",
+      "ay": "grip y",
+      "bx": "tip x",
+      "by": "tip y"
+     }
+    },
+    "unit": "px"
+   },
+   {
+    "key": "frameDepths",
+    "type": "object",
+    "keys": "zero-based frame indices",
+    "values": [
+     "front",
+     "back"
+    ]
+   },
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": false
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/classic": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 3,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 0.6,
+   "opacity": 0.6,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "tint",
+   "palette": "ice",
+   "form": "full",
+   "placement": "history",
+   "fadeCurve": "linear",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0,
+   "glow": 0,
+   "particles": 0,
+   "particleStyle": "ember",
+   "particlePalette": "",
+   "seed": 1
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "tint",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "linear",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bayer",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "ember",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 3
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.6
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.6
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/flame": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 4,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 0.9,
+   "opacity": 0.9,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "fire",
+   "form": "full",
+   "placement": "history",
+   "fadeCurve": "hold",
+   "dissolve": 0.35,
+   "smear": 0,
+   "scale": 0,
+   "glow": 3,
+   "particles": 7,
+   "particleStyle": "ember",
+   "particlePalette": "",
+   "seed": 1,
+   "pixelMode": "bayer"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "hold",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bayer",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0.35,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 3,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 7,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "ember",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 4
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.9
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.9
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/frost": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 4,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 0.8,
+   "opacity": 0.85,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "ice",
+   "form": "full",
+   "placement": "history",
+   "fadeCurve": "linear",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0,
+   "glow": 2,
+   "particles": 5,
+   "particleStyle": "shard",
+   "particlePalette": "",
+   "seed": 1,
+   "pixelMode": "bands"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "linear",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bands",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 5,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "shard",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 4
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.8
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.85
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/shadow": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 5,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 1,
+   "opacity": 0.95,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "shadow",
+   "form": "full",
+   "placement": "history",
+   "fadeCurve": "hold",
+   "dissolve": 0.7,
+   "smear": 0,
+   "scale": 0,
+   "glow": 0,
+   "particles": 6,
+   "particleStyle": "wisp",
+   "particlePalette": "arcane",
+   "seed": 1,
+   "pixelMode": "noise"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "shadow"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "hold",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "noise",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0.7,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 6,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "wisp",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": "arcane"
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 5
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.95
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/blink": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 3,
+   "spacing": 2,
+   "color": "#6ec8ff",
+   "tint": 1,
+   "opacity": 1,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "electric",
+   "form": "outline",
+   "placement": "history",
+   "fadeCurve": "hold",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0,
+   "glow": 2,
+   "particles": 6,
+   "particleStyle": "spark",
+   "particlePalette": "volt",
+   "seed": 1,
+   "pixelMode": "bands"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "electric"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "outline",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "hold",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bands",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 6,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "spark",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": "volt"
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 3
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 2
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/rainbow": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 6,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 0.85,
+   "opacity": 0.9,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "rainbow",
+   "palette": "ice",
+   "form": "full",
+   "placement": "history",
+   "fadeCurve": "linear",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0,
+   "glow": 0,
+   "particles": 3,
+   "particleStyle": "star",
+   "particlePalette": "gold",
+   "seed": 1,
+   "pixelMode": "bayer"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "rainbow",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "linear",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bayer",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 3,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "star",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": "gold"
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 6
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.85
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.9
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/hologram": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 3,
+   "spacing": 2,
+   "color": "#6ec8ff",
+   "tint": 0.9,
+   "opacity": 0.9,
+   "driftX": -3,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "cyber",
+   "form": "scanline",
+   "placement": "history",
+   "fadeCurve": "linear",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0,
+   "glow": 2,
+   "particles": 0,
+   "particleStyle": "ember",
+   "particlePalette": "",
+   "seed": 1,
+   "pixelMode": "steps"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "cyber"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "scanline",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "history",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "linear",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "steps",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "ember",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 3
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 2
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0.9
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.9
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": -3
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/smear": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 3,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 0,
+   "opacity": 0.8,
+   "driftX": -9,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "original",
+   "palette": "ice",
+   "form": "full",
+   "placement": "echo",
+   "fadeCurve": "ease",
+   "dissolve": 0,
+   "smear": 14,
+   "scale": 0,
+   "glow": 0,
+   "particles": 0,
+   "particleStyle": "ember",
+   "particlePalette": "",
+   "seed": 1,
+   "pixelMode": "bayer"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "original",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "full",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "echo",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "ease",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bayer",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 14,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "ember",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 3
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 0
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 0.8
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": -9
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "afterimage/shockwave": {
+  "defaults": {
+   "kind": "afterimage",
+   "count": 4,
+   "spacing": 1,
+   "color": "#6ec8ff",
+   "tint": 1,
+   "opacity": 1,
+   "driftX": 0,
+   "driftY": 0,
+   "pixel": true,
+   "wrap": true,
+   "colorMode": "ramp",
+   "palette": "holy",
+   "form": "outline",
+   "placement": "echo",
+   "fadeCurve": "ease",
+   "dissolve": 0,
+   "smear": 0,
+   "scale": 0.12,
+   "glow": 0,
+   "particles": 3,
+   "particleStyle": "star",
+   "particlePalette": "",
+   "seed": 1,
+   "pixelMode": "bands"
+  },
+  "parameters": [
+   {
+    "key": "colorMode",
+    "type": "select",
+    "default": "ramp",
+    "options": [
+     "tint",
+     "ramp",
+     "rainbow",
+     "original"
+    ]
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "holy"
+   },
+   {
+    "key": "form",
+    "type": "select",
+    "default": "outline",
+    "options": [
+     "full",
+     "outline",
+     "scanline"
+    ]
+   },
+   {
+    "key": "placement",
+    "type": "select",
+    "default": "echo",
+    "options": [
+     "history",
+     "echo"
+    ]
+   },
+   {
+    "key": "fadeCurve",
+    "type": "select",
+    "default": "ease",
+    "options": [
+     "linear",
+     "ease",
+     "hold"
+    ]
+   },
+   {
+    "key": "pixelMode",
+    "type": "select",
+    "default": "bands",
+    "options": [
+     "bayer",
+     "noise",
+     "bands",
+     "steps",
+     "smooth"
+    ]
+   },
+   {
+    "key": "dissolve",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "smear",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 32,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "scale",
+    "type": "range",
+    "default": 0.12,
+    "min": -0.2,
+    "max": 0.3,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 0,
+    "min": 0,
+    "max": 8,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "particles",
+    "type": "int",
+    "default": 3,
+    "min": 0,
+    "max": 24,
+    "step": 1
+   },
+   {
+    "key": "particleStyle",
+    "type": "select",
+    "default": "star",
+    "options": [
+     "ember",
+     "shard",
+     "spark",
+     "wisp",
+     "bubble",
+     "petal",
+     "star"
+    ]
+   },
+   {
+    "key": "particlePalette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "count",
+    "type": "int",
+    "min": 1,
+    "max": 8,
+    "default": 4
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "min": 1,
+    "max": 4,
+    "default": 1
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#6ec8ff"
+   },
+   {
+    "key": "tint",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "opacity",
+    "type": "range",
+    "min": 0.1,
+    "max": 1,
+    "default": 1
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "min": 0,
+    "default": 1
+   },
+   {
+    "key": "driftX",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "driftY",
+    "type": "int",
+    "min": -8192,
+    "max": 8192,
+    "unit": "px",
+    "default": 0
+   },
+   {
+    "key": "wrap",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "pixel",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "behind",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {}
+ },
+ "layerfx/dissolve": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "dissolve"
+  },
+  "parameters": [
+   {
+    "key": "edgeWidth",
+    "type": "range",
+    "default": 0.14,
+    "min": 0.02,
+    "max": 0.4,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "noiseScale",
+    "type": "int",
+    "default": 6,
+    "min": 2,
+    "max": 24,
+    "unit": "px"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "none",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "embers",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "edgeWidth",
+     "type": "range",
+     "default": 0.14,
+     "min": 0.02,
+     "max": 0.4,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "fire"
+    },
+    {
+     "key": "noiseScale",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 24,
+     "unit": "px"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "none",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "embers",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/shatter": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "shatter"
+  },
+  "parameters": [
+   {
+    "key": "shardSize",
+    "type": "int",
+    "default": 9,
+    "min": 4,
+    "max": 32,
+    "unit": "px"
+   },
+   {
+    "key": "force",
+    "type": "range",
+    "default": 50,
+    "min": 10,
+    "max": 200,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "gravity",
+    "type": "range",
+    "default": 170,
+    "min": 0,
+    "max": 300,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "spin",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 3,
+    "step": 0.1,
+    "unit": "x"
+   },
+   {
+    "key": "originX",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "originY",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "spread",
+    "type": "range",
+    "default": 0.25,
+    "min": 0,
+    "max": 0.6,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "fade",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "shardSize",
+     "type": "int",
+     "default": 9,
+     "min": 4,
+     "max": 32,
+     "unit": "px"
+    },
+    {
+     "key": "force",
+     "type": "range",
+     "default": 50,
+     "min": 10,
+     "max": 200,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "gravity",
+     "type": "range",
+     "default": 170,
+     "min": 0,
+     "max": 300,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "spin",
+     "type": "range",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "step": 0.1,
+     "unit": "x"
+    },
+    {
+     "key": "originX",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "originY",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "spread",
+     "type": "range",
+     "default": 0.25,
+     "min": 0,
+     "max": 0.6,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "fade",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/melt": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "melt"
+  },
+  "parameters": [
+   {
+    "key": "dripLength",
+    "type": "range",
+    "default": 12,
+    "min": 0,
+    "max": 40,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "waviness",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "variance",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "puddle",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "dripLength",
+     "type": "range",
+     "default": 12,
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "waviness",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "variance",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "puddle",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/disintegrate": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "disintegrate"
+  },
+  "parameters": [
+   {
+    "key": "angle",
+    "type": "range",
+    "default": 25,
+    "min": 0,
+    "max": 360,
+    "step": 1,
+    "unit": "deg"
+   },
+   {
+    "key": "strength",
+    "type": "range",
+    "default": 70,
+    "min": 10,
+    "max": 200,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "turbulence",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "grain",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 4,
+    "unit": "px"
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "angle",
+     "type": "range",
+     "default": 25,
+     "min": 0,
+     "max": 360,
+     "step": 1,
+     "unit": "deg"
+    },
+    {
+     "key": "strength",
+     "type": "range",
+     "default": 70,
+     "min": 10,
+     "max": 200,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "turbulence",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "grain",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "unit": "px"
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/pixelate-out": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "pixelate-out"
+  },
+  "parameters": [
+   {
+    "key": "blockSize",
+    "type": "int",
+    "default": 8,
+    "min": 3,
+    "max": 16,
+    "unit": "px"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "none",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "flash",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "blockSize",
+     "type": "int",
+     "default": 8,
+     "min": 3,
+     "max": 16,
+     "unit": "px"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "none",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "flash",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/burn": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "burn"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "up",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "noiseScale",
+    "type": "int",
+    "default": 7,
+    "min": 2,
+    "max": 24,
+    "unit": "px"
+   },
+   {
+    "key": "charring",
+    "type": "range",
+    "default": 0.25,
+    "min": 0.05,
+    "max": 0.6,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "embers",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "fire"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "up",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "noiseScale",
+     "type": "int",
+     "default": 7,
+     "min": 2,
+     "max": 24,
+     "unit": "px"
+    },
+    {
+     "key": "charring",
+     "type": "range",
+     "default": 0.25,
+     "min": 0.05,
+     "max": 0.6,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "embers",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/beam-out": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "beam-out"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "cyber"
+   },
+   {
+    "key": "height",
+    "type": "range",
+    "default": 70,
+    "min": 20,
+    "max": 200,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "slices",
+    "type": "int",
+    "default": 2,
+    "min": 1,
+    "max": 8,
+    "unit": "px"
+   },
+   {
+    "key": "beam",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "sparkles",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "cyber"
+    },
+    {
+     "key": "height",
+     "type": "range",
+     "default": 70,
+     "min": 20,
+     "max": 200,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "slices",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 8,
+     "unit": "px"
+    },
+    {
+     "key": "beam",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "sparkles",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/sand-fall": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "sand-fall"
+  },
+  "parameters": [
+   {
+    "key": "speed",
+    "type": "range",
+    "default": 1,
+    "min": 0.5,
+    "max": 2,
+    "step": 0.05,
+    "unit": "x"
+   },
+   {
+    "key": "scatter",
+    "type": "range",
+    "default": 1.5,
+    "min": 0,
+    "max": 6,
+    "step": 0.5,
+    "unit": "px"
+   },
+   {
+    "key": "pile",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "speed",
+     "type": "range",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05,
+     "unit": "x"
+    },
+    {
+     "key": "scatter",
+     "type": "range",
+     "default": 1.5,
+     "min": 0,
+     "max": 6,
+     "step": 0.5,
+     "unit": "px"
+    },
+    {
+     "key": "pile",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/shrink-pop": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "shrink-pop"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "holy"
+   },
+   {
+    "key": "stretch",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1.5,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "sparkles",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "holy"
+    },
+    {
+     "key": "stretch",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1.5,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "sparkles",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/fade-dither": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "fade-dither"
+  },
+  "parameters": [
+   {
+    "key": "pattern",
+    "type": "select",
+    "default": "bayer",
+    "options": [
+     "bayer",
+     "noise",
+     "lines"
+    ]
+   },
+   {
+    "key": "cell",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 4,
+    "unit": "px"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "none",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "tint",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "shadow"
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "pattern",
+     "type": "select",
+     "default": "bayer",
+     "options": [
+      "bayer",
+      "noise",
+      "lines"
+     ]
+    },
+    {
+     "key": "cell",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "unit": "px"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "none",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "tint",
+     "type": "toggle",
+     "default": false
+    },
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "shadow"
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "vanish",
+  "mode": "out"
+ },
+ "layerfx/materialize": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "materialize"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "cyber"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "up",
+    "options": [
+     "up",
+     "down"
+    ]
+   },
+   {
+    "key": "band",
+    "type": "int",
+    "default": 10,
+    "min": 2,
+    "max": 40,
+    "unit": "px"
+   },
+   {
+    "key": "wireframe",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "sparkles",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "cyber"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "up",
+     "options": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "key": "band",
+     "type": "int",
+     "default": 10,
+     "min": 2,
+     "max": 40,
+     "unit": "px"
+    },
+    {
+     "key": "wireframe",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "sparkles",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "appear",
+  "mode": "in"
+ },
+ "layerfx/pop-in": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "pop-in"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "holy"
+   },
+   {
+    "key": "overshoot",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "flash",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "sparkles",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "holy"
+    },
+    {
+     "key": "overshoot",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "flash",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "sparkles",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "appear",
+  "mode": "in"
+ },
+ "layerfx/hit-flash": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "hit-flash"
+  },
+  "parameters": [
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#ffffff"
+   },
+   {
+    "key": "flashes",
+    "type": "int",
+    "default": 2,
+    "min": 1,
+    "max": 8
+   },
+   {
+    "key": "duty",
+    "type": "range",
+    "default": 0.5,
+    "min": 0.1,
+    "max": 0.9,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "outline",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "shake",
+    "type": "int",
+    "default": 1,
+    "min": 0,
+    "max": 4,
+    "unit": "px"
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "color",
+     "type": "color",
+     "default": "#ffffff"
+    },
+    {
+     "key": "flashes",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 8
+    },
+    {
+     "key": "duty",
+     "type": "range",
+     "default": 0.5,
+     "min": 0.1,
+     "max": 0.9,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "outline",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "shake",
+     "type": "int",
+     "default": 1,
+     "min": 0,
+     "max": 4,
+     "unit": "px"
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/shiver": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "shiver"
+  },
+  "parameters": [
+   {
+    "key": "amplitude",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 6,
+    "unit": "px"
+   },
+   {
+    "key": "rate",
+    "type": "int",
+    "default": 12,
+    "min": 2,
+    "max": 48
+   },
+   {
+    "key": "axis",
+    "type": "select",
+    "default": "x",
+    "options": [
+     "x",
+     "y",
+     "both"
+    ]
+   },
+   {
+    "key": "ripple",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "marks",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "color",
+    "type": "color",
+    "default": "#bfe8ff"
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "amplitude",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "unit": "px"
+    },
+    {
+     "key": "rate",
+     "type": "int",
+     "default": 12,
+     "min": 2,
+     "max": 48
+    },
+    {
+     "key": "axis",
+     "type": "select",
+     "default": "x",
+     "options": [
+      "x",
+      "y",
+      "both"
+     ]
+    },
+    {
+     "key": "ripple",
+     "type": "toggle",
+     "default": false
+    },
+    {
+     "key": "marks",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "color",
+     "type": "color",
+     "default": "#bfe8ff"
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/freeze": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "freeze"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "ice"
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "up",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "frost",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "icicles",
+    "type": "int",
+    "default": 5,
+    "min": 0,
+    "max": 12,
+    "unit": "px"
+   },
+   {
+    "key": "glints",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "ice"
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "up",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "frost",
+     "type": "range",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "icicles",
+     "type": "int",
+     "default": 5,
+     "min": 0,
+     "max": 12,
+     "unit": "px"
+    },
+    {
+     "key": "glints",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "out"
+ },
+ "layerfx/petrify": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "petrify"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "direction",
+    "type": "select",
+    "default": "up",
+    "options": [
+     "none",
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "key": "cracks",
+    "type": "int",
+    "default": 5,
+    "min": 0,
+    "max": 12
+   },
+   {
+    "key": "grit",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "dust",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": ""
+    },
+    {
+     "key": "direction",
+     "type": "select",
+     "default": "up",
+     "options": [
+      "none",
+      "up",
+      "down",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "key": "cracks",
+     "type": "int",
+     "default": 5,
+     "min": 0,
+     "max": 12
+    },
+    {
+     "key": "grit",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "dust",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "out"
+ },
+ "layerfx/poison": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "poison"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "poison"
+   },
+   {
+    "key": "amount",
+    "type": "range",
+    "default": 0.55,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "pulses",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 6
+   },
+   {
+    "key": "bubbles",
+    "type": "int",
+    "default": 7,
+    "min": 0,
+    "max": 24
+   },
+   {
+    "key": "drips",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "poison"
+    },
+    {
+     "key": "amount",
+     "type": "range",
+     "default": 0.55,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "pulses",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 6
+    },
+    {
+     "key": "bubbles",
+     "type": "int",
+     "default": 7,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "key": "drips",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/electrify": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "electrify"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "electric"
+   },
+   {
+    "key": "arcs",
+    "type": "int",
+    "default": 4,
+    "min": 1,
+    "max": 8
+   },
+   {
+    "key": "length",
+    "type": "range",
+    "default": 22,
+    "min": 8,
+    "max": 60,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "jitter",
+    "type": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "rate",
+    "type": "int",
+    "default": 8,
+    "min": 1,
+    "max": 24
+   },
+   {
+    "key": "flash",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "electric"
+    },
+    {
+     "key": "arcs",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 8
+    },
+    {
+     "key": "length",
+     "type": "range",
+     "default": 22,
+     "min": 8,
+     "max": 60,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "jitter",
+     "type": "range",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "rate",
+     "type": "int",
+     "default": 8,
+     "min": 1,
+     "max": 24
+    },
+    {
+     "key": "flash",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/burning": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "burning"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "fire"
+   },
+   {
+    "key": "height",
+    "type": "range",
+    "default": 12,
+    "min": 4,
+    "max": 40,
+    "step": 1,
+    "unit": "px"
+   },
+   {
+    "key": "density",
+    "type": "range",
+    "default": 0.6,
+    "min": 0.1,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "default": 2,
+    "min": 1,
+    "max": 6
+   },
+   {
+    "key": "rim",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "embers",
+    "type": "int",
+    "default": 8,
+    "min": 0,
+    "max": 30
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "fire"
+    },
+    {
+     "key": "height",
+     "type": "range",
+     "default": 12,
+     "min": 4,
+     "max": 40,
+     "step": 1,
+     "unit": "px"
+    },
+    {
+     "key": "density",
+     "type": "range",
+     "default": 0.6,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "cycles",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 6
+    },
+    {
+     "key": "rim",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "embers",
+     "type": "int",
+     "default": 8,
+     "min": 0,
+     "max": 30
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/outline-glow": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "outline-glow"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "holy"
+   },
+   {
+    "key": "width",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 3,
+    "unit": "px"
+   },
+   {
+    "key": "pulses",
+    "type": "int",
+    "default": 1,
+    "min": 0,
+    "max": 6
+   },
+   {
+    "key": "glow",
+    "type": "int",
+    "default": 4,
+    "min": 0,
+    "max": 8,
+    "unit": "px"
+   },
+   {
+    "key": "rounded",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "holy"
+    },
+    {
+     "key": "width",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 3,
+     "unit": "px"
+    },
+    {
+     "key": "pulses",
+     "type": "int",
+     "default": 1,
+     "min": 0,
+     "max": 6
+    },
+    {
+     "key": "glow",
+     "type": "int",
+     "default": 4,
+     "min": 0,
+     "max": 8,
+     "unit": "px"
+    },
+    {
+     "key": "rounded",
+     "type": "toggle",
+     "default": true
+    }
+   ]
+  },
+  "group": "stylize",
+  "mode": "loop"
+ },
+ "layerfx/glitch": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "glitch"
+  },
+  "parameters": [
+   {
+    "key": "intensity",
+    "type": "range",
+    "default": 0.6,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "shift",
+    "type": "int",
+    "default": 6,
+    "min": 1,
+    "max": 24,
+    "unit": "px"
+   },
+   {
+    "key": "split",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 6,
+    "unit": "px"
+   },
+   {
+    "key": "blocks",
+    "type": "int",
+    "default": 3,
+    "min": 0,
+    "max": 8
+   },
+   {
+    "key": "rate",
+    "type": "int",
+    "default": 8,
+    "min": 1,
+    "max": 24
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "intensity",
+     "type": "range",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "shift",
+     "type": "int",
+     "default": 6,
+     "min": 1,
+     "max": 24,
+     "unit": "px"
+    },
+    {
+     "key": "split",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 6,
+     "unit": "px"
+    },
+    {
+     "key": "blocks",
+     "type": "int",
+     "default": 3,
+     "min": 0,
+     "max": 8
+    },
+    {
+     "key": "rate",
+     "type": "int",
+     "default": 8,
+     "min": 1,
+     "max": 24
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "stylize",
+  "mode": "loop"
+ },
+ "layerfx/hologram": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "hologram"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": "cyber"
+   },
+   {
+    "key": "spacing",
+    "type": "int",
+    "default": 3,
+    "min": 2,
+    "max": 8,
+    "unit": "px"
+   },
+   {
+    "key": "flicker",
+    "type": "range",
+    "default": 0.4,
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "unit": "percent"
+   },
+   {
+    "key": "sweep",
+    "type": "toggle",
+    "default": true
+   },
+   {
+    "key": "jitter",
+    "type": "int",
+    "default": 2,
+    "min": 0,
+    "max": 8,
+    "unit": "px"
+   },
+   {
+    "key": "rate",
+    "type": "int",
+    "default": 12,
+    "min": 1,
+    "max": 24
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": "cyber"
+    },
+    {
+     "key": "spacing",
+     "type": "int",
+     "default": 3,
+     "min": 2,
+     "max": 8,
+     "unit": "px"
+    },
+    {
+     "key": "flicker",
+     "type": "range",
+     "default": 0.4,
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "unit": "percent"
+    },
+    {
+     "key": "sweep",
+     "type": "toggle",
+     "default": true
+    },
+    {
+     "key": "jitter",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 8,
+     "unit": "px"
+    },
+    {
+     "key": "rate",
+     "type": "int",
+     "default": 12,
+     "min": 1,
+     "max": 24
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "stylize",
+  "mode": "loop"
+ },
+ "layerfx/comet-flame": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "comet-flame"
+  },
+  "parameters": [
+   {
+    "key": "palette",
+    "type": "palette",
+    "default": ""
+   },
+   {
+    "key": "heading",
+    "type": "range",
+    "default": 135,
+    "min": 0,
+    "max": 359,
+    "step": 1,
+    "unit": "deg"
+   },
+   {
+    "key": "flameSize",
+    "type": "range",
+    "default": 1,
+    "min": 0.5,
+    "max": 2,
+    "step": 0.05,
+    "unit": "x"
+   },
+   {
+    "key": "trail",
+    "type": "range",
+    "default": 1,
+    "min": 0.5,
+    "max": 2,
+    "step": 0.05,
+    "unit": "x"
+   },
+   {
+    "key": "glowAmount",
+    "type": "range",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "unit": "percent"
+   },
+   {
+    "key": "embers",
+    "type": "int",
+    "default": 36,
+    "min": 0,
+    "max": 120
+   },
+   {
+    "key": "seed",
+    "type": "int",
+    "default": 1,
+    "min": 1,
+    "max": 999
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "palette",
+     "type": "palette",
+     "default": ""
+    },
+    {
+     "key": "heading",
+     "type": "range",
+     "default": 135,
+     "min": 0,
+     "max": 359,
+     "step": 1,
+     "unit": "deg"
+    },
+    {
+     "key": "flameSize",
+     "type": "range",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05,
+     "unit": "x"
+    },
+    {
+     "key": "trail",
+     "type": "range",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05,
+     "unit": "x"
+    },
+    {
+     "key": "glowAmount",
+     "type": "range",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 0.05,
+     "unit": "percent"
+    },
+    {
+     "key": "embers",
+     "type": "int",
+     "default": 36,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "key": "seed",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 999
+    }
+   ]
+  },
+  "group": "status",
+  "mode": "loop"
+ },
+ "layerfx/glow": {
+  "defaults": {
+   "kind": "layerfx",
+   "params": {},
+   "from": 0,
+   "to": null,
+   "reverse": false,
+   "hold": true,
+   "fxId": "glow"
+  },
+  "parameters": [
+   {
+    "key": "look",
+    "type": "select",
+    "default": "normal",
+    "options": [
+     "subtle",
+     "normal",
+     "strong"
+    ]
+   },
+   {
+    "key": "intensity",
+    "type": "range",
+    "default": 1,
+    "min": 0,
+    "max": 2,
+    "step": 0.05,
+    "unit": "x"
+   },
+   {
+    "key": "halo",
+    "type": "select",
+    "default": "soft",
+    "options": [
+     "soft",
+     "pixel"
+    ]
+   }
+  ],
+  "fields": [
+   {
+    "key": "from",
+    "type": "int",
+    "min": 0,
+    "max": "last frame index",
+    "default": 0
+   },
+   {
+    "key": "to",
+    "type": [
+     "int",
+     "null"
+    ],
+    "min": "from",
+    "max": "last frame index",
+    "default": null
+   },
+   {
+    "key": "cycles",
+    "type": "int",
+    "min": 1,
+    "max": "max(12, frame count)",
+    "description": "Automatic when omitted."
+   },
+   {
+    "key": "reverse",
+    "type": "toggle",
+    "default": false
+   },
+   {
+    "key": "hold",
+    "type": "toggle",
+    "default": true
+   }
+  ],
+  "skins": {
+   "params": [
+    {
+     "key": "look",
+     "type": "select",
+     "default": "normal",
+     "options": [
+      "subtle",
+      "normal",
+      "strong"
+     ]
+    },
+    {
+     "key": "intensity",
+     "type": "range",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 0.05,
+     "unit": "x"
+    },
+    {
+     "key": "halo",
+     "type": "select",
+     "default": "soft",
+     "options": [
+      "soft",
+      "pixel"
+     ]
+    }
+   ]
+  },
+  "group": "stylize",
+  "mode": "loop"
+ }
+}

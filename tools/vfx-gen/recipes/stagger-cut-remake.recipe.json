@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/melee/stagger-cut-remake.js",
+  "render": { "seed": 1, "shake": 0, "fps": 30, "frames": 15 },
+  "budget": { "maxInkPct": 13, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 7 }
+}

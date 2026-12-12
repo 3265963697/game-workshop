@@ -1,0 +1,29 @@
+{
+  "model": "gemini-nano-banana-2.1",
+  "endpoint": "https://ai.pocketcity.com/v1/chat/completions",
+  "prompt": "Edit the supplied reference image into ONE clean sprite sheet of the SAME ten xianxia Chinese straight jian swords, recognizable by their silhouettes, guards, colors, and pommels. Preserve EXACTLY the original 2 rows x 5 columns, exactly one sword per cell, in the original order. Each sword is upright, tip up and whole, never angled, nothing overlapping. Keep comparable visual scale and generous fully empty gaps between rows and columns, all outer edges clear. Preserve the red silk tassel on sword #2. Wide landscape framing. Preserve the relative positions, shapes and motifs, but redraw every sword from scratch in true crisp low-resolution pixel art.\n\nTop row: azure ice crescent, scarlet golden phoenix with red tassel, cyan jade cloud, violet silver thunder, obsidian with ember-red seam. Bottom row: pearl pink white lotus, golden sun disc, navy bronze dragon, thin silver crane wing, midnight blue star filigree.\n\nART DIRECTION: authentic handheld tactical RPG item sprite art, clearly built out of chunky square pixels, roughly 126 native pixels tall per sword, shown here as a high resolution integer nearest-neighbor enlargement. Each pixel should sit on a consistent square grid, with sharp stepped one-pixel edges and clusters of flat hand-placed color. Dark colored selective outline; use only 4 or 5 deliberate shades for each material, bold geometric metal glints and distinct large detailing on the hilt. Preserve readable tips and silhouettes. No antialiasing, no smoothing, no gradients, no soft blur, no realistic textures, no bloom, no particles, no drop shadows, no compositing highlights outside the silhouette, no noisy dithering.\n\nBACKGROUND MUST BE solid perfectly even key green #00FF00 in all negative space including holes. This is needed for game sprite extraction. The reference is also on a key green background; keep it a flat uniform color with sharp boundaries against each sword, no green spill. Keep jade blue-cyan with no pure green anywhere in the items. No checkerboard, text, labels, panels, grid lines, characters, or other objects. Output the single complete image.\n",
+  "http_status": 200,
+  "requested_size": null,
+  "requested_n": null,
+  "completed_at_utc": "2026-12-09T09:13:44.462131+00:00",
+  "generation_seconds": 22.27,
+  "references": [
+    {
+      "path": "reference.png",
+      "sha256": "32a0da4512407d8a1c434e4d43ac43f0ddcd6fd671f68389bb93464597bc0cba",
+      "width": 1152,
+      "height": 768
+    }
+  ],
+  "outputs": [
+    {
+      "path": "xianxia-longswords-pixel-gemini-nano-banana-2.1-20261209T091344Z-b573b32f-1.png",
+      "format": "PNG",
+      "width": 1264,
+      "height": 843,
+      "bytes": 1136170,
+      "sha256": "795a16db2abf82bdafc648bc008671bf86a7a2600c0fe0c6a355f76b44a203f6",
+      "decoded_rgba_sha256": "1e77017dbd7880f70e82a064b21a9ba94b90ebb510b19cabfcd2f336938607e6"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "火龙卷 · 烈焰升腾",
+  "layers": [
+    {
+      "id": "fire-tornado-rise",
+      "type": "vfxgen",
+      "name": "火龙卷 · 烈焰升腾",
+      "visible": true,
+      "presetId": "vfxgen/fire-tornado-rise",
+      "options": { "palette": "fire-tornado-rise", "seed": 37, "width": 1, "heat": 1, "embers": 36 }
+    }
+  ],
+  "activeId": "fire-tornado-rise",
+  "canvas": { "w": 192, "h": 196, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 192, "h": 196 },
+  "savedAt": "2026-12-11T10:05:43.962Z"
+}

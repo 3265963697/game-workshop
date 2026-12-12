@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fx": "fx/poison/poison-fog.js",
+  "opts": {
+    "seed": 7,
+    "density": 1,
+    "bubbles": 1,
+    "rise": 1
+  },
+  "render": { "fps": 30, "seed": 7, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 24, "maxLightPct": 2, "minEdgePx": 3, "maxColors": 160 }
+}

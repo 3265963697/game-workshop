@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/melee/teal-cross-slash.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 18, "maxLightPct": 0, "minEdgePx": 10, "maxColors": 16 }
+}

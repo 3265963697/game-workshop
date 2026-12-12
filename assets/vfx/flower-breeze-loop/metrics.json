@@ -1,0 +1,66 @@
+{
+ "effect": "小花 · 微风摆动",
+ "size": [
+  160,
+  160
+ ],
+ "origin": [
+  80,
+  136
+ ],
+ "fps": 30,
+ "frames": 72,
+ "scale": 1,
+ "seed": 12,
+ "sheet": {
+  "w": 1440,
+  "h": 1280
+ },
+ "columns": 9,
+ "rows": 8,
+ "peakFrame": 42,
+ "peakInk": 3.73,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -20,
+  "y": -90,
+  "width": 40,
+  "height": 97
+ },
+ "firstLastInk": [
+  3.68,
+  3.67
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 6,
+   "maxLightPct": 1,
+   "minEdgePx": 3,
+   "maxColors": 24
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 3.7266,
+    "frame": 42
+   },
+   "maxLightPct": {
+    "value": 0.0039,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 17,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 13,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": []
+}

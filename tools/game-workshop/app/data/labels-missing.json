@@ -1,0 +1,16 @@
+[
+ "afterimage:color",
+ "afterimage:count",
+ "afterimage:driftX",
+ "afterimage:driftY",
+ "afterimage:opacity",
+ "afterimage:pixel",
+ "afterimage:spacing",
+ "afterimage:tint",
+ "afterimage:wrap",
+ "trail:dissolveMs",
+ "trail:lengthPx",
+ "trail:palette",
+ "trail:seed",
+ "trail:subdivisions"
+]

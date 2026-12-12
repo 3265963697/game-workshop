@@ -1,0 +1,69 @@
+{
+ "effect": "炎之呼吸 · 伍之型 炎虎",
+ "size": [
+  384,
+  216
+ ],
+ "origin": [
+  124,
+  174
+ ],
+ "fps": 30,
+ "frames": 45,
+ "scale": 1,
+ "seed": 52,
+ "sheet": {
+  "w": 2304,
+  "h": 1728
+ },
+ "columns": 6,
+ "rows": 8,
+ "peakFrame": 20,
+ "peakInk": 25.56,
+ "lightPeakFrame": 23,
+ "lightPeakPct": 0.62,
+ "emptyFrames": 7,
+ "nearEmptyFrames": 11,
+ "deadTailFrames": 9,
+ "bleed": false,
+ "bounds": {
+  "x": -114,
+  "y": -156,
+  "width": 361,
+  "height": 163
+ },
+ "firstLastInk": [
+  0,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 29,
+   "maxLightPct": 2,
+   "minEdgePx": 3,
+   "maxColors": 245
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 25.5558,
+    "frame": 20
+   },
+   "maxLightPct": {
+    "value": 0.6221,
+    "frame": 23
+   },
+   "minEdgePx": {
+    "value": 10,
+    "frame": 15
+   },
+   "maxColors": {
+    "value": 224,
+    "frame": 23
+   }
+  }
+ },
+ "warnings": [
+  "7 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 9 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

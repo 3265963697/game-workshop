@@ -1,0 +1,2365 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f000.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1380,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37181,
+      "content_bounds": [
+        40,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f001.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1380,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37181,
+      "content_bounds": [
+        40,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1300,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37320,
+      "content_bounds": [
+        39,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f003.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1300,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37320,
+      "content_bounds": [
+        39,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f004.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1424,
+      "color_count": 29,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37100,
+      "content_bounds": [
+        12,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f005.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1489,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37104,
+      "content_bounds": [
+        24,
+        76,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f006.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1482,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37116,
+      "content_bounds": [
+        31,
+        70,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f007.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2964,
+      "color_count": 245,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36394,
+      "content_bounds": [
+        44,
+        63,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f008.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3414,
+      "color_count": 300,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35452,
+      "content_bounds": [
+        48,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f009.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3623,
+      "color_count": 322,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 34852,
+      "content_bounds": [
+        48,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f010.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3498,
+      "color_count": 350,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35348,
+      "content_bounds": [
+        62,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f011.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3663,
+      "color_count": 403,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35492,
+      "content_bounds": [
+        84,
+        64,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f012.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3704,
+      "color_count": 387,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35114,
+      "content_bounds": [
+        88,
+        61,
+        195,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f013.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3704,
+      "color_count": 387,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35114,
+      "content_bounds": [
+        88,
+        60,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f014.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2164,
+      "color_count": 54,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36244,
+      "content_bounds": [
+        100,
+        60,
+        193,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f015.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2151,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36462,
+      "content_bounds": [
+        104,
+        58,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f016.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3588,
+      "color_count": 365,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35984,
+      "content_bounds": [
+        102,
+        67,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f017.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3913,
+      "color_count": 400,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36169,
+      "content_bounds": [
+        95,
+        67,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f018.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3956,
+      "color_count": 406,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36187,
+      "content_bounds": [
+        75,
+        68,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f019.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4173,
+      "color_count": 456,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35802,
+      "content_bounds": [
+        60,
+        70,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f020.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4443,
+      "color_count": 534,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35336,
+      "content_bounds": [
+        40,
+        70,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f021.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4548,
+      "color_count": 520,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35513,
+      "content_bounds": [
+        34,
+        71,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f022.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2309,
+      "color_count": 74,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36536,
+      "content_bounds": [
+        33,
+        71,
+        182,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f023.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3443,
+      "color_count": 419,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36555,
+      "content_bounds": [
+        33,
+        71,
+        182,
+        145
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f024.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3824,
+      "color_count": 403,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35930,
+      "content_bounds": [
+        33,
+        71,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f025.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3603,
+      "color_count": 297,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35977,
+      "content_bounds": [
+        44,
+        71,
+        181,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f026.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3640,
+      "color_count": 431,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36458,
+      "content_bounds": [
+        44,
+        72,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f027.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3657,
+      "color_count": 469,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36301,
+      "content_bounds": [
+        47,
+        72,
+        189,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f028.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2616,
+      "color_count": 265,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36254,
+      "content_bounds": [
+        50,
+        70,
+        201,
+        140
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f029.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2616,
+      "color_count": 265,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36254,
+      "content_bounds": [
+        48,
+        72,
+        199,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f030.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1853,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36758,
+      "content_bounds": [
+        47,
+        77,
+        192,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f031.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2047,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36150,
+      "content_bounds": [
+        47,
+        64,
+        188,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f032.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1971,
+      "color_count": 59,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36348,
+      "content_bounds": [
+        47,
+        45,
+        189,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f033.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1796,
+      "color_count": 54,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37035,
+      "content_bounds": [
+        47,
+        27,
+        191,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f034.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1792,
+      "color_count": 51,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37047,
+      "content_bounds": [
+        47,
+        26,
+        192,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f035.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2341,
+      "color_count": 144,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36676,
+      "content_bounds": [
+        47,
+        26,
+        193,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f036.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2353,
+      "color_count": 140,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36522,
+      "content_bounds": [
+        47,
+        26,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f037.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2370,
+      "color_count": 154,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36402,
+      "content_bounds": [
+        47,
+        58,
+        196,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f038.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2879,
+      "color_count": 337,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36095,
+      "content_bounds": [
+        45,
+        71,
+        194,
+        152
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f039.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2878,
+      "color_count": 337,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36095,
+      "content_bounds": [
+        44,
+        70,
+        193,
+        151
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f040.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2879,
+      "color_count": 337,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36095,
+      "content_bounds": [
+        45,
+        70,
+        194,
+        151
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f041.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3517,
+      "color_count": 322,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36178,
+      "content_bounds": [
+        47,
+        88,
+        197,
+        155
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f042.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3697,
+      "color_count": 298,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35979,
+      "content_bounds": [
+        47,
+        86,
+        197,
+        157
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f043.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3747,
+      "color_count": 257,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35870,
+      "content_bounds": [
+        75,
+        83,
+        198,
+        158
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f044.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3488,
+      "color_count": 197,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35787,
+      "content_bounds": [
+        59,
+        76,
+        198,
+        158
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f045.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2963,
+      "color_count": 183,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36297,
+      "content_bounds": [
+        57,
+        71,
+        190,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f046.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2950,
+      "color_count": 168,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36138,
+      "content_bounds": [
+        57,
+        71,
+        190,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f047.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2985,
+      "color_count": 169,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35890,
+      "content_bounds": [
+        57,
+        71,
+        190,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f048.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3081,
+      "color_count": 171,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35759,
+      "content_bounds": [
+        57,
+        71,
+        192,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f049.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3019,
+      "color_count": 183,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35836,
+      "content_bounds": [
+        57,
+        71,
+        193,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f050.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2853,
+      "color_count": 131,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35579,
+      "content_bounds": [
+        49,
+        71,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f051.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2833,
+      "color_count": 117,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35506,
+      "content_bounds": [
+        42,
+        71,
+        196,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f052.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2710,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35524,
+      "content_bounds": [
+        39,
+        71,
+        198,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f053.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2406,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 34962,
+      "content_bounds": [
+        10,
+        33,
+        221,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f054.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2367,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35235,
+      "content_bounds": [
+        13,
+        37,
+        218,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f055.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2309,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35520,
+      "content_bounds": [
+        17,
+        42,
+        214,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f056.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2166,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35828,
+      "content_bounds": [
+        20,
+        46,
+        211,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f057.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1450,
+      "color_count": 30,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37160,
+      "content_bounds": [
+        83,
+        88,
+        206,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-act/frames/f058.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1434,
+      "color_count": 30,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37169,
+      "content_bounds": [
+        83,
+        88,
+        208,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f000.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1380,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37181,
+      "content_bounds": [
+        40,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f001.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1380,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37181,
+      "content_bounds": [
+        40,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1300,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37320,
+      "content_bounds": [
+        39,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f003.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1300,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37320,
+      "content_bounds": [
+        39,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f004.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1424,
+      "color_count": 29,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37100,
+      "content_bounds": [
+        12,
+        88,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f005.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1489,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37104,
+      "content_bounds": [
+        24,
+        76,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f006.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1482,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37116,
+      "content_bounds": [
+        31,
+        70,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f007.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2955,
+      "color_count": 237,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36392,
+      "content_bounds": [
+        44,
+        63,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f008.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3390,
+      "color_count": 281,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35448,
+      "content_bounds": [
+        48,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f009.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3584,
+      "color_count": 312,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 34850,
+      "content_bounds": [
+        48,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f010.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3530,
+      "color_count": 341,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35346,
+      "content_bounds": [
+        62,
+        57,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f011.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3645,
+      "color_count": 396,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35490,
+      "content_bounds": [
+        84,
+        64,
+        179,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f012.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3625,
+      "color_count": 359,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35118,
+      "content_bounds": [
+        88,
+        61,
+        195,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f013.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3625,
+      "color_count": 359,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35118,
+      "content_bounds": [
+        88,
+        60,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f014.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2121,
+      "color_count": 50,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36256,
+      "content_bounds": [
+        100,
+        60,
+        193,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f015.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2129,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36478,
+      "content_bounds": [
+        104,
+        58,
+        195,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f016.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3561,
+      "color_count": 331,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35988,
+      "content_bounds": [
+        102,
+        67,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f017.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3862,
+      "color_count": 395,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36183,
+      "content_bounds": [
+        95,
+        67,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f018.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3947,
+      "color_count": 411,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36202,
+      "content_bounds": [
+        75,
+        68,
+        185,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f019.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4140,
+      "color_count": 441,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35812,
+      "content_bounds": [
+        60,
+        70,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f020.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4408,
+      "color_count": 500,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35344,
+      "content_bounds": [
+        40,
+        70,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f021.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 4460,
+      "color_count": 489,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35527,
+      "content_bounds": [
+        34,
+        71,
+        182,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f022.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2264,
+      "color_count": 63,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36539,
+      "content_bounds": [
+        33,
+        71,
+        182,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f023.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3353,
+      "color_count": 393,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36562,
+      "content_bounds": [
+        33,
+        71,
+        182,
+        145
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f024.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3785,
+      "color_count": 386,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35936,
+      "content_bounds": [
+        33,
+        71,
+        184,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f025.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3569,
+      "color_count": 301,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35992,
+      "content_bounds": [
+        44,
+        71,
+        186,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f026.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3640,
+      "color_count": 438,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36472,
+      "content_bounds": [
+        44,
+        72,
+        187,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f027.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3601,
+      "color_count": 443,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36314,
+      "content_bounds": [
+        47,
+        72,
+        189,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f028.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2643,
+      "color_count": 268,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36260,
+      "content_bounds": [
+        50,
+        70,
+        201,
+        140
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f029.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2643,
+      "color_count": 268,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36260,
+      "content_bounds": [
+        48,
+        72,
+        199,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f030.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1825,
+      "color_count": 56,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36765,
+      "content_bounds": [
+        47,
+        77,
+        193,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f031.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2021,
+      "color_count": 54,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36159,
+      "content_bounds": [
+        47,
+        64,
+        194,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f032.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1944,
+      "color_count": 56,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36355,
+      "content_bounds": [
+        47,
+        45,
+        196,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f033.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1776,
+      "color_count": 50,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37042,
+      "content_bounds": [
+        47,
+        27,
+        198,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f034.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1757,
+      "color_count": 49,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37041,
+      "content_bounds": [
+        47,
+        26,
+        199,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f035.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2280,
+      "color_count": 142,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36675,
+      "content_bounds": [
+        47,
+        26,
+        201,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f036.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2376,
+      "color_count": 143,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36517,
+      "content_bounds": [
+        47,
+        26,
+        203,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f037.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2360,
+      "color_count": 155,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36403,
+      "content_bounds": [
+        47,
+        58,
+        204,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f038.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2812,
+      "color_count": 323,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36090,
+      "content_bounds": [
+        45,
+        71,
+        203,
+        153
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f039.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2811,
+      "color_count": 323,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36090,
+      "content_bounds": [
+        44,
+        70,
+        202,
+        152
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f040.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2811,
+      "color_count": 323,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36090,
+      "content_bounds": [
+        45,
+        70,
+        203,
+        152
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f041.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3539,
+      "color_count": 331,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36176,
+      "content_bounds": [
+        47,
+        84,
+        207,
+        155
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f042.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3668,
+      "color_count": 284,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35973,
+      "content_bounds": [
+        47,
+        83,
+        208,
+        157
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f043.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3671,
+      "color_count": 248,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35844,
+      "content_bounds": [
+        75,
+        83,
+        211,
+        158
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f044.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 3430,
+      "color_count": 189,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35774,
+      "content_bounds": [
+        59,
+        76,
+        211,
+        158
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f045.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2933,
+      "color_count": 171,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36280,
+      "content_bounds": [
+        57,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f046.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2947,
+      "color_count": 172,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 36145,
+      "content_bounds": [
+        57,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f047.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2954,
+      "color_count": 160,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35897,
+      "content_bounds": [
+        57,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f048.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2989,
+      "color_count": 154,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35787,
+      "content_bounds": [
+        57,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f049.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2984,
+      "color_count": 168,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35844,
+      "content_bounds": [
+        57,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f050.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2824,
+      "color_count": 119,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35596,
+      "content_bounds": [
+        49,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f051.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2841,
+      "color_count": 110,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35508,
+      "content_bounds": [
+        42,
+        71,
+        212,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f052.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2732,
+      "color_count": 77,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35506,
+      "content_bounds": [
+        39,
+        71,
+        204,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f053.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2437,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 34957,
+      "content_bounds": [
+        10,
+        33,
+        221,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f054.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2388,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35231,
+      "content_bounds": [
+        13,
+        37,
+        218,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f055.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2321,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35514,
+      "content_bounds": [
+        17,
+        42,
+        214,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f056.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 2182,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35823,
+      "content_bounds": [
+        20,
+        46,
+        211,
+        143
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f057.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1449,
+      "color_count": 30,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37161,
+      "content_bounds": [
+        83,
+        88,
+        204,
+        142
+      ],
+      "problems": []
+    },
+    {
+      "path": "tools/vfx-gen/out/z-dragon-slash-ice/frames/f058.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 232,
+      "height": 168,
+      "bytes": 1440,
+      "color_count": 30,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 37169,
+      "content_bounds": [
+        83,
+        88,
+        204,
+        142
+      ],
+      "problems": []
+    }
+  ]
+}

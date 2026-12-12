@@ -1,0 +1,68 @@
+{
+ "effect": "落地尘",
+ "size": [
+  48,
+  24
+ ],
+ "origin": [
+  24,
+  24
+ ],
+ "fps": 25,
+ "frames": 6,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 96,
+  "h": 72
+ },
+ "columns": 2,
+ "rows": 3,
+ "peakFrame": 1,
+ "peakInk": 6.25,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 1,
+ "nearEmptyFrames": 1,
+ "deadTailFrames": 2,
+ "bleed": true,
+ "bounds": {
+  "x": -23,
+  "y": -6,
+  "width": 46,
+  "height": 6
+ },
+ "firstLastInk": [
+  5.38,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 9,
+   "maxLightPct": 0,
+   "minEdgePx": 0,
+   "maxColors": 4
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 6.25,
+    "frame": 1
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 0,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 4,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": [
+  "1 帧完全空白（首尾空帧在播放时会闪一下）"
+ ]
+}

@@ -1,0 +1,285 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "黑日反爆_deepseekv4.1flash",
+  "layers": [
+    {
+      "id": "black-sun-counterburst",
+      "type": "image",
+      "name": "黑日反爆 · 重型反爆冲击_deepseekv4.1flash",
+      "visible": true,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "assetId": "bsun7k4x2m",
+      "srcFrames": [
+        {
+          "path": "assets/bsun7k4x2m/000.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/000.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/001.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/001.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/002.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/002.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/003.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/003.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/004.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/004.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/005.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/005.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/006.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/006.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/007.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/007.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/008.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/008.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/009.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/009.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/010.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/010.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/011.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/011.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/012.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/012.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/013.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/013.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/014.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/014.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/015.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/015.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/016.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/016.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/017.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/017.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/018.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/018.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/019.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/019.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/020.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/020.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/021.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/021.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/022.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/022.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/023.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/023.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/024.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/024.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/025.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/025.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/026.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/026.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/027.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/027.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/028.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/028.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/029.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/029.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/030.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/030.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/031.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/031.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/032.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/032.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/033.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/033.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/034.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/034.png"
+        },
+        {
+          "path": "assets/bsun7k4x2m/035.png",
+          "w": 192,
+          "h": 160,
+          "duration": 40,
+          "url": "/assets/bsun7k4x2m/035.png"
+        }
+      ]
+    }
+  ],
+  "activeId": "black-sun-counterburst",
+  "canvas": {
+    "w": 192,
+    "h": 160,
+    "ox": 0,
+    "oy": 0,
+    "auto": false
+  },
+  "base": {
+    "w": 192,
+    "h": 160
+  },
+  "savedAt": "2026-12-10T08:27:16.512Z"
+}

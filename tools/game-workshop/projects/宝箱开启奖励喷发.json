@@ -1,0 +1,32 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "宝箱开启奖励喷发",
+  "layers": [
+    {
+      "id": "chest-reward-burst",
+      "type": "vfxgen",
+      "name": "宝箱开启奖励喷发",
+      "visible": true,
+      "presetId": "vfxgen/chest-reward-burst",
+      "options": {
+        "palette": "chest-reward-burst",
+        "seed": 1,
+        "coins": 3
+      }
+    }
+  ],
+  "activeId": "chest-reward-burst",
+  "canvas": {
+    "w": 64,
+    "h": 64,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 64,
+    "h": 64
+  },
+  "savedAt": "2026-12-11T06:16:42.036Z"
+}

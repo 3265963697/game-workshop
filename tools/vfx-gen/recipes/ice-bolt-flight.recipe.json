@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/ice/ice-bolt-flight.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 20, "maxLightPct": 0, "minEdgePx": 2, "maxColors": 7 }
+}

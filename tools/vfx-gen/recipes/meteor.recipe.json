@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "fx": "fx/earth/meteor-impact.js",
+  "opts": {
+    "seed": 3,
+    "palette": [
+      "#0b0810",
+      "#1c1219",
+      "#3a2019",
+      "#6b3018",
+      "#a8491d",
+      "#e2732a",
+      "#ffb64d",
+      "#ffe9a8",
+      "#ffffff"
+    ],
+    "power": 1,
+    "debris": 12,
+    "cracks": 5
+  },
+  "render": {
+    "fps": 24,
+    "frames": 20,
+    "scale": 1,
+    "seed": 3,
+    "shake": 1,
+    "gif": true,
+    "bg": "sky"
+  },
+  "budget": {
+    "maxInkPct": 9.65,
+    "maxLightPct": 5.36,
+    "minEdgePx": 1,
+    "maxColors": 532
+  }
+}

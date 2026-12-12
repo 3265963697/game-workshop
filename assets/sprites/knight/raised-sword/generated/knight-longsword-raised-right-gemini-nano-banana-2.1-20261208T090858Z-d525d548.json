@@ -1,0 +1,38 @@
+{
+  "model": "gemini-nano-banana-2.1",
+  "endpoint": "https://ai.pocketcity.com/v1/chat/completions",
+  "prompt": "Edit the supplied transparent full-body pixel-art knight sprite. Keep exactly the knight's identity, head, Western European helmet and armor silhouette, steel colors and burgundy cloth, scale and strict face-right side view. Keep both armored boots planted with the same stance and the body upright at rest. The only visual change should be the pose of his arms and his single sword. One sprite on a square, no scene, labels, frame, cast shadows, or glow. True clean transparent background, also in the gaps between limbs and around the sword. Keep all extremities well inside the canvas. Exact original crisp, tightly clustered 16-bit pixel art, no antialiasing or blurry interpretation.\nCHANGE THE SWORD POSE: show the knight clearly holding one full-length Western straight double-edged longsword in BOTH gauntleted hands, with the sword point visibly pointing diagonally UP AND TO THE SCREEN RIGHT, approximately 35 degrees above horizontal. The complete slim blade is visible in empty space against transparency and is about three quarters of his standing height; it is long, sharply pointed and strictly straight. No curved blade, no sword pointing down, no blade beyond the canvas, no second sword, no empty hands. A short straight crossguard runs perpendicular to the blade. The handle is clearly shorter than the blade and long enough for exactly two hands: physically contiguous straight axial line, pommel -> lower gauntlet -> upper gauntlet -> crossguard -> long blade -> tip. The knight's gauntlet nearest the crossguard sits just below it; the other closes around the same grip directly below and to the left of the first, near the pommel. Both fists stay visible, close together without overlapping, centered on the same single handle. The blade begins after the guard. Wrists align naturally with the elbow and hilt. Bend the elbows comfortably and place the hands slightly away from the torso in front of the solar plexus, with the pommel also completely outside the armored body silhouette. This is a calm held standing pose, not a swing, thrust, combat action, crouch or lunge. Keep the original knight's body, face, lower half and costume.\n",
+  "http_status": 200,
+  "requested_size": null,
+  "requested_n": null,
+  "completed_at_utc": "2026-12-08T09:08:58.252130+00:00",
+  "generation_seconds": 20.48,
+  "references": [
+    {
+      "path": "../../knight-soldier-longsword-right-hd.png",
+      "sha256": "b71dc5e99dc3e31f6fd2d1ae524589dee870cf0eb2de529d93afda9177ec2afd",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "outputs": [
+    {
+      "path": "knight-longsword-raised-right-gemini-nano-banana-2.1-20261208T090858Z-d525d548-1.png",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 759887,
+      "sha256": "842a6bb0ed26ac8a09d1f60dbce0c00b47600998b72d2b5502ce41f88f716ed4",
+      "decoded_rgba_sha256": "55d72655b8f4ff77a0859d6b11afdfd1347eff62eca3c64f39dbe0063bb71614"
+    },
+    {
+      "path": "knight-longsword-raised-right-gemini-nano-banana-2.1-20261208T090858Z-d525d548-2.png",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 760269,
+      "sha256": "97917b501a2f68283ea2062c7286c34c17cd03ee42d2b72e16eadddd1e92e7ae",
+      "decoded_rgba_sha256": "7496ac2711a1e1eb719249ee1af50177e3bd0aa1cf80b3cbbc538dae53a0ac3a"
+    }
+  ]
+}

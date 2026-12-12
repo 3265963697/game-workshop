@@ -1,0 +1,33 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "赤狐短扑_deepseekv4.1flash",
+  "layers": [
+    {
+      "id": "red-fox-pounce",
+      "type": "vfxgen",
+      "name": "赤狐短扑_deepseekv4.1flash",
+      "visible": true,
+      "presetId": "vfxgen/red-fox-pounce-deepseekv4-1flash",
+      "options": {
+        "palette": "red-fox",
+        "seed": 7,
+        "reach": 55,
+        "depth": 1,
+        "tailFlex": 1
+      }
+    }
+  ],
+  "activeId": "red-fox-pounce",
+  "canvas": {
+    "w": 128,
+    "h": 96,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 128,
+    "h": 96
+  }
+}

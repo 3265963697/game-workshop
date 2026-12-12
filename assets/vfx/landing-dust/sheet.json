@@ -1,0 +1,174 @@
+{
+ "frames": [
+  {
+   "filename": "frames/f000.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  },
+  {
+   "filename": "frames/f001.png",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  },
+  {
+   "filename": "frames/f002.png",
+   "frame": {
+    "x": 0,
+    "y": 24,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  },
+  {
+   "filename": "frames/f003.png",
+   "frame": {
+    "x": 48,
+    "y": 24,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  },
+  {
+   "filename": "frames/f004.png",
+   "frame": {
+    "x": 0,
+    "y": 48,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  },
+  {
+   "filename": "frames/f005.png",
+   "frame": {
+    "x": 48,
+    "y": 48,
+    "w": 48,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 24
+   },
+   "duration": 40
+  }
+ ],
+ "meta": {
+  "app": "vfx-gen",
+  "version": "1",
+  "image": "sheet.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 96,
+   "h": 72
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "animation",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   }
+  ],
+  "vfxgen": {
+   "effect": "fx/impact/landing-dust.js",
+   "version": "落地尘",
+   "bounds": {
+    "x": -23,
+    "y": -6,
+    "width": 46,
+    "height": 6
+   },
+   "anchor": {
+    "x": 24,
+    "y": 24
+   },
+   "durationMs": 240,
+   "frameMs": 40,
+   "loop": false,
+   "sampling": "point",
+   "seed": 1
+  }
+ }
+}

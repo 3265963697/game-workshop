@@ -1,0 +1,21 @@
+{
+  "asset": "sunflower-bloom",
+  "files": [
+    "../fx/plant/sunflower-bloom.js",
+    "../recipes/sunflower-bloom.recipe.json",
+    "../../game-workshop/projects/向日葵生长.json",
+    "../out/sunflower-bloom/sheet.png",
+    "../out/sunflower-bloom/sheet.json",
+    "../out/sunflower-bloom/preview.gif"
+  ],
+  "source": {
+    "kind": "original-procedural",
+    "method": "Hand-authored pixel silhouettes, plant growth curves and a spiral seed pattern"
+  },
+  "license": "Original artwork for this project; no third-party artwork or textures used.",
+  "size": [144, 144],
+  "palette_colors": 22,
+  "transparent": true,
+  "animation": { "origin": [72, 126], "fps": 30, "frames": 108, "duration_ms": 3600, "loop": false },
+  "technical_checks_passed": true
+}

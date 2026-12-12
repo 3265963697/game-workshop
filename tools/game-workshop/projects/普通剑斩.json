@@ -1,0 +1,32 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "普通剑斩",
+  "layers": [
+    {
+      "id": "short-sword-slash",
+      "type": "vfxgen",
+      "name": "普通剑斩",
+      "visible": true,
+      "presetId": "vfxgen/short-sword-slash",
+      "options": {
+        "palette": "short-sword-slash",
+        "seed": 1,
+        "direction": "right"
+      }
+    }
+  ],
+  "activeId": "short-sword-slash",
+  "canvas": {
+    "w": 64,
+    "h": 64,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 64,
+    "h": 64
+  },
+  "savedAt": "2026-12-11T06:09:24.201Z"
+}

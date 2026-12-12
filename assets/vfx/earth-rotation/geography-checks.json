@@ -1,0 +1,227 @@
+{
+  "reference": "Natural Earth 1:50m land",
+  "samples": 305598,
+  "match_fraction": 0.997929,
+  "checkpoints": [
+    {
+      "region": "Asia",
+      "latitude": 30.5,
+      "longitude": 115,
+      "frame": 190,
+      "pixel": [
+        94,
+        37
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Europe",
+      "latitude": 40,
+      "longitude": -3,
+      "frame": 61,
+      "pixel": [
+        97,
+        28
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Africa",
+      "latitude": 25,
+      "longitude": 15,
+      "frame": 52,
+      "pixel": [
+        94,
+        43
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "North America",
+      "latitude": 43,
+      "longitude": -102,
+      "frame": 114,
+      "pixel": [
+        98,
+        26
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "South America",
+      "latitude": -11,
+      "longitude": -53,
+      "frame": 88,
+      "pixel": [
+        83,
+        86
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Oceania / Australia",
+      "latitude": -23,
+      "longitude": 133,
+      "frame": 181,
+      "pixel": [
+        80,
+        101
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Antarctica",
+      "latitude": -77,
+      "longitude": 134,
+      "frame": 180,
+      "pixel": [
+        67,
+        151
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Greenland",
+      "latitude": 70,
+      "longitude": -42,
+      "frame": 82,
+      "pixel": [
+        101,
+        12
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Taiwan",
+      "latitude": 23.7,
+      "longitude": 121,
+      "frame": 187,
+      "pixel": [
+        93,
+        44
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Hainan",
+      "latitude": 19.17,
+      "longitude": 109.8,
+      "frame": 1,
+      "pixel": [
+        92,
+        49
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Honshu",
+      "latitude": 36.7,
+      "longitude": 138.6,
+      "frame": 178,
+      "pixel": [
+        97,
+        32
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Madagascar",
+      "latitude": -19,
+      "longitude": 46.7,
+      "frame": 35,
+      "pixel": [
+        81,
+        96
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "New Zealand",
+      "latitude": -44,
+      "longitude": 169.1,
+      "frame": 161,
+      "pixel": [
+        72,
+        125
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Borneo",
+      "latitude": 0.5,
+      "longitude": 114.55,
+      "frame": 191,
+      "pixel": [
+        88,
+        72
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Sri Lanka",
+      "latitude": 7.9,
+      "longitude": 80.61,
+      "frame": 17,
+      "pixel": [
+        90,
+        63
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "New Guinea",
+      "latitude": -5.4,
+      "longitude": 143.3,
+      "frame": 175,
+      "pixel": [
+        84,
+        79
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Iceland",
+      "latitude": 64.6,
+      "longitude": -18.2,
+      "frame": 69,
+      "pixel": [
+        101,
+        14
+      ],
+      "expected": "land"
+    },
+    {
+      "region": "Pacific Ocean",
+      "latitude": 2,
+      "longitude": -138,
+      "frame": 133,
+      "pixel": [
+        86,
+        69
+      ],
+      "expected": "water"
+    },
+    {
+      "region": "Atlantic Ocean",
+      "latitude": 4,
+      "longitude": -30,
+      "frame": 76,
+      "pixel": [
+        88,
+        67
+      ],
+      "expected": "water"
+    },
+    {
+      "region": "Indian Ocean",
+      "latitude": -23,
+      "longitude": 84,
+      "frame": 15,
+      "pixel": [
+        79,
+        101
+      ],
+      "expected": "water"
+    }
+  ]
+}

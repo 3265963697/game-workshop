@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fx": "fx/fire/flame-breath-triple-slash.js",
+  "opts": {
+    "seed": 19,
+    "palette": ["#200b16", "#5a1021", "#9a1c22", "#d72b26", "#f34722", "#ff691e", "#ff9728", "#ffcc48", "#fff08a", "#fff9d7"],
+    "intensity": 1,
+    "embers": 1
+  },
+  "render": { "fps": 30, "seed": 19, "gif": true, "bg": "ground" },
+  "budget": { "maxInkPct": 20, "maxLightPct": 3, "minEdgePx": 3, "maxColors": 320 }
+}

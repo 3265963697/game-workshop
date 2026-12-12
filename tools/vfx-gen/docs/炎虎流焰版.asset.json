@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "docs/炎虎流焰版.md",
+  "assets": [
+    {
+      "id": "flame-breath-flame-tiger-flow",
+      "role": "一次性侧视扑击特效",
+      "path": "fx/fire/flame-breath-flame-tiger-flow.js",
+      "recipe": "recipes/flame-breath-flame-tiger-flow.recipe.json",
+      "status": "implemented",
+      "technical": {
+        "dimensions": "384x216",
+        "alpha": true,
+        "anchor": [124, 174],
+        "frames": 45,
+        "fps": 30,
+        "filtering": "nearest",
+        "loop": false
+      },
+      "visual_locks": ["侧视向右", "朱红至浅金", "刀弧连续变成虎形", "火带随扑击撕散"],
+      "source": {
+        "kind": "authored-procedural",
+        "url_or_tool": "游戏工坊 vfx-gen",
+        "creator": "Codex",
+        "created_at": "2026-12-02",
+        "license": "项目内原创渲染代码，未引入第三方贴图或素材授权",
+        "prompt_or_source_record": "docs/炎虎流焰版.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "workshop_preview_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

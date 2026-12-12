@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "tideglass-shield",
+      "role": "Looping overlay for an active water shield",
+      "path": "sheet.png",
+      "frame_table": "sheet.json",
+      "package": "tideglass-shield.zip",
+      "status": "delivered",
+      "technical": {
+        "dimensions": "128x128 per frame",
+        "atlas_dimensions": "896x896",
+        "shield_diameter_px": 92,
+        "alpha": true,
+        "anchor": [64, 64],
+        "frames": 48,
+        "fps": 24,
+        "duration_ms": 2000,
+        "loop": true,
+        "filtering": "nearest",
+        "collision": false
+      },
+      "visual_locks": ["fixed circular silhouette", "translucent core", "blue water with sparse pale foam"],
+      "source": {
+        "kind": "authored-procedural",
+        "url_or_tool": "Game Workshop vfx-gen",
+        "created_at": "2026-12-11",
+        "license": "Original project asset; no third-party material or license terms.",
+        "prompt_or_source_record": "../../../tools/vfx-gen/fx/water/tideglass-shield.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

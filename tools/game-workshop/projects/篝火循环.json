@@ -1,0 +1,32 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "篝火循环",
+  "layers": [
+    {
+      "id": "campfire-loop",
+      "type": "vfxgen",
+      "name": "篝火循环",
+      "visible": true,
+      "presetId": "vfxgen/campfire-loop",
+      "options": {
+        "palette": "campfire-loop",
+        "seed": 1,
+        "embers": 2
+      }
+    }
+  ],
+  "activeId": "campfire-loop",
+  "canvas": {
+    "w": 32,
+    "h": 40,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 32,
+    "h": 40
+  },
+  "savedAt": "2026-12-11T06:05:27.983Z"
+}

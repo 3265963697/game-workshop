@@ -1,0 +1,43 @@
+{
+ "effect": "龙翔九天",
+ "size": [
+  288,
+  400
+ ],
+ "origin": [
+  144,
+  360
+ ],
+ "fps": 30,
+ "frames": 96,
+ "scale": 1,
+ "seed": 19,
+ "sheet": {
+  "w": 3456,
+  "h": 3200
+ },
+ "columns": 12,
+ "rows": 8,
+ "peakFrame": 50,
+ "peakInk": 20.43,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 4,
+ "nearEmptyFrames": 15,
+ "deadTailFrames": 9,
+ "bleed": false,
+ "bounds": {
+  "x": -132,
+  "y": -337,
+  "width": 261,
+  "height": 351
+ },
+ "firstLastInk": [
+  0,
+  0
+ ],
+ "warnings": [
+  "4 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 9 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

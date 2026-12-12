@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "龙翔九天",
+  "layers": [
+    {
+      "id": "nine-skies",
+      "type": "vfxgen",
+      "name": "龙翔九天",
+      "visible": true,
+      "presetId": "vfxgen/nine-skies",
+      "options": { "palette": "nine-skies", "seed": 19, "intensity": 1, "wind": 1, "sparks": 72 }
+    }
+  ],
+  "activeId": "nine-skies",
+  "canvas": { "w": 288, "h": 400, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 288, "h": 400 },
+  "savedAt": "2026-12-12T06:18:07.311Z"
+}

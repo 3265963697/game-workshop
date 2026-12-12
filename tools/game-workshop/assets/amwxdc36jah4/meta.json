@@ -1,0 +1,56 @@
+{
+ "id": "amwxdc36jah4",
+ "name": "测试角色",
+ "frames": [
+  {
+   "path": "assets/amwxdc36jah4/000.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/001.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/002.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/003.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/004.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/005.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/006.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  },
+  {
+   "path": "assets/amwxdc36jah4/007.png",
+   "w": 64,
+   "h": 64,
+   "duration": 100
+  }
+ ],
+ "count": 8,
+ "savedAt": "2026-11-26T09:47:07.703Z"
+}

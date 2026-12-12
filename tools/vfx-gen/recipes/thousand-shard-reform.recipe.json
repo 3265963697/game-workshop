@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/melee/thousand-shard-reform.js",
+  "render": { "seed": 7, "shake": 0 },
+  "budget": { "maxInkPct": 12, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 24 }
+}

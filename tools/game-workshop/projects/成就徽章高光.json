@@ -1,0 +1,32 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "成就徽章高光",
+  "layers": [
+    {
+      "id": "achievement-badge-shine",
+      "type": "vfxgen",
+      "name": "成就徽章高光",
+      "visible": true,
+      "presetId": "vfxgen/achievement-badge-shine",
+      "options": {
+        "palette": "achievement-badge-shine",
+        "seed": 1,
+        "part": "preview"
+      }
+    }
+  ],
+  "activeId": "achievement-badge-shine",
+  "canvas": {
+    "w": 64,
+    "h": 64,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 64,
+    "h": 64
+  },
+  "savedAt": "2026-12-11T06:20:51.614Z"
+}

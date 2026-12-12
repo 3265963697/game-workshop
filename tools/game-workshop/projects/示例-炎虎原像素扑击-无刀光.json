@@ -1,0 +1,29 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "示例-炎虎原像素扑击（无刀光）",
+  "layers": [
+    {
+      "id": "flame-tiger-reference-pounce-no-slash",
+      "type": "vfxgen",
+      "name": "炎虎 · 原像素扑击（无刀光）",
+      "visible": true,
+      "presetId": "vfxgen/flame-tiger-reference-pounce-no-slash",
+      "options": {
+        "palette": "flame-tiger-reference",
+        "seed": 74,
+        "reach": 84,
+        "hitStop": 2,
+        "clawFlex": 1,
+        "biteFlex": 1,
+        "tailFlex": 1,
+        "intensity": 1,
+        "embers": 1,
+        "impactStyle": "wave"
+      }
+    }
+  ],
+  "activeId": "flame-tiger-reference-pounce-no-slash",
+  "canvas": { "w": 216, "h": 106, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 216, "h": 106 }
+}

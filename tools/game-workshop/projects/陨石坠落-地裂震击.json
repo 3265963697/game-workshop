@@ -1,0 +1,18 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "陨石坠落-地裂震击",
+  "layers": [
+    {
+      "id": "meteor-quake",
+      "type": "vfxgen",
+      "name": "陨石坠落 · 地裂震击",
+      "visible": true,
+      "presetId": "vfxgen/meteor-quake",
+      "options": { "palette": "meteor-quake", "seed": 71, "shakeStrength": 1, "debris": 29, "fractures": 11 }
+    }
+  ],
+  "activeId": "meteor-quake",
+  "canvas": { "w": 384, "h": 288, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 384, "h": 288 }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "game-workshop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/workshop.test.mjs tests/sprite-pixels.test.mjs ../vfx-gen/tests/render.test.mjs",
+    "test:browser": "node --test tests/workshop.browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

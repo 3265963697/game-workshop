@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/character/rain-lane-courier-idle.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 34, "maxLightPct": 0, "minEdgePx": 4, "maxColors": 22 }
+}

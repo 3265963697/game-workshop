@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "moon-rotation",
+      "role": "Short looping pixel-art lunar rotation",
+      "path": "sheet.png",
+      "frame_table": "sheet.json",
+      "package": "moon-rotation.zip",
+      "status": "delivered",
+      "technical": {
+        "dimensions": "64x64 per frame",
+        "atlas_dimensions": "448x448",
+        "alpha": true,
+        "anchor": [32, 32],
+        "frames": 48,
+        "fps": 15,
+        "duration_ms": 3200,
+        "loop": true,
+        "visible_colors": 7,
+        "filtering": "nearest"
+      },
+      "visual_locks": ["seven gray swatches", "hard pixel edges", "large real lunar markings", "fixed center"],
+      "source": {
+        "kind": "NASA raster and authored projection",
+        "url_or_tool": "https://svs.gsfc.nasa.gov/4720/",
+        "created_at": "2026-12-11",
+        "license": "NASA Images and Media Use Guidelines; see CREDITS.txt.",
+        "prompt_or_source_record": "../../../tools/vfx-gen/fx/earth/moon-rotation.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

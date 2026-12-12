@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/ui/achievement-badge-shine.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 24, "maxLightPct": 0, "minEdgePx": 0, "maxColors": 5 }
+}

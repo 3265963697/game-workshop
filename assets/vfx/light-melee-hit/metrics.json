@@ -1,0 +1,69 @@
+{
+ "effect": "普通近战命中｜轻型",
+ "size": [
+  48,
+  48
+ ],
+ "origin": [
+  24,
+  24
+ ],
+ "fps": 25,
+ "frames": 6,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 144,
+  "h": 96
+ },
+ "columns": 3,
+ "rows": 2,
+ "peakFrame": 1,
+ "peakInk": 4.04,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 1,
+ "nearEmptyFrames": 3,
+ "deadTailFrames": 3,
+ "bleed": false,
+ "bounds": {
+  "x": -8,
+  "y": -11,
+  "width": 29,
+  "height": 21
+ },
+ "firstLastInk": [
+  2.73,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 6,
+   "maxLightPct": 0,
+   "minEdgePx": 3,
+   "maxColors": 4
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 4.0365,
+    "frame": 1
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 3,
+    "frame": 4
+   },
+   "maxColors": {
+    "value": 4,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": [
+  "1 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 3 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

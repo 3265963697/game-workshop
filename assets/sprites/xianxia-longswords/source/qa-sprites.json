@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "../swords/01-frost-moon.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 49552,
+      "color_count": 16325,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 64909,
+      "content_bounds": [
+        35,
+        29,
+        127,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/02-vermilion-phoenix.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 55176,
+      "color_count": 17129,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 64524,
+      "content_bounds": [
+        28,
+        46,
+        151,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/03-tidal-jade.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 48729,
+      "color_count": 15456,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 65896,
+      "content_bounds": [
+        32,
+        27,
+        128,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/04-thunder-seal.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 55077,
+      "color_count": 17816,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 63633,
+      "content_bounds": [
+        33,
+        28,
+        129,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/05-dark-abyss.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 51226,
+      "color_count": 15450,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 63129,
+      "content_bounds": [
+        32,
+        29,
+        128,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/06-white-lotus.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 50241,
+      "color_count": 15447,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 64232,
+      "content_bounds": [
+        23,
+        24,
+        140,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/07-golden-sun.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 53124,
+      "color_count": 16873,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 64495,
+      "content_bounds": [
+        19,
+        14,
+        141,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/08-azure-dragon.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 56102,
+      "color_count": 17973,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 63661,
+      "content_bounds": [
+        33,
+        25,
+        135,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/09-cloud-crane.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 45535,
+      "color_count": 12967,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 67496,
+      "content_bounds": [
+        30,
+        20,
+        138,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "../swords/10-star-river.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 512,
+      "bytes": 55810,
+      "color_count": 18175,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "transparent_pixels": 63308,
+      "content_bounds": [
+        32,
+        16,
+        131,
+        496
+      ],
+      "problems": []
+    }
+  ]
+}

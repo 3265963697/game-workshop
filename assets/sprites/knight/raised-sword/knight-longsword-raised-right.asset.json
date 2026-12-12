@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "knight-longsword-raised-right",
+      "role": "Standing idle pose with a two-handed, diagonally raised longsword for a side-scrolling medieval knight",
+      "path": "knight-longsword-raised-right.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "alpha_mode": "binary",
+        "frames": 1,
+        "facing": "right",
+        "anchor": [
+          37,
+          121
+        ],
+        "anchor_rule": "footprint midpoint at the ground edge, in pixels from top left",
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "ai_generated",
+        "provider": "PocketCity",
+        "model": "gemini-nano-banana-2.1",
+        "original": "generated/knight-longsword-raised-right-gemini-nano-banana-2.1-20261208T090858Z-d525d548-1.png",
+        "prompt_or_source_record": "generated/knight-longsword-raised-right-gemini-nano-banana-2.1-20261208T090858Z-d525d548.json",
+        "license": "Subject to applicable PocketCity/model terms; no third-party image used."
+      },
+      "processing": "Removed the contiguous white background, preserving highlights enclosed by the silhouette. Nearest-neighbor sampling and a limited color palette on the game sprite.",
+      "verification": {
+        "native_scale_reviewed": true,
+        "technical_checks_passed": true,
+        "in_engine_reviewed": false
+      }
+    }
+  ]
+}

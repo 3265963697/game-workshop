@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "https://ai.pocketcity.com/v1/images/generations",
+  "prompt": "Create ONE complete playable sprite of an armored samurai foot soldier with a LONG JAPANESE KATANA, in a stationary standing idle pose, for a 2D side-scrolling game. Orthographic exact side profile, facing screen-right: one visible eye, nose pointing right, shoulders and hips aligned in profile. Two feet firmly planted at the same floor height, slightly staggered, tall adult soldier proportions (about 5.5 heads), not chibi, not crouching, not walking, not attacking.\nHe reads unmistakably as a rank-and-file period Japanese infantry soldier: modest dark iron jingasa helmet with a short brim, dark indigo lamellar cuirass, small segmented shoulder guards, rust-red lacing, split armor skirt, fabric leggings, and straw sandals. Restrained military silhouette, no horns, no ornamental cape, no civilian or ronin costume.\nOne clearly UNSHEATHED full-length two-handed samurai sword, with a long exposed slender blade (blade alone roughly 75 to 80 percent of the standing soldier's total height), slightly and gently curved like a katana and mostly straight along its length. The katana has a small dark tsuba and long dark cloth-wrapped grip; both hands visibly hold the hilt in front of the lower waist. The blade extends far toward the right at a shallow downward angle; its entire length down to its crisp pointed tip is separately visible against the empty background. The long blade is the defining element: no short sword, dagger, exaggerated crescent, cleaver, wide blade, second weapon, or floating weapon.\nAuthentic hand-clustered late-16-bit pixel sprite aesthetics, unambiguous square pixel clusters on an implied 96x96 native grid and a restrained 24 to 32 color palette, no smoothing, no anti-aliasing, no gradients, no text, no scenery, no canvas shadow or ground line, no motion lines, no effects, no UI, no sprite sheet. Polished warm highlight on armor and icy pale blade edge. Show the whole person, both feet, and all of the sword, with comfortable margins from all borders. Balance the combined silhouette across the square; keep the soldier to the left of center to give the blade room to extend right. Use a completely flat pure solid vivid magenta backdrop (#FF00FF) for clean removal if real alpha is unavailable. No texture, checkerboard, spotlight, variation or reflected magenta on the subject.\n",
+  "http_status": 200,
+  "requested_size": "1024x1024",
+  "requested_n": 1,
+  "completed_at_utc": "2026-12-08T09:03:31.720445+00:00",
+  "generation_seconds": 32.7,
+  "outputs": [
+    {
+      "path": "samurai-soldier-long-katana-gpt-image-2.5-sunburst-20261208T090331Z-61b7f2db-1.png",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 976398,
+      "sha256": "b9f04117c5eb11f023252ec688780c9ecde2fd93e2a89a14497906cfb9b83c9e",
+      "decoded_rgba_sha256": "60d34165c9a00c5723b641cd4f677a604e81d7f7458bebfb4cb470cfbf081437"
+    }
+  ]
+}

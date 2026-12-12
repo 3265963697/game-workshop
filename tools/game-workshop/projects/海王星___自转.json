@@ -1,0 +1,35 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "海王星 · 自转",
+  "layers": [
+    {
+      "id": "neptune-rotation",
+      "type": "vfxgen",
+      "name": "海王星 · 自转",
+      "visible": true,
+      "presetId": "vfxgen/neptune-rotation",
+      "options": {
+        "palette": "neptune-rotation",
+        "seed": 1,
+        "startLongitude": 20,
+        "latitude": -8,
+        "tilt": -26,
+        "atmosphere": 0.48
+      }
+    }
+  ],
+  "activeId": "neptune-rotation",
+  "canvas": {
+    "w": 168,
+    "h": 168,
+    "ox": 0,
+    "oy": 0,
+    "auto": true
+  },
+  "base": {
+    "w": 168,
+    "h": 168
+  },
+  "savedAt": "2026-12-11T09:08:09.732Z"
+}

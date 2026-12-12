@@ -1,0 +1,18 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "炎之呼吸-伍之型-炎虎-流焰版",
+  "layers": [
+    {
+      "id": "flame-breath-flame-tiger-flow",
+      "type": "vfxgen",
+      "name": "炎之呼吸 · 伍之型 炎虎（流焰版）",
+      "visible": true,
+      "presetId": "vfxgen/flame-breath-flame-tiger-flow",
+      "options": { "palette": "flame-tiger-flow", "seed": 52, "intensity": 1, "embers": 1 }
+    }
+  ],
+  "activeId": "flame-breath-flame-tiger-flow",
+  "canvas": { "w": 384, "h": 216, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 384, "h": 216 }
+}

@@ -1,0 +1,66 @@
+{
+ "effect": "冰弹飞行",
+ "size": [
+  32,
+  16
+ ],
+ "origin": [
+  16,
+  8
+ ],
+ "fps": 50,
+ "frames": 12,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 96,
+  "h": 64
+ },
+ "columns": 3,
+ "rows": 4,
+ "peakFrame": 0,
+ "peakInk": 17.97,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -14,
+  "y": -5,
+  "width": 25,
+  "height": 10
+ },
+ "firstLastInk": [
+  17.97,
+  17.38
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 20,
+   "maxLightPct": 0,
+   "minEdgePx": 2,
+   "maxColors": 7
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 17.9688,
+    "frame": 0
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 2,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 7,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": []
+}

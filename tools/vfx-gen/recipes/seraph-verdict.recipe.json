@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/holy/seraph-verdict.js",
+  "opts": { "seed": 317, "sealSize": 1.05, "intensity": 1.1, "span": 1 },
+  "render": { "fps": 30, "seed": 317, "gif": true, "gifbg": "#090f21" }
+}

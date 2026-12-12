@@ -1,0 +1,438 @@
+{
+ "frames": [
+  {
+   "filename": "frames/f000.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f001.png",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 34
+  },
+  {
+   "filename": "frames/f002.png",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f003.png",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f004.png",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 34
+  },
+  {
+   "filename": "frames/f005.png",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f006.png",
+   "frame": {
+    "x": 192,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f007.png",
+   "frame": {
+    "x": 288,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 34
+  },
+  {
+   "filename": "frames/f008.png",
+   "frame": {
+    "x": 0,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f009.png",
+   "frame": {
+    "x": 96,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f010.png",
+   "frame": {
+    "x": 192,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 34
+  },
+  {
+   "filename": "frames/f011.png",
+   "frame": {
+    "x": 288,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f012.png",
+   "frame": {
+    "x": 0,
+    "y": 192,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  },
+  {
+   "filename": "frames/f013.png",
+   "frame": {
+    "x": 96,
+    "y": 192,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 34
+  },
+  {
+   "filename": "frames/f014.png",
+   "frame": {
+    "x": 192,
+    "y": 192,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "vfx-gen",
+  "version": "1",
+  "image": "sheet.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 384,
+   "h": 256
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "animation",
+    "from": 0,
+    "to": 14,
+    "direction": "forward"
+   }
+  ],
+  "vfxgen": {
+   "effect": "fx/melee/stagger-cut-remake.js",
+   "version": "错层断斩 · 重制版",
+   "bounds": {
+    "x": -43,
+    "y": -28,
+    "width": 76,
+    "height": 56
+   },
+   "anchor": {
+    "x": 48,
+    "y": 32
+   },
+   "durationMs": 500,
+   "frameMs": 33,
+   "loop": false,
+   "sampling": "point",
+   "seed": 1,
+   "audio": {
+    "file": "sfx.wav",
+    "durationMs": 500,
+    "sampleRate": 44100,
+    "channels": 2,
+    "material": "steel",
+    "element": "none",
+    "source": "hybrid-foley",
+    "profile": "slash",
+    "designNote": "一记向右下压的重刀风，锋口熄灭后薄板掰裂；上片和下片先后剥落为短促的碎响。",
+    "clips": {
+     "blade-sweep": "sfx-blade-sweep.wav",
+     "shear-snap": "sfx-shear-snap.wav",
+     "shear-chips": "sfx-shear-chips.wav"
+    },
+    "events": [
+     {
+      "timeMs": 0,
+      "soundId": "blade-sweep",
+      "gain": 1,
+      "pan": 0,
+      "motion": [
+       {
+        "offsetMs": 0,
+        "pan": -0.41666666666666663,
+        "speed": 483.73546489791295
+       },
+       {
+        "offsetMs": 33,
+        "pan": -0.08333333333333337,
+        "speed": 488.6216817150636
+       },
+       {
+        "offsetMs": 67,
+        "pan": 0.35416666666666674,
+        "speed": 697.2511524193939
+       },
+       {
+        "offsetMs": 100,
+        "pan": 0.6666666666666667,
+        "speed": 710.0226978096958
+       },
+       {
+        "offsetMs": 133,
+        "pan": 0.6666666666666667,
+        "speed": 0
+       }
+      ],
+      "clipId": "blade-sweep"
+     },
+     {
+      "timeMs": 167,
+      "soundId": "shear-snap",
+      "gain": 0.9,
+      "pan": 0.08333333333333326,
+      "clipId": "shear-snap"
+     },
+     {
+      "timeMs": 233,
+      "soundId": "shear-chips",
+      "gain": 0.65,
+      "pan": 0.04166666666666674,
+      "clipId": "shear-chips"
+     }
+    ]
+   }
+  }
+ }
+}

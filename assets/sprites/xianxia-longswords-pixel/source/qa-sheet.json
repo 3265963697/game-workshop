@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "../xianxia-longswords-pixel-sheet.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 288,
+      "bytes": 32828,
+      "color_count": 258,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 77254,
+      "content_bounds": [
+        16,
+        8,
+        303,
+        282
+      ],
+      "problems": []
+    }
+  ]
+}

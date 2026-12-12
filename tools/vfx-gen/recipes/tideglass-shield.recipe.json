@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/water/tideglass-shield.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 48, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 24 }
+}

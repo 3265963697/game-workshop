@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "fx": "fx/impact/light-melee-hit.js",
+  "opts": { "attackAngle": 0 },
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 6, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 4 }
+}

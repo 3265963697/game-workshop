@@ -1,0 +1,6254 @@
+{
+ "frameWorkshop.add.afterimage": {
+  "zh": "残影",
+  "en": "Afterimage"
+ },
+ "frameWorkshop.add.afterimageHint": {
+  "zh": "在动画下方新建残影图层",
+  "en": "New afterimage layer behind the animation"
+ },
+ "frameWorkshop.add.effect": {
+  "zh": "特效",
+  "en": "Effect"
+ },
+ "frameWorkshop.add.effectHint": {
+  "zh": "打开特效库挑选并添加为图层",
+  "en": "Browse the effect library and add one as a layer"
+ },
+ "frameWorkshop.add.glow": {
+  "zh": "发光",
+  "en": "Glow"
+ },
+ "frameWorkshop.add.glowHint": {
+  "zh": "一键给图层打光：亮部发光，本体更有明暗层次。再点一次取消。",
+  "en": "Light the layer up in one click: its bright parts glow and the rest gets depth. Click again to take it off."
+ },
+ "frameWorkshop.add.group": {
+  "zh": "新建图层",
+  "en": "New layer"
+ },
+ "frameWorkshop.add.layerFx": {
+  "zh": "图层特效",
+  "en": "Layer effect"
+ },
+ "frameWorkshop.add.layerFxHint": {
+  "zh": "作用在图层自己的画面上：溶解、碎裂、融化、受击闪白…",
+  "en": "Apply an effect to a layer's own pictures: dissolve, shatter, melt, flash..."
+ },
+ "frameWorkshop.add.sword": {
+  "zh": "飞剑",
+  "en": "Flying sword"
+ },
+ "frameWorkshop.add.swordHint": {
+  "zh": "新建飞剑图层：挑选飞剑和它的特效",
+  "en": "New flying-sword layer: pick a sword and the effect that flies it"
+ },
+ "frameWorkshop.add.trail": {
+  "zh": "攻击拖尾",
+  "en": "Attack trail"
+ },
+ "frameWorkshop.add.trailHint": {
+  "zh": "新建刀光图层：在出刀首帧和收刀尾帧各画一笔刀身",
+  "en": "New trail layer: draw the blade on the first and last frame of the cut"
+ },
+ "frameWorkshop.afterimage.color": {
+  "zh": "残影颜色",
+  "en": "Tint color"
+ },
+ "frameWorkshop.afterimage.count": {
+  "zh": "残影数量",
+  "en": "Ghosts"
+ },
+ "frameWorkshop.afterimage.driftHint": {
+  "zh": "每个残影额外偏移，用于原地动画模拟位移（如冲刺）",
+  "en": "Extra offset per ghost, for movement baked in place (e.g. a dash)"
+ },
+ "frameWorkshop.afterimage.driftX": {
+  "zh": "偏移 X",
+  "en": "Offset X"
+ },
+ "frameWorkshop.afterimage.driftY": {
+  "zh": "偏移 Y",
+  "en": "Offset Y"
+ },
+ "frameWorkshop.afterimage.layerName": {
+  "zh": "残影",
+  "en": "Afterimage"
+ },
+ "frameWorkshop.afterimage.opacity": {
+  "zh": "不透明度",
+  "en": "Opacity"
+ },
+ "frameWorkshop.afterimage.param.colorMode": {
+  "zh": "着色方式",
+  "en": "Coloring"
+ },
+ "frameWorkshop.afterimage.param.dissolve": {
+  "zh": "碎裂",
+  "en": "Crumble"
+ },
+ "frameWorkshop.afterimage.param.fadeCurve": {
+  "zh": "淡出曲线",
+  "en": "Fade"
+ },
+ "frameWorkshop.afterimage.param.form": {
+  "zh": "形态",
+  "en": "Form"
+ },
+ "frameWorkshop.afterimage.param.glow": {
+  "zh": "外发光",
+  "en": "Glow"
+ },
+ "frameWorkshop.afterimage.param.palette": {
+  "zh": "配色",
+  "en": "Colors"
+ },
+ "frameWorkshop.afterimage.param.particlePalette": {
+  "zh": "粒子配色",
+  "en": "Particle colors"
+ },
+ "frameWorkshop.afterimage.param.particleStyle": {
+  "zh": "粒子类型",
+  "en": "Particle type"
+ },
+ "frameWorkshop.afterimage.param.particles": {
+  "zh": "粒子量",
+  "en": "Particles"
+ },
+ "frameWorkshop.afterimage.param.pixelMode": {
+  "zh": "像素化方式",
+  "en": "Pixelation"
+ },
+ "frameWorkshop.afterimage.param.placement": {
+  "zh": "残影来源",
+  "en": "Source"
+ },
+ "frameWorkshop.afterimage.param.scale": {
+  "zh": "逐个缩放",
+  "en": "Size per ghost"
+ },
+ "frameWorkshop.afterimage.param.seed": {
+  "zh": "随机变化",
+  "en": "Variation"
+ },
+ "frameWorkshop.afterimage.param.smear": {
+  "zh": "速度线",
+  "en": "Speed streaks"
+ },
+ "frameWorkshop.afterimage.preset.blink": {
+  "zh": "雷光闪现",
+  "en": "Lightning blink"
+ },
+ "frameWorkshop.afterimage.preset.classic": {
+  "zh": "经典",
+  "en": "Classic"
+ },
+ "frameWorkshop.afterimage.preset.flame": {
+  "zh": "烈焰冲刺",
+  "en": "Flame dash"
+ },
+ "frameWorkshop.afterimage.preset.frost": {
+  "zh": "寒霜回响",
+  "en": "Frost echo"
+ },
+ "frameWorkshop.afterimage.preset.hologram": {
+  "zh": "全息投影",
+  "en": "Hologram"
+ },
+ "frameWorkshop.afterimage.preset.rainbow": {
+  "zh": "彩虹",
+  "en": "Rainbow"
+ },
+ "frameWorkshop.afterimage.preset.shadow": {
+  "zh": "影分身",
+  "en": "Shadow clone"
+ },
+ "frameWorkshop.afterimage.preset.shockwave": {
+  "zh": "冲击波",
+  "en": "Shockwave"
+ },
+ "frameWorkshop.afterimage.preset.smear": {
+  "zh": "速度拖影",
+  "en": "Speed smear"
+ },
+ "frameWorkshop.afterimage.presets": {
+  "zh": "预设外观",
+  "en": "Looks"
+ },
+ "frameWorkshop.afterimage.spacing": {
+  "zh": "间隔帧数",
+  "en": "Frame spacing"
+ },
+ "frameWorkshop.afterimage.style.colorMode.original": {
+  "zh": "原色",
+  "en": "Original colors"
+ },
+ "frameWorkshop.afterimage.style.colorMode.rainbow": {
+  "zh": "彩虹",
+  "en": "Rainbow"
+ },
+ "frameWorkshop.afterimage.style.colorMode.ramp": {
+  "zh": "渐变色阶",
+  "en": "Color ramp"
+ },
+ "frameWorkshop.afterimage.style.colorMode.tint": {
+  "zh": "单色",
+  "en": "Single tint"
+ },
+ "frameWorkshop.afterimage.style.fadeCurve.ease": {
+  "zh": "快速淡出",
+  "en": "Quick fade"
+ },
+ "frameWorkshop.afterimage.style.fadeCurve.hold": {
+  "zh": "保持后骤降",
+  "en": "Hold, then drop"
+ },
+ "frameWorkshop.afterimage.style.fadeCurve.linear": {
+  "zh": "均匀",
+  "en": "Even"
+ },
+ "frameWorkshop.afterimage.style.form.full": {
+  "zh": "完整",
+  "en": "Full sprite"
+ },
+ "frameWorkshop.afterimage.style.form.outline": {
+  "zh": "描边",
+  "en": "Outline"
+ },
+ "frameWorkshop.afterimage.style.form.scanline": {
+  "zh": "扫描线",
+  "en": "Scanlines"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.bubble": {
+  "zh": "气泡",
+  "en": "Bubbles"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.ember": {
+  "zh": "火星",
+  "en": "Embers"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.petal": {
+  "zh": "花瓣",
+  "en": "Petals"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.shard": {
+  "zh": "冰晶",
+  "en": "Ice shards"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.spark": {
+  "zh": "电火花",
+  "en": "Sparks"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.star": {
+  "zh": "星光",
+  "en": "Stars"
+ },
+ "frameWorkshop.afterimage.style.particleStyle.wisp": {
+  "zh": "暗雾",
+  "en": "Wisps"
+ },
+ "frameWorkshop.afterimage.style.placement.echo": {
+  "zh": "位移分身",
+  "en": "Offset copies"
+ },
+ "frameWorkshop.afterimage.style.placement.history": {
+  "zh": "历史帧",
+  "en": "Past frames"
+ },
+ "frameWorkshop.afterimage.tint": {
+  "zh": "着色强度",
+  "en": "Tint strength"
+ },
+ "frameWorkshop.afterimage.wrap": {
+  "zh": "循环无缝衔接",
+  "en": "Loop seamlessly"
+ },
+ "frameWorkshop.afterimage.wrapHint": {
+  "zh": "开头几帧取循环末尾的帧做残影",
+  "en": "At the start, take ghosts from the end of the loop"
+ },
+ "frameWorkshop.align.axis.x": {
+  "zh": "仅横向",
+  "en": "Horizontal"
+ },
+ "frameWorkshop.align.axis.xy": {
+  "zh": "双向",
+  "en": "Both"
+ },
+ "frameWorkshop.align.axis.y": {
+  "zh": "仅纵向",
+  "en": "Vertical"
+ },
+ "frameWorkshop.align.basicHint": {
+  "zh": "按边缘和中心，可叠加",
+  "en": "Edges & center, stackable"
+ },
+ "frameWorkshop.align.basicTitle": {
+  "zh": "普通对齐",
+  "en": "Basic align"
+ },
+ "frameWorkshop.align.clip": {
+  "zh": "整体对齐",
+  "en": "Align whole clip"
+ },
+ "frameWorkshop.align.clipHint": {
+  "zh": "把当前图层整体移到目标图层上。",
+  "en": "Moves this whole layer onto the target layer."
+ },
+ "frameWorkshop.align.clipTarget": {
+  "zh": "对齐到",
+  "en": "Align to"
+ },
+ "frameWorkshop.align.doneEdge": {
+  "zh": "{{mode}}：{{count}} 帧。",
+  "en": "{{mode}}: {{count}} frames."
+ },
+ "frameWorkshop.align.doneKeypoint": {
+  "zh": "已智能对齐 {{count}} 帧。",
+  "en": "Smart-aligned {{count}} frames."
+ },
+ "frameWorkshop.align.grid.bottom": {
+  "zh": "底部对齐",
+  "en": "Bottom"
+ },
+ "frameWorkshop.align.grid.bottomLeft": {
+  "zh": "左下对齐",
+  "en": "Bottom-left"
+ },
+ "frameWorkshop.align.grid.bottomRight": {
+  "zh": "右下对齐",
+  "en": "Bottom-right"
+ },
+ "frameWorkshop.align.grid.center": {
+  "zh": "中央对齐",
+  "en": "Center"
+ },
+ "frameWorkshop.align.grid.left": {
+  "zh": "左对齐",
+  "en": "Left"
+ },
+ "frameWorkshop.align.grid.right": {
+  "zh": "右对齐",
+  "en": "Right"
+ },
+ "frameWorkshop.align.grid.top": {
+  "zh": "顶部对齐",
+  "en": "Top"
+ },
+ "frameWorkshop.align.grid.topLeft": {
+  "zh": "左上对齐",
+  "en": "Top-left"
+ },
+ "frameWorkshop.align.grid.topRight": {
+  "zh": "右上对齐",
+  "en": "Top-right"
+ },
+ "frameWorkshop.align.keypoint": {
+  "zh": "开始关键点对齐",
+  "en": "Run keypoint align"
+ },
+ "frameWorkshop.align.keypointHint": {
+  "zh": "自动识别身体轮廓，与参考帧匹配。",
+  "en": "Matches the body outline to the reference frame automatically."
+ },
+ "frameWorkshop.align.keypointTitle": {
+  "zh": "关键点对齐",
+  "en": "Keypoint align"
+ },
+ "frameWorkshop.align.precision": {
+  "zh": "工作分辨率",
+  "en": "Working resolution"
+ },
+ "frameWorkshop.align.precisionHint": {
+  "zh": "高清帧缩小分析，导出仍是原尺寸。",
+  "en": "HD frames are analysed smaller; export stays full size."
+ },
+ "frameWorkshop.align.resultClip": {
+  "zh": "图层已平移到 ({{x}}, {{y}})，重合度 {{score}}%。",
+  "en": "Layer moved to ({{x}}, {{y}}), overlap {{score}}%."
+ },
+ "frameWorkshop.align.runClip": {
+  "zh": "整体对齐",
+  "en": "Align clip"
+ },
+ "frameWorkshop.align.running": {
+  "zh": "正在对齐…",
+  "en": "Aligning…"
+ },
+ "frameWorkshop.align.scopeAll": {
+  "zh": "以第 {{reference}} 帧为参考，对齐全部 {{count}} 帧",
+  "en": "Reference frame #{{reference}}: align all {{count}} frames"
+ },
+ "frameWorkshop.align.scopeSelected": {
+  "zh": "以第 {{reference}} 帧为参考，对齐所选 {{count}} 帧",
+  "en": "Reference frame #{{reference}}: align {{count}} selected frames"
+ },
+ "frameWorkshop.animationClipName": {
+  "zh": "帧动画 {{index}}",
+  "en": "Frame animation {{index}}"
+ },
+ "frameWorkshop.archive.invalid": {
+  "zh": "压缩包已损坏，或不是有效的序列帧压缩包。",
+  "en": "This ZIP is damaged or is not a valid frame sequence package."
+ },
+ "frameWorkshop.archive.loading": {
+  "zh": "正在读取工坊压缩包…",
+  "en": "Reading workshop ZIP…"
+ },
+ "frameWorkshop.archive.open": {
+  "zh": "加载压缩包",
+  "en": "Load ZIP"
+ },
+ "frameWorkshop.archive.replace": {
+  "zh": "替换并加载",
+  "en": "Replace and load"
+ },
+ "frameWorkshop.archive.replaceBody": {
+  "zh": "加载压缩包会替换当前编辑。如需保留修改，请先导出。",
+  "en": "Loading this ZIP will replace the current edit. Export it first to keep your changes."
+ },
+ "frameWorkshop.archive.replaceTitle": {
+  "zh": "替换当前编辑？",
+  "en": "Replace the current edit?"
+ },
+ "frameWorkshop.archive.size": {
+  "zh": "工坊压缩包超过大小限制。",
+  "en": "This workshop ZIP exceeds the size limit."
+ },
+ "frameWorkshop.archive.version": {
+  "zh": "当前工坊不支持此压缩包版本。",
+  "en": "This workshop ZIP version is not supported."
+ },
+ "frameWorkshop.canvas.center": {
+  "zh": "居中裁剪",
+  "en": "Trim centred"
+ },
+ "frameWorkshop.canvas.centerHint": {
+  "zh": "裁到内容范围，并让角色（按参考帧）水平居中",
+  "en": "Crop to the content with the character centred horizontally (from its reference frame)"
+ },
+ "frameWorkshop.canvas.changedWhileMeasuring": {
+  "zh": "测量期间图层有变化，请重新裁剪。",
+  "en": "The layers changed while measuring. Try cropping again."
+ },
+ "frameWorkshop.canvas.crop": {
+  "zh": "裁掉空白",
+  "en": "Trim"
+ },
+ "frameWorkshop.canvas.cropHint": {
+  "zh": "把画布裁到所有帧可见内容的范围",
+  "en": "Crop the canvas to the visible content of all frames"
+ },
+ "frameWorkshop.canvas.done": {
+  "zh": "画布已调整为 {{width}}×{{height}}，可拖动右下角微调。",
+  "en": "Canvas set to {{width}}×{{height}}. Drag the bottom-right corner to adjust."
+ },
+ "frameWorkshop.canvas.effectsPending": {
+  "zh": "请等图层特效渲染完成后再裁剪。",
+  "en": "Try cropping again when the layer effects finish rendering."
+ },
+ "frameWorkshop.canvas.label": {
+  "zh": "画布",
+  "en": "Canvas"
+ },
+ "frameWorkshop.canvas.measuring": {
+  "zh": "正在计算内容范围…",
+  "en": "Measuring content…"
+ },
+ "frameWorkshop.canvas.reset": {
+  "zh": "还原画布",
+  "en": "Reset"
+ },
+ "frameWorkshop.canvas.resetHint": {
+  "zh": "恢复完整画布。也可以拖动画布右下角手动调整大小。",
+  "en": "Back to the full canvas. Drag the canvas's bottom-right corner to resize it by hand."
+ },
+ "frameWorkshop.clip.fpsHint": {
+  "zh": "将片段内所有帧设为统一时长。",
+  "en": "Applies one uniform duration to every frame in this clip."
+ },
+ "frameWorkshop.clip.renameHint": {
+  "zh": "双击重命名",
+  "en": "Double-click to rename"
+ },
+ "frameWorkshop.clipFrames": {
+  "zh": "{{count}} 帧",
+  "en": "{{count}} frames"
+ },
+ "frameWorkshop.clips": {
+  "zh": "图层",
+  "en": "Layers"
+ },
+ "frameWorkshop.close": {
+  "zh": "关闭",
+  "en": "Close"
+ },
+ "frameWorkshop.compositeName": {
+  "zh": "合成动画",
+  "en": "Merged animation"
+ },
+ "frameWorkshop.confirmClose.body": {
+  "zh": "关闭后将丢失未保存的工坊编辑。",
+  "en": "Unsaved workshop edits will be lost when you close."
+ },
+ "frameWorkshop.confirmClose.discard": {
+  "zh": "放弃并关闭",
+  "en": "Discard and close"
+ },
+ "frameWorkshop.confirmClose.keep": {
+  "zh": "继续编辑",
+  "en": "Keep editing"
+ },
+ "frameWorkshop.confirmClose.title": {
+  "zh": "放弃当前编辑？",
+  "en": "Discard your edits?"
+ },
+ "frameWorkshop.error": {
+  "zh": "操作失败：{{message}}",
+  "en": "Operation failed: {{message}}"
+ },
+ "frameWorkshop.export.done": {
+  "zh": "导出完成。",
+  "en": "Export finished."
+ },
+ "frameWorkshop.export.effectsPending": {
+  "zh": "请等图层特效渲染完成后再导出。",
+  "en": "Try exporting again when the layer effects finish rendering."
+ },
+ "frameWorkshop.export.gifItem": {
+  "zh": "GIF 动画",
+  "en": "GIF animation"
+ },
+ "frameWorkshop.export.godot": {
+  "zh": "Godot（烘焙帧）",
+  "en": "Godot (baked frames)"
+ },
+ "frameWorkshop.export.godotFx": {
+  "zh": "Godot（代码驱动特效）",
+  "en": "Godot (code-driven effects)"
+ },
+ "frameWorkshop.export.godotFxHint": {
+  "zh": "角色帧 + 特效配置，Godot 用代码实时绘制特效、按名字切换",
+  "en": "Character frames plus effect config; Godot draws the effects in code and switches them by name"
+ },
+ "frameWorkshop.export.godotHint": {
+  "zh": "下载 SpriteFrames 资源包",
+  "en": "Download a SpriteFrames package"
+ },
+ "frameWorkshop.export.godotTooManyFrames": {
+  "zh": "合成后共 {{count}} 帧，Godot 烘焙帧导出最多 {{max}} 帧。可把特效图层的帧率改为“跟随图层”，或使用“Godot（代码驱动特效）”导出。",
+  "en": null
+ },
+ "frameWorkshop.export.images": {
+  "zh": "拆分为图片",
+  "en": "Split into images"
+ },
+ "frameWorkshop.export.imagesHint": {
+  "zh": "合成后的每一帧拆成 PNG 放到画布",
+  "en": "Each merged frame as a PNG on the canvas"
+ },
+ "frameWorkshop.export.menu": {
+  "zh": "导出",
+  "en": "Export"
+ },
+ "frameWorkshop.export.noVisible": {
+  "zh": "至少显示一个图层才能导出。",
+  "en": "Show at least one layer to export."
+ },
+ "frameWorkshop.export.running": {
+  "zh": "正在导出…",
+  "en": "Exporting…"
+ },
+ "frameWorkshop.export.sequence": {
+  "zh": "序列帧（图集 + JSON）",
+  "en": "Frame sequence (sheet + JSON)"
+ },
+ "frameWorkshop.export.sequenceHint": {
+  "zh": "下载图集、逐帧 PNG 和可重新加载的工坊配置",
+  "en": "Download the sprite sheet, frame PNGs, and an editable workshop document"
+ },
+ "frameWorkshop.export.size": {
+  "zh": "输出 {{width}}×{{height}}",
+  "en": "Output {{width}}×{{height}}"
+ },
+ "frameWorkshop.export.toCanvas": {
+  "zh": "所有可见图层合成一个动画，保存到画布",
+  "en": "Visible layers merged into one animation"
+ },
+ "frameWorkshop.export.webpItem": {
+  "zh": "WebP 动画（无损）",
+  "en": "WebP animation (lossless)"
+ },
+ "frameWorkshop.frame.delete": {
+  "zh": "删除",
+  "en": "Delete"
+ },
+ "frameWorkshop.frame.duplicate": {
+  "zh": "复制",
+  "en": "Duplicate"
+ },
+ "frameWorkshop.frame.duplicateBadge": {
+  "zh": "复制",
+  "en": "Copy"
+ },
+ "frameWorkshop.frame.durationShort": {
+  "zh": "时长(ms)",
+  "en": "Duration (ms)"
+ },
+ "frameWorkshop.frame.multiSelect": {
+  "zh": "多选",
+  "en": "Multi-select"
+ },
+ "frameWorkshop.frame.next": {
+  "zh": "下一帧",
+  "en": "Next frame"
+ },
+ "frameWorkshop.frame.prev": {
+  "zh": "上一帧",
+  "en": "Previous frame"
+ },
+ "frameWorkshop.frame.resetOffset": {
+  "zh": "还原",
+  "en": "Restore"
+ },
+ "frameWorkshop.frame.selectAll": {
+  "zh": "全选",
+  "en": "Select all"
+ },
+ "frameWorkshop.frame.selectNone": {
+  "zh": "全不选",
+  "en": "Select none"
+ },
+ "frameWorkshop.frame.selectedCount": {
+  "zh": "已选 {{count}} 帧",
+  "en": "{{count}} selected"
+ },
+ "frameWorkshop.frame.setReference": {
+  "zh": "设为参考帧",
+  "en": "Set as reference"
+ },
+ "frameWorkshop.fx.adding": {
+  "zh": "正在添加特效…",
+  "en": "Adding effect…"
+ },
+ "frameWorkshop.fx.angle": {
+  "zh": "角度",
+  "en": "Angle"
+ },
+ "frameWorkshop.fx.category.arcane": {
+  "zh": "奥术",
+  "en": "Arcane"
+ },
+ "frameWorkshop.fx.category.critters": {
+  "zh": "小生物",
+  "en": "Critters"
+ },
+ "frameWorkshop.fx.category.emerge": {
+  "zh": "出现",
+  "en": "Emerge"
+ },
+ "frameWorkshop.fx.category.explosions": {
+  "zh": "爆炸",
+  "en": "Explosions"
+ },
+ "frameWorkshop.fx.category.fire": {
+  "zh": "火焰",
+  "en": "Fire"
+ },
+ "frameWorkshop.fx.category.groundhits": {
+  "zh": "地面击打",
+  "en": "Ground hits"
+ },
+ "frameWorkshop.fx.category.holy": {
+  "zh": "神圣",
+  "en": "Holy"
+ },
+ "frameWorkshop.fx.category.ice": {
+  "zh": "冰霜",
+  "en": "Ice"
+ },
+ "frameWorkshop.fx.category.impacts": {
+  "zh": "命中",
+  "en": "Impacts"
+ },
+ "frameWorkshop.fx.category.lightning": {
+  "zh": "雷电",
+  "en": "Lightning"
+ },
+ "frameWorkshop.fx.category.melee": {
+  "zh": "近战",
+  "en": "Melee"
+ },
+ "frameWorkshop.fx.category.moves": {
+  "zh": "连招",
+  "en": "Combos"
+ },
+ "frameWorkshop.fx.category.nature": {
+  "zh": "自然",
+  "en": "Nature"
+ },
+ "frameWorkshop.fx.category.pickups": {
+  "zh": "拾取物",
+  "en": "Pickups"
+ },
+ "frameWorkshop.fx.category.projectiles": {
+  "zh": "远程投掷",
+  "en": "Projectiles"
+ },
+ "frameWorkshop.fx.category.scifi": {
+  "zh": "科幻",
+  "en": "Sci-fi"
+ },
+ "frameWorkshop.fx.category.shadow": {
+  "zh": "暗影",
+  "en": "Shadow"
+ },
+ "frameWorkshop.fx.category.spawn": {
+  "zh": "出生/消失",
+  "en": "Spawn"
+ },
+ "frameWorkshop.fx.category.status": {
+  "zh": "状态",
+  "en": "Status"
+ },
+ "frameWorkshop.fx.category.transitions": {
+  "zh": "转场",
+  "en": "Transitions"
+ },
+ "frameWorkshop.fx.category.ui": {
+  "zh": "界面",
+  "en": "UI"
+ },
+ "frameWorkshop.fx.category.water": {
+  "zh": "水",
+  "en": "Water"
+ },
+ "frameWorkshop.fx.category.weather": {
+  "zh": "天气",
+  "en": "Weather"
+ },
+ "frameWorkshop.fx.detach": {
+  "zh": "转为普通图层",
+  "en": "Convert to plain layer"
+ },
+ "frameWorkshop.fx.detachHint": {
+  "zh": "保留当前帧以便手动编辑，之后不能再调参数",
+  "en": "Keep the current frames for hand editing; parameters can no longer be changed"
+ },
+ "frameWorkshop.fx.flip": {
+  "zh": "水平翻转",
+  "en": "Mirror"
+ },
+ "frameWorkshop.fx.follows": {
+  "zh": "跟随图层：{{name}}",
+  "en": "Follows layer: {{name}}"
+ },
+ "frameWorkshop.fx.frameCount": {
+  "zh": "帧数",
+  "en": "Frames"
+ },
+ "frameWorkshop.fx.frameCountAuto": {
+  "zh": "恢复原速",
+  "en": "Original speed"
+ },
+ "frameWorkshop.fx.frameCountAutoHint": {
+  "zh": "按每帧时长自动决定帧数，保持特效原本的速度",
+  "en": "Pick the frame count from the per-frame time so the effect keeps its own speed"
+ },
+ "frameWorkshop.fx.frameMs": {
+  "zh": "每帧(ms)",
+  "en": "Per frame (ms)"
+ },
+ "frameWorkshop.fx.item.arcane/arcane-beam": {
+  "zh": "奥术光束",
+  "en": "Arcane beam"
+ },
+ "frameWorkshop.fx.item.arcane/arcane-missiles": {
+  "zh": "奥术飞弹",
+  "en": "Arcane missiles"
+ },
+ "frameWorkshop.fx.item.arcane/arcane-orb": {
+  "zh": "奥术球",
+  "en": "Arcane orb"
+ },
+ "frameWorkshop.fx.item.arcane/blink-in": {
+  "zh": "闪现",
+  "en": "Blink in"
+ },
+ "frameWorkshop.fx.item.arcane/blink-out": {
+  "zh": "闪离",
+  "en": "Blink out"
+ },
+ "frameWorkshop.fx.item.arcane/magic-circle-cast": {
+  "zh": "魔法阵施法",
+  "en": "Magic circle cast"
+ },
+ "frameWorkshop.fx.item.arcane/mana-burst": {
+  "zh": "法力爆发",
+  "en": "Mana burst"
+ },
+ "frameWorkshop.fx.item.arcane/portal": {
+  "zh": "传送门",
+  "en": "Portal"
+ },
+ "frameWorkshop.fx.item.arcane/rune-circle": {
+  "zh": "符文法阵",
+  "en": "Rune circle"
+ },
+ "frameWorkshop.fx.item.arcane/spell-charge": {
+  "zh": "法术蓄力",
+  "en": "Spell charge"
+ },
+ "frameWorkshop.fx.item.arcane/star-fall": {
+  "zh": "星落",
+  "en": "Star fall"
+ },
+ "frameWorkshop.fx.item.arcane/time-stop": {
+  "zh": "时停",
+  "en": "Time stop"
+ },
+ "frameWorkshop.fx.item.critters/bat": {
+  "zh": "蝙蝠",
+  "en": "Bat"
+ },
+ "frameWorkshop.fx.item.critters/bird": {
+  "zh": "飞鸟",
+  "en": "Bird"
+ },
+ "frameWorkshop.fx.item.critters/butterfly": {
+  "zh": "蝴蝶",
+  "en": "Butterfly"
+ },
+ "frameWorkshop.fx.item.critters/eyeball": {
+  "zh": "魔眼",
+  "en": "Floating eye"
+ },
+ "frameWorkshop.fx.item.critters/fish-school": {
+  "zh": "鱼群",
+  "en": "Fish school"
+ },
+ "frameWorkshop.fx.item.critters/flying-skull": {
+  "zh": "炎骷髅",
+  "en": "Flaming skull"
+ },
+ "frameWorkshop.fx.item.critters/frog": {
+  "zh": "青蛙",
+  "en": "Frog"
+ },
+ "frameWorkshop.fx.item.critters/ghost": {
+  "zh": "幽灵",
+  "en": "Ghost"
+ },
+ "frameWorkshop.fx.item.critters/jellyfish": {
+  "zh": "水母",
+  "en": "Jellyfish"
+ },
+ "frameWorkshop.fx.item.critters/slime": {
+  "zh": "史莱姆",
+  "en": "Slime"
+ },
+ "frameWorkshop.fx.item.critters/snake": {
+  "zh": "游蛇",
+  "en": "Snake"
+ },
+ "frameWorkshop.fx.item.critters/wisp": {
+  "zh": "鬼火精灵",
+  "en": "Wisp"
+ },
+ "frameWorkshop.fx.item.emerge/dark-pool": {
+  "zh": "黑水池",
+  "en": "Dark water"
+ },
+ "frameWorkshop.fx.item.emerge/magic-circle": {
+  "zh": "魔法阵",
+  "en": "Magic circle"
+ },
+ "frameWorkshop.fx.item.emerge/portal": {
+  "zh": "传送门",
+  "en": "Portal"
+ },
+ "frameWorkshop.fx.item.emerge/ripples": {
+  "zh": "涟漪",
+  "en": "Ripples"
+ },
+ "frameWorkshop.fx.item.emerge/rune-circle": {
+  "zh": "符文圈",
+  "en": "Rune circle"
+ },
+ "frameWorkshop.fx.item.explosions/barrel-explosion": {
+  "zh": "油桶爆炸",
+  "en": "Barrel explosion"
+ },
+ "frameWorkshop.fx.item.explosions/big-explosion": {
+  "zh": "大爆炸",
+  "en": "Big explosion"
+ },
+ "frameWorkshop.fx.item.explosions/cartoon-pow": {
+  "zh": "漫画爆字",
+  "en": "Cartoon POW"
+ },
+ "frameWorkshop.fx.item.explosions/dirt-explosion": {
+  "zh": "泥土爆炸",
+  "en": "Dirt explosion"
+ },
+ "frameWorkshop.fx.item.explosions/firework-burst": {
+  "zh": "烟花绽放",
+  "en": "Firework burst"
+ },
+ "frameWorkshop.fx.item.explosions/firework-rocket": {
+  "zh": "升空烟花",
+  "en": "Firework rocket"
+ },
+ "frameWorkshop.fx.item.explosions/grenade": {
+  "zh": "手雷",
+  "en": "Grenade"
+ },
+ "frameWorkshop.fx.item.explosions/implosion": {
+  "zh": "内爆",
+  "en": "Implosion"
+ },
+ "frameWorkshop.fx.item.explosions/nuke": {
+  "zh": "蘑菇云",
+  "en": "Mushroom cloud"
+ },
+ "frameWorkshop.fx.item.explosions/plasma-explosion": {
+  "zh": "等离子爆炸",
+  "en": "Plasma explosion"
+ },
+ "frameWorkshop.fx.item.explosions/small-explosion": {
+  "zh": "爆炸",
+  "en": "Explosion"
+ },
+ "frameWorkshop.fx.item.explosions/smoke-bomb": {
+  "zh": "烟雾弹",
+  "en": "Smoke bomb"
+ },
+ "frameWorkshop.fx.item.fire/brazier": {
+  "zh": "火盆",
+  "en": "Brazier"
+ },
+ "frameWorkshop.fx.item.fire/campfire": {
+  "zh": "篝火",
+  "en": "Campfire"
+ },
+ "frameWorkshop.fx.item.fire/candle": {
+  "zh": "烛火",
+  "en": "Candle"
+ },
+ "frameWorkshop.fx.item.fire/fire-breath": {
+  "zh": "火焰吐息",
+  "en": "Fire breath"
+ },
+ "frameWorkshop.fx.item.fire/fire-ring": {
+  "zh": "火环",
+  "en": "Fire ring"
+ },
+ "frameWorkshop.fx.item.fire/fire-tornado": {
+  "zh": "火焰龙卷",
+  "en": "Fire tornado"
+ },
+ "frameWorkshop.fx.item.fire/fireball": {
+  "zh": "火球",
+  "en": "Fireball"
+ },
+ "frameWorkshop.fx.item.fire/flame-pillar": {
+  "zh": "火柱",
+  "en": "Flame pillar"
+ },
+ "frameWorkshop.fx.item.fire/flamethrower": {
+  "zh": "喷火",
+  "en": "Flamethrower"
+ },
+ "frameWorkshop.fx.item.fire/meteor": {
+  "zh": "陨石",
+  "en": "Meteor"
+ },
+ "frameWorkshop.fx.item.fire/spirit-flame": {
+  "zh": "灵火",
+  "en": "Spirit flame"
+ },
+ "frameWorkshop.fx.item.fire/torch": {
+  "zh": "火把",
+  "en": "Torch"
+ },
+ "frameWorkshop.fx.item.groundhits/cleave": {
+  "zh": "重劈落地",
+  "en": "Cleave strike"
+ },
+ "frameWorkshop.fx.item.groundhits/dirt": {
+  "zh": "泥土爆炸",
+  "en": "Dirt explosion"
+ },
+ "frameWorkshop.fx.item.groundhits/frost": {
+  "zh": "霜冻击地",
+  "en": "Frost hit"
+ },
+ "frameWorkshop.fx.item.groundhits/hammer": {
+  "zh": "重锤砸地",
+  "en": "Hammer strike"
+ },
+ "frameWorkshop.fx.item.groundhits/lightning": {
+  "zh": "落雷",
+  "en": "Lightning strike"
+ },
+ "frameWorkshop.fx.item.groundhits/plasma": {
+  "zh": "电浆爆炸",
+  "en": "Plasma burst"
+ },
+ "frameWorkshop.fx.item.groundhits/shockwave": {
+  "zh": "冲击波",
+  "en": "Shockwave"
+ },
+ "frameWorkshop.fx.item.groundhits/slam": {
+  "zh": "重击地面",
+  "en": "Ground slam"
+ },
+ "frameWorkshop.fx.item.groundhits/smite": {
+  "zh": "圣光击地",
+  "en": "Smite hit"
+ },
+ "frameWorkshop.fx.item.groundhits/thunder": {
+  "zh": "雷霆击地",
+  "en": "Thunder hit"
+ },
+ "frameWorkshop.fx.item.holy/blessing": {
+  "zh": "祝福",
+  "en": "Blessing"
+ },
+ "frameWorkshop.fx.item.holy/divine-shield": {
+  "zh": "圣盾",
+  "en": "Divine shield"
+ },
+ "frameWorkshop.fx.item.holy/feather-burst": {
+  "zh": "羽毛散落",
+  "en": "Feather burst"
+ },
+ "frameWorkshop.fx.item.holy/halo": {
+  "zh": "光环",
+  "en": "Halo"
+ },
+ "frameWorkshop.fx.item.holy/heal": {
+  "zh": "治愈",
+  "en": "Heal"
+ },
+ "frameWorkshop.fx.item.holy/heal-aoe": {
+  "zh": "治疗光环",
+  "en": "Healing ring"
+ },
+ "frameWorkshop.fx.item.holy/holy-pillar": {
+  "zh": "圣光柱",
+  "en": "Holy pillar"
+ },
+ "frameWorkshop.fx.item.holy/resurrection": {
+  "zh": "复活",
+  "en": "Resurrection"
+ },
+ "frameWorkshop.fx.item.holy/smite": {
+  "zh": "神圣惩击",
+  "en": "Smite"
+ },
+ "frameWorkshop.fx.item.holy/sunburst": {
+  "zh": "日耀",
+  "en": "Sunburst"
+ },
+ "frameWorkshop.fx.item.ice/blizzard-vortex": {
+  "zh": "暴雪漩涡",
+  "en": "Blizzard vortex"
+ },
+ "frameWorkshop.fx.item.ice/freeze": {
+  "zh": "冰封",
+  "en": "Freeze"
+ },
+ "frameWorkshop.fx.item.ice/frost-breath": {
+  "zh": "冰霜吐息",
+  "en": "Frost breath"
+ },
+ "frameWorkshop.fx.item.ice/frost-nova": {
+  "zh": "冰霜新星",
+  "en": "Frost nova"
+ },
+ "frameWorkshop.fx.item.ice/ice-crystal": {
+  "zh": "冰晶",
+  "en": "Ice crystal"
+ },
+ "frameWorkshop.fx.item.ice/ice-lance": {
+  "zh": "冰枪",
+  "en": "Ice lance"
+ },
+ "frameWorkshop.fx.item.ice/ice-shatter": {
+  "zh": "碎冰",
+  "en": "Ice shatter"
+ },
+ "frameWorkshop.fx.item.ice/ice-spikes": {
+  "zh": "冰刺",
+  "en": "Ice spikes"
+ },
+ "frameWorkshop.fx.item.ice/icicle-fall": {
+  "zh": "冰锥坠落",
+  "en": "Icicle fall"
+ },
+ "frameWorkshop.fx.item.ice/snowflake-burst": {
+  "zh": "雪花爆散",
+  "en": "Snowflake burst"
+ },
+ "frameWorkshop.fx.item.impacts/blunt-hit": {
+  "zh": "钝击",
+  "en": "Blunt hit"
+ },
+ "frameWorkshop.fx.item.impacts/bullet-impact": {
+  "zh": "弹着点",
+  "en": "Bullet impact"
+ },
+ "frameWorkshop.fx.item.impacts/crit-hit": {
+  "zh": "暴击",
+  "en": "Critical hit"
+ },
+ "frameWorkshop.fx.item.impacts/ground-slam": {
+  "zh": "重击地面",
+  "en": "Ground slam"
+ },
+ "frameWorkshop.fx.item.impacts/heavy-landing": {
+  "zh": "重落地",
+  "en": "Heavy landing"
+ },
+ "frameWorkshop.fx.item.impacts/hit-flash": {
+  "zh": "受击闪光",
+  "en": "Hit flash"
+ },
+ "frameWorkshop.fx.item.impacts/hit-spark": {
+  "zh": "命中火花",
+  "en": "Hit spark"
+ },
+ "frameWorkshop.fx.item.impacts/impact-frame": {
+  "zh": "冲击帧",
+  "en": "Impact frame"
+ },
+ "frameWorkshop.fx.item.impacts/parry": {
+  "zh": "格挡反击",
+  "en": "Parry"
+ },
+ "frameWorkshop.fx.item.impacts/ricochet": {
+  "zh": "跳弹",
+  "en": "Ricochet"
+ },
+ "frameWorkshop.fx.item.impacts/shield-block": {
+  "zh": "盾挡",
+  "en": "Shield block"
+ },
+ "frameWorkshop.fx.item.lightning/ball-lightning": {
+  "zh": "球状闪电",
+  "en": "Ball lightning"
+ },
+ "frameWorkshop.fx.item.lightning/chain-lightning": {
+  "zh": "连锁闪电",
+  "en": "Chain lightning"
+ },
+ "frameWorkshop.fx.item.lightning/charge-up": {
+  "zh": "雷电蓄力",
+  "en": "Charge up"
+ },
+ "frameWorkshop.fx.item.lightning/lightning-strike": {
+  "zh": "落雷",
+  "en": "Lightning strike"
+ },
+ "frameWorkshop.fx.item.lightning/plasma-ball": {
+  "zh": "等离子球",
+  "en": "Plasma ball"
+ },
+ "frameWorkshop.fx.item.lightning/spark-arc": {
+  "zh": "电弧",
+  "en": "Spark arc"
+ },
+ "frameWorkshop.fx.item.lightning/storm-cloud": {
+  "zh": "雷云",
+  "en": "Storm cloud"
+ },
+ "frameWorkshop.fx.item.lightning/tesla-coil": {
+  "zh": "电弧塔",
+  "en": "Arc coil"
+ },
+ "frameWorkshop.fx.item.lightning/thunderclap": {
+  "zh": "雷霆一击",
+  "en": "Thunderclap"
+ },
+ "frameWorkshop.fx.item.lightning/zap-hit": {
+  "zh": "电击命中",
+  "en": "Zap hit"
+ },
+ "frameWorkshop.fx.item.melee/claw-swipe": {
+  "zh": "爪击",
+  "en": "Claw swipe"
+ },
+ "frameWorkshop.fx.item.melee/dagger-flurry": {
+  "zh": "匕首连刺",
+  "en": "Dagger flurry"
+ },
+ "frameWorkshop.fx.item.melee/double-slash": {
+  "zh": "双重斩",
+  "en": "Double slash"
+ },
+ "frameWorkshop.fx.item.melee/flame-slash": {
+  "zh": "不规则火焰刀光",
+  "en": "Flame slash"
+ },
+ "frameWorkshop.fx.item.melee/hammer-smash": {
+  "zh": "重锤砸地",
+  "en": "Hammer smash"
+ },
+ "frameWorkshop.fx.item.melee/heavy-cleave": {
+  "zh": "重劈",
+  "en": "Heavy cleave"
+ },
+ "frameWorkshop.fx.item.melee/scythe-reap": {
+  "zh": "镰刀收割",
+  "en": "Scythe reap"
+ },
+ "frameWorkshop.fx.item.melee/spear-sweep": {
+  "zh": "长枪横扫",
+  "en": "Spear sweep"
+ },
+ "frameWorkshop.fx.item.melee/spin-slash": {
+  "zh": "回旋斩",
+  "en": "Spin slash"
+ },
+ "frameWorkshop.fx.item.melee/sword-slash": {
+  "zh": "剑斩",
+  "en": "Sword slash"
+ },
+ "frameWorkshop.fx.item.melee/thrust": {
+  "zh": "突刺",
+  "en": "Thrust"
+ },
+ "frameWorkshop.fx.item.melee/uppercut": {
+  "zh": "上挑斩",
+  "en": "Uppercut"
+ },
+ "frameWorkshop.fx.item.melee/whip-crack": {
+  "zh": "鞭击",
+  "en": "Whip crack"
+ },
+ "frameWorkshop.fx.item.moves/arrow-shot": {
+  "zh": "箭矢射击",
+  "en": "Arrow shot"
+ },
+ "frameWorkshop.fx.item.moves/dash-strike": {
+  "zh": "冲刺斩",
+  "en": "Dash strike"
+ },
+ "frameWorkshop.fx.item.moves/fireball-throw": {
+  "zh": "火球投掷",
+  "en": "Fireball throw"
+ },
+ "frameWorkshop.fx.item.moves/ice-lance-throw": {
+  "zh": "冰枪投掷",
+  "en": "Ice lance throw"
+ },
+ "frameWorkshop.fx.item.moves/meteor-call": {
+  "zh": "陨石召唤",
+  "en": "Meteor call"
+ },
+ "frameWorkshop.fx.item.moves/pistol-shots": {
+  "zh": "手枪连射",
+  "en": "Pistol shots"
+ },
+ "frameWorkshop.fx.item.moves/rocket-launcher": {
+  "zh": "火箭轰击",
+  "en": "Rocket launcher"
+ },
+ "frameWorkshop.fx.item.moves/sword-combo": {
+  "zh": "剑技连击",
+  "en": "Sword combo"
+ },
+ "frameWorkshop.fx.item.nature/acid-splash": {
+  "zh": "酸液飞溅",
+  "en": "Acid splash"
+ },
+ "frameWorkshop.fx.item.nature/boulder": {
+  "zh": "滚石",
+  "en": "Boulder"
+ },
+ "frameWorkshop.fx.item.nature/earth-spike": {
+  "zh": "地刺",
+  "en": "Earth spike"
+ },
+ "frameWorkshop.fx.item.nature/healing-bloom": {
+  "zh": "治愈之花",
+  "en": "Healing bloom"
+ },
+ "frameWorkshop.fx.item.nature/leaf-storm": {
+  "zh": "落叶风暴",
+  "en": "Leaf storm"
+ },
+ "frameWorkshop.fx.item.nature/poison-cloud": {
+  "zh": "毒雾",
+  "en": "Poison cloud"
+ },
+ "frameWorkshop.fx.item.nature/quake": {
+  "zh": "地震",
+  "en": "Quake"
+ },
+ "frameWorkshop.fx.item.nature/root-snare": {
+  "zh": "根须缠绕",
+  "en": "Root snare"
+ },
+ "frameWorkshop.fx.item.nature/spore-burst": {
+  "zh": "孢子爆发",
+  "en": "Spore burst"
+ },
+ "frameWorkshop.fx.item.nature/thorns": {
+  "zh": "荆棘",
+  "en": "Thorns"
+ },
+ "frameWorkshop.fx.item.nature/tornado": {
+  "zh": "龙卷风",
+  "en": "Tornado"
+ },
+ "frameWorkshop.fx.item.nature/toxic-puddle": {
+  "zh": "毒沼",
+  "en": "Toxic puddle"
+ },
+ "frameWorkshop.fx.item.nature/vine-whip": {
+  "zh": "藤鞭",
+  "en": "Vine whip"
+ },
+ "frameWorkshop.fx.item.pickups/chest-open": {
+  "zh": "开启宝箱",
+  "en": "Chest open"
+ },
+ "frameWorkshop.fx.item.pickups/coin-spin": {
+  "zh": "旋转金币",
+  "en": "Spinning coin"
+ },
+ "frameWorkshop.fx.item.pickups/collect-burst": {
+  "zh": "拾取闪光",
+  "en": "Collect burst"
+ },
+ "frameWorkshop.fx.item.pickups/crystal-shard": {
+  "zh": "水晶碎片",
+  "en": "Crystal shard"
+ },
+ "frameWorkshop.fx.item.pickups/gem-spin": {
+  "zh": "旋转宝石",
+  "en": "Spinning gem"
+ },
+ "frameWorkshop.fx.item.pickups/heart-pickup": {
+  "zh": "爱心",
+  "en": "Heart"
+ },
+ "frameWorkshop.fx.item.pickups/key-glint": {
+  "zh": "钥匙闪光",
+  "en": "Key glint"
+ },
+ "frameWorkshop.fx.item.pickups/loot-beam": {
+  "zh": "掉落光柱",
+  "en": "Loot beam"
+ },
+ "frameWorkshop.fx.item.pickups/potion": {
+  "zh": "药水",
+  "en": "Potion"
+ },
+ "frameWorkshop.fx.item.pickups/power-star": {
+  "zh": "能量星",
+  "en": "Power star"
+ },
+ "frameWorkshop.fx.item.pickups/xp-orb": {
+  "zh": "经验球",
+  "en": "XP orb"
+ },
+ "frameWorkshop.fx.item.projectiles/arrow": {
+  "zh": "箭矢",
+  "en": "Arrow"
+ },
+ "frameWorkshop.fx.item.projectiles/bullet-tracer": {
+  "zh": "曳光弹",
+  "en": "Bullet tracer"
+ },
+ "frameWorkshop.fx.item.projectiles/cannonball": {
+  "zh": "炮弹",
+  "en": "Cannon shot"
+ },
+ "frameWorkshop.fx.item.projectiles/energy-disc": {
+  "zh": "能量飞盘",
+  "en": "Energy disc"
+ },
+ "frameWorkshop.fx.item.projectiles/flare": {
+  "zh": "信号弹",
+  "en": "Flare"
+ },
+ "frameWorkshop.fx.item.projectiles/homing-missile": {
+  "zh": "追踪导弹",
+  "en": "Homing missile"
+ },
+ "frameWorkshop.fx.item.projectiles/laser-bolt": {
+  "zh": "激光弹",
+  "en": "Laser bolt"
+ },
+ "frameWorkshop.fx.item.projectiles/magic-missile": {
+  "zh": "魔法飞弹",
+  "en": "Magic missile"
+ },
+ "frameWorkshop.fx.item.projectiles/muzzle-pistol": {
+  "zh": "手枪枪口焰",
+  "en": "Pistol shot"
+ },
+ "frameWorkshop.fx.item.projectiles/muzzle-shotgun": {
+  "zh": "霰弹枪口焰",
+  "en": "Shotgun blast"
+ },
+ "frameWorkshop.fx.item.projectiles/muzzle-smg": {
+  "zh": "连射枪焰",
+  "en": "Rapid muzzle flash"
+ },
+ "frameWorkshop.fx.item.projectiles/plasma-shot": {
+  "zh": "等离子弹",
+  "en": "Plasma shot"
+ },
+ "frameWorkshop.fx.item.projectiles/rocket": {
+  "zh": "火箭弹",
+  "en": "Rocket"
+ },
+ "frameWorkshop.fx.item.scifi/emp-blast": {
+  "zh": "电磁脉冲",
+  "en": "Pulse blast"
+ },
+ "frameWorkshop.fx.item.scifi/energy-core": {
+  "zh": "能量核心",
+  "en": "Energy core"
+ },
+ "frameWorkshop.fx.item.scifi/force-field": {
+  "zh": "力场护罩",
+  "en": "Force field"
+ },
+ "frameWorkshop.fx.item.scifi/hologram": {
+  "zh": "全息投影",
+  "en": "Hologram"
+ },
+ "frameWorkshop.fx.item.scifi/jetpack": {
+  "zh": "喷气背包",
+  "en": "Jetpack"
+ },
+ "frameWorkshop.fx.item.scifi/laser-grid": {
+  "zh": "激光栅栏",
+  "en": "Laser grid"
+ },
+ "frameWorkshop.fx.item.scifi/scanner": {
+  "zh": "扫描框",
+  "en": "Scanner"
+ },
+ "frameWorkshop.fx.item.scifi/teleporter-pad": {
+  "zh": "传送台",
+  "en": "Teleporter pad"
+ },
+ "frameWorkshop.fx.item.scifi/tractor-beam": {
+  "zh": "牵引光束",
+  "en": "Tractor beam"
+ },
+ "frameWorkshop.fx.item.scifi/warp-out": {
+  "zh": "跃迁离场",
+  "en": "Warp out"
+ },
+ "frameWorkshop.fx.item.shadow/black-hole": {
+  "zh": "黑洞",
+  "en": "Black hole"
+ },
+ "frameWorkshop.fx.item.shadow/curse": {
+  "zh": "诅咒降临",
+  "en": "Curse"
+ },
+ "frameWorkshop.fx.item.shadow/dark-explosion": {
+  "zh": "暗影爆炸",
+  "en": "Dark explosion"
+ },
+ "frameWorkshop.fx.item.shadow/eclipse": {
+  "zh": "日蚀",
+  "en": "Eclipse"
+ },
+ "frameWorkshop.fx.item.shadow/grasping-hands": {
+  "zh": "冥手抓取",
+  "en": "Grasping hands"
+ },
+ "frameWorkshop.fx.item.shadow/hex-sigil": {
+  "zh": "诅咒法印",
+  "en": "Hex sigil"
+ },
+ "frameWorkshop.fx.item.shadow/life-steal": {
+  "zh": "生命汲取",
+  "en": "Life steal"
+ },
+ "frameWorkshop.fx.item.shadow/necro-skulls": {
+  "zh": "亡灵骷髅",
+  "en": "Necro skulls"
+ },
+ "frameWorkshop.fx.item.shadow/shadow-flames": {
+  "zh": "暗影之火",
+  "en": "Shadow flames"
+ },
+ "frameWorkshop.fx.item.shadow/shadow-tendrils": {
+  "zh": "暗影触手",
+  "en": "Shadow tendrils"
+ },
+ "frameWorkshop.fx.item.shadow/soul-drain": {
+  "zh": "灵魂汲取",
+  "en": "Soul drain"
+ },
+ "frameWorkshop.fx.item.shadow/void-orb": {
+  "zh": "虚空球",
+  "en": "Void orb"
+ },
+ "frameWorkshop.fx.item.spawn/coin-drop": {
+  "zh": "金币掉落",
+  "en": "Coin drop"
+ },
+ "frameWorkshop.fx.item.spawn/dissolve-burn": {
+  "zh": "焚尽",
+  "en": "Burn away"
+ },
+ "frameWorkshop.fx.item.spawn/egg-hatch": {
+  "zh": "破壳",
+  "en": "Egg hatch"
+ },
+ "frameWorkshop.fx.item.spawn/poof": {
+  "zh": "烟雾消失",
+  "en": "Poof"
+ },
+ "frameWorkshop.fx.item.spawn/shatter-death": {
+  "zh": "冰碎",
+  "en": "Shatter"
+ },
+ "frameWorkshop.fx.item.spawn/spawn-portal": {
+  "zh": "出生传送门",
+  "en": "Spawn portal"
+ },
+ "frameWorkshop.fx.item.spawn/summon-rise": {
+  "zh": "召唤升起",
+  "en": "Summon rise"
+ },
+ "frameWorkshop.fx.item.status/charmed": {
+  "zh": "魅惑",
+  "en": "Charmed"
+ },
+ "frameWorkshop.fx.item.status/confused": {
+  "zh": "混乱",
+  "en": "Confused"
+ },
+ "frameWorkshop.fx.item.status/cursed": {
+  "zh": "诅咒",
+  "en": "Cursed"
+ },
+ "frameWorkshop.fx.item.status/rage": {
+  "zh": "狂怒",
+  "en": "Rage"
+ },
+ "frameWorkshop.fx.item.status/sleep": {
+  "zh": "睡眠",
+  "en": "Sleep"
+ },
+ "frameWorkshop.fx.item.status/slowed": {
+  "zh": "减速",
+  "en": "Slowed"
+ },
+ "frameWorkshop.fx.item.status/stunned": {
+  "zh": "眩晕",
+  "en": "Stunned"
+ },
+ "frameWorkshop.fx.item.swords/flying-sword": {
+  "zh": "飞剑一击",
+  "en": "Flying sword"
+ },
+ "frameWorkshop.fx.item.swords/giant-slash": {
+  "zh": "巨剑劈斩",
+  "en": "Giant cleave"
+ },
+ "frameWorkshop.fx.item.swords/sky-sword": {
+  "zh": "天降巨剑",
+  "en": "Sky sword"
+ },
+ "frameWorkshop.fx.item.swords/sword-gate": {
+  "zh": "千剑之门",
+  "en": "Sword gate"
+ },
+ "frameWorkshop.fx.item.swords/sword-orbit": {
+  "zh": "万剑环绕",
+  "en": "Sword orbit"
+ },
+ "frameWorkshop.fx.item.swords/sword-rain": {
+  "zh": "剑雨",
+  "en": "Sword rain"
+ },
+ "frameWorkshop.fx.item.swords/sword-rise": {
+  "zh": "万剑破土",
+  "en": "Sword rise"
+ },
+ "frameWorkshop.fx.item.swords/sword-volley": {
+  "zh": "万剑齐发",
+  "en": "Sword volley"
+ },
+ "frameWorkshop.fx.item.transitions/blinds": {
+  "zh": "百叶窗",
+  "en": "Blinds"
+ },
+ "frameWorkshop.fx.item.transitions/burn-away": {
+  "zh": "烧穿",
+  "en": "Burn through"
+ },
+ "frameWorkshop.fx.item.transitions/crt-off": {
+  "zh": "关屏",
+  "en": "Screen off"
+ },
+ "frameWorkshop.fx.item.transitions/diamond-wipe": {
+  "zh": "菱格擦除",
+  "en": "Diamond wipe"
+ },
+ "frameWorkshop.fx.item.transitions/glitch-wipe": {
+  "zh": "故障擦除",
+  "en": "Glitch wipe"
+ },
+ "frameWorkshop.fx.item.transitions/iris": {
+  "zh": "圆形收拢",
+  "en": "Iris"
+ },
+ "frameWorkshop.fx.item.transitions/pixel-dissolve": {
+  "zh": "像素溶解",
+  "en": "Pixel dissolve"
+ },
+ "frameWorkshop.fx.item.transitions/shatter-wipe": {
+  "zh": "碎裂擦除",
+  "en": "Shatter wipe"
+ },
+ "frameWorkshop.fx.item.transitions/slash-wipe": {
+  "zh": "斩切擦除",
+  "en": "Slash wipe"
+ },
+ "frameWorkshop.fx.item.transitions/star-iris": {
+  "zh": "星形收拢",
+  "en": "Star iris"
+ },
+ "frameWorkshop.fx.item.ui/achievement": {
+  "zh": "成就达成",
+  "en": "Achievement"
+ },
+ "frameWorkshop.fx.item.ui/coin-collect": {
+  "zh": "金币入账",
+  "en": "Coin collect"
+ },
+ "frameWorkshop.fx.item.ui/combo-counter": {
+  "zh": "连击数",
+  "en": "Combo counter"
+ },
+ "frameWorkshop.fx.item.ui/confetti": {
+  "zh": "彩带礼花",
+  "en": "Confetti"
+ },
+ "frameWorkshop.fx.item.ui/countdown": {
+  "zh": "倒计时",
+  "en": "Countdown"
+ },
+ "frameWorkshop.fx.item.ui/crit-number": {
+  "zh": "暴击数字",
+  "en": "Crit number"
+ },
+ "frameWorkshop.fx.item.ui/damage-number": {
+  "zh": "伤害数字",
+  "en": "Damage number"
+ },
+ "frameWorkshop.fx.item.ui/exclamation": {
+  "zh": "惊叹号",
+  "en": "Exclamation"
+ },
+ "frameWorkshop.fx.item.ui/health-bar-hit": {
+  "zh": "血条扣减",
+  "en": "Health bar hit"
+ },
+ "frameWorkshop.fx.item.ui/heart-lost": {
+  "zh": "失去爱心",
+  "en": "Heart lost"
+ },
+ "frameWorkshop.fx.item.ui/level-up": {
+  "zh": "升级",
+  "en": "Level up"
+ },
+ "frameWorkshop.fx.item.ui/quest-complete": {
+  "zh": "任务完成",
+  "en": "Quest complete"
+ },
+ "frameWorkshop.fx.item.water/bubbles": {
+  "zh": "气泡",
+  "en": "Bubbles"
+ },
+ "frameWorkshop.fx.item.water/drip": {
+  "zh": "滴水",
+  "en": "Drip"
+ },
+ "frameWorkshop.fx.item.water/fountain": {
+  "zh": "喷泉",
+  "en": "Fountain"
+ },
+ "frameWorkshop.fx.item.water/geyser": {
+  "zh": "间歇泉",
+  "en": "Geyser"
+ },
+ "frameWorkshop.fx.item.water/rain-splash": {
+  "zh": "雨打水面",
+  "en": "Rain splash"
+ },
+ "frameWorkshop.fx.item.water/ripples": {
+  "zh": "涟漪",
+  "en": "Ripples"
+ },
+ "frameWorkshop.fx.item.water/splash": {
+  "zh": "水花",
+  "en": "Splash"
+ },
+ "frameWorkshop.fx.item.water/water-jet": {
+  "zh": "水柱喷射",
+  "en": "Water jet"
+ },
+ "frameWorkshop.fx.item.water/water-orb": {
+  "zh": "水球",
+  "en": "Water orb"
+ },
+ "frameWorkshop.fx.item.water/waterfall": {
+  "zh": "瀑布",
+  "en": "Waterfall"
+ },
+ "frameWorkshop.fx.item.water/wave-crash": {
+  "zh": "浪涌",
+  "en": "Wave crash"
+ },
+ "frameWorkshop.fx.item.water/whirlpool": {
+  "zh": "漩涡",
+  "en": "Whirlpool"
+ },
+ "frameWorkshop.fx.item.weather/aurora": {
+  "zh": "极光",
+  "en": "Aurora"
+ },
+ "frameWorkshop.fx.item.weather/blizzard": {
+  "zh": "暴风雪",
+  "en": "Blizzard"
+ },
+ "frameWorkshop.fx.item.weather/cherry-blossoms": {
+  "zh": "樱花雨",
+  "en": "Cherry blossoms"
+ },
+ "frameWorkshop.fx.item.weather/clouds": {
+  "zh": "流云",
+  "en": "Clouds"
+ },
+ "frameWorkshop.fx.item.weather/falling-leaves": {
+  "zh": "落叶",
+  "en": "Falling leaves"
+ },
+ "frameWorkshop.fx.item.weather/fireflies": {
+  "zh": "萤火虫",
+  "en": "Fireflies"
+ },
+ "frameWorkshop.fx.item.weather/fog": {
+  "zh": "雾气",
+  "en": "Fog"
+ },
+ "frameWorkshop.fx.item.weather/god-rays": {
+  "zh": "天光",
+  "en": "Light rays"
+ },
+ "frameWorkshop.fx.item.weather/rain": {
+  "zh": "雨",
+  "en": "Rain"
+ },
+ "frameWorkshop.fx.item.weather/shooting-stars": {
+  "zh": "流星",
+  "en": "Shooting stars"
+ },
+ "frameWorkshop.fx.item.weather/snow": {
+  "zh": "雪",
+  "en": "Snow"
+ },
+ "frameWorkshop.fx.item.weather/storm": {
+  "zh": "暴风雨",
+  "en": "Storm"
+ },
+ "frameWorkshop.fx.kind.afterimage": {
+  "zh": "残影图层",
+  "en": "Afterimage layer"
+ },
+ "frameWorkshop.fx.kind.layerfx": {
+  "zh": "图层特效",
+  "en": "Layer effect"
+ },
+ "frameWorkshop.fx.kind.pixelfx": {
+  "zh": "特效图层",
+  "en": "Effect layer"
+ },
+ "frameWorkshop.fx.kind.trail": {
+  "zh": "攻击拖尾图层",
+  "en": "Attack trail layer"
+ },
+ "frameWorkshop.fx.layerBadge": {
+  "zh": "特效图层",
+  "en": "Effect layer"
+ },
+ "frameWorkshop.fx.light": {
+  "zh": "光晕强度",
+  "en": "Glow"
+ },
+ "frameWorkshop.fx.moveHint": {
+  "zh": "在舞台上拖动或用方向键移动特效",
+  "en": "Drag on the stage or use the arrow keys to move the effect"
+ },
+ "frameWorkshop.fx.palette": {
+  "zh": "配色",
+  "en": "Colors"
+ },
+ "frameWorkshop.fx.paletteMain": {
+  "zh": "主体配色",
+  "en": "Main colors"
+ },
+ "frameWorkshop.fx.paletteMore": {
+  "zh": "更多",
+  "en": "More"
+ },
+ "frameWorkshop.fx.paletteName.arcane": {
+  "zh": "奥术",
+  "en": "Arcane"
+ },
+ "frameWorkshop.fx.paletteName.blood": {
+  "zh": "血红",
+  "en": "Blood"
+ },
+ "frameWorkshop.fx.paletteName.bloodmoon": {
+  "zh": "血月",
+  "en": "Blood moon"
+ },
+ "frameWorkshop.fx.paletteName.bone": {
+  "zh": "骨白",
+  "en": "Bone"
+ },
+ "frameWorkshop.fx.paletteName.candy": {
+  "zh": "糖果",
+  "en": "Candy"
+ },
+ "frameWorkshop.fx.paletteName.cyber": {
+  "zh": "青电",
+  "en": "Cyber"
+ },
+ "frameWorkshop.fx.paletteName.dust": {
+  "zh": "尘土",
+  "en": "Dust"
+ },
+ "frameWorkshop.fx.paletteName.earth": {
+  "zh": "大地",
+  "en": "Earth"
+ },
+ "frameWorkshop.fx.paletteName.electric": {
+  "zh": "电光",
+  "en": "Electric"
+ },
+ "frameWorkshop.fx.paletteName.ember": {
+  "zh": "余烬",
+  "en": "Ember"
+ },
+ "frameWorkshop.fx.paletteName.fire": {
+  "zh": "火焰",
+  "en": "Fire"
+ },
+ "frameWorkshop.fx.paletteName.frost": {
+  "zh": "霜白",
+  "en": "Frost"
+ },
+ "frameWorkshop.fx.paletteName.gold": {
+  "zh": "黄金",
+  "en": "Gold"
+ },
+ "frameWorkshop.fx.paletteName.heal": {
+  "zh": "治疗",
+  "en": "Heal"
+ },
+ "frameWorkshop.fx.paletteName.holy": {
+  "zh": "圣光",
+  "en": "Holy"
+ },
+ "frameWorkshop.fx.paletteName.ice": {
+  "zh": "冰霜",
+  "en": "Ice"
+ },
+ "frameWorkshop.fx.paletteName.lava": {
+  "zh": "熔岩",
+  "en": "Lava"
+ },
+ "frameWorkshop.fx.paletteName.leaf": {
+  "zh": "叶绿",
+  "en": "Leaf"
+ },
+ "frameWorkshop.fx.paletteName.matrix": {
+  "zh": "矩阵绿",
+  "en": "Matrix"
+ },
+ "frameWorkshop.fx.paletteName.metal": {
+  "zh": "金属",
+  "en": "Metal"
+ },
+ "frameWorkshop.fx.paletteName.neon": {
+  "zh": "霓虹",
+  "en": "Neon"
+ },
+ "frameWorkshop.fx.paletteName.night": {
+  "zh": "夜色",
+  "en": "Night"
+ },
+ "frameWorkshop.fx.paletteName.poison": {
+  "zh": "剧毒",
+  "en": "Poison"
+ },
+ "frameWorkshop.fx.paletteName.shadow": {
+  "zh": "暗影",
+  "en": "Shadow"
+ },
+ "frameWorkshop.fx.paletteName.smoke": {
+  "zh": "烟灰",
+  "en": "Smoke"
+ },
+ "frameWorkshop.fx.paletteName.steel": {
+  "zh": "钢铁",
+  "en": "Steel"
+ },
+ "frameWorkshop.fx.paletteName.stone": {
+  "zh": "石灰",
+  "en": "Stone"
+ },
+ "frameWorkshop.fx.paletteName.volt": {
+  "zh": "黄电",
+  "en": "Volt"
+ },
+ "frameWorkshop.fx.paletteName.water": {
+  "zh": "水色",
+  "en": "Water"
+ },
+ "frameWorkshop.fx.paletteName.wood": {
+  "zh": "木色",
+  "en": "Wood"
+ },
+ "frameWorkshop.fx.paletteOriginal": {
+  "zh": "原色",
+  "en": "Original"
+ },
+ "frameWorkshop.fx.param.accent": {
+  "zh": "点缀色",
+  "en": "Accent color"
+ },
+ "frameWorkshop.fx.param.aim": {
+  "zh": "方向",
+  "en": "Direction"
+ },
+ "frameWorkshop.fx.param.arc": {
+  "zh": "弧度",
+  "en": "Arc"
+ },
+ "frameWorkshop.fx.param.arcane/arcane-missiles.bolts": {
+  "zh": "飞弹数量",
+  "en": "Missiles"
+ },
+ "frameWorkshop.fx.param.arcane/arcane-missiles.length": {
+  "zh": "拖尾长度",
+  "en": "Tail length"
+ },
+ "frameWorkshop.fx.param.arcane/arcane-missiles.size": {
+  "zh": "弹头大小",
+  "en": "Missile size"
+ },
+ "frameWorkshop.fx.param.arcane/blink-in.count": {
+  "zh": "光屑数量",
+  "en": "Gathering motes"
+ },
+ "frameWorkshop.fx.param.arcane/blink-in.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.arcane/blink-out.embers": {
+  "zh": "碎片数量",
+  "en": "Fragments"
+ },
+ "frameWorkshop.fx.param.arcane/blink-out.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.arcane/magic-circle-cast.height": {
+  "zh": "光柱高度",
+  "en": "Beam height"
+ },
+ "frameWorkshop.fx.param.arcane/magic-circle-cast.radius": {
+  "zh": "法阵半径",
+  "en": "Circle radius"
+ },
+ "frameWorkshop.fx.param.arcane/magic-circle-cast.width": {
+  "zh": "光柱宽度",
+  "en": "Beam width"
+ },
+ "frameWorkshop.fx.param.arcane/mana-burst.radius": {
+  "zh": "冲击环半径",
+  "en": "Ring radius"
+ },
+ "frameWorkshop.fx.param.arcane/portal.arms": {
+  "zh": "旋臂数量",
+  "en": "Spiral arms"
+ },
+ "frameWorkshop.fx.param.arcane/spell-charge.count": {
+  "zh": "光条数量",
+  "en": "Light streaks"
+ },
+ "frameWorkshop.fx.param.arcane/spell-charge.size": {
+  "zh": "充能球大小",
+  "en": "Orb size"
+ },
+ "frameWorkshop.fx.param.arcane/star-fall.height": {
+  "zh": "坠落高度",
+  "en": "Fall height"
+ },
+ "frameWorkshop.fx.param.arcane/star-fall.length": {
+  "zh": "拖尾长度",
+  "en": "Tail length"
+ },
+ "frameWorkshop.fx.param.arcane/star-fall.radius": {
+  "zh": "落点范围",
+  "en": "Landing spread"
+ },
+ "frameWorkshop.fx.param.arcane/star-fall.stars": {
+  "zh": "坠星数量",
+  "en": "Falling stars"
+ },
+ "frameWorkshop.fx.param.arcane/time-stop.radius": {
+  "zh": "钟面半径",
+  "en": "Clock radius"
+ },
+ "frameWorkshop.fx.param.arms": {
+  "zh": "手臂数量",
+  "en": "Arms"
+ },
+ "frameWorkshop.fx.param.ash": {
+  "zh": "灰烬颜色",
+  "en": "Ash color"
+ },
+ "frameWorkshop.fx.param.barrel": {
+  "zh": "木桶颜色",
+  "en": "Barrel color"
+ },
+ "frameWorkshop.fx.param.beak": {
+  "zh": "鸟喙颜色",
+  "en": "Beak color"
+ },
+ "frameWorkshop.fx.param.belly": {
+  "zh": "腹部颜色",
+  "en": "Belly color"
+ },
+ "frameWorkshop.fx.param.birds": {
+  "zh": "小鸟颜色",
+  "en": "Bird color"
+ },
+ "frameWorkshop.fx.param.blink": {
+  "zh": "闪烁",
+  "en": "Blink"
+ },
+ "frameWorkshop.fx.param.bob": {
+  "zh": "浮动幅度",
+  "en": "Bob"
+ },
+ "frameWorkshop.fx.param.body": {
+  "zh": "主体颜色",
+  "en": "Body color"
+ },
+ "frameWorkshop.fx.param.bolt": {
+  "zh": "闪电颜色",
+  "en": "Lightning color"
+ },
+ "frameWorkshop.fx.param.bolts": {
+  "zh": "雷电根数",
+  "en": "Bolts"
+ },
+ "frameWorkshop.fx.param.bone": {
+  "zh": "骨骼颜色",
+  "en": "Bone color"
+ },
+ "frameWorkshop.fx.param.bow": {
+  "zh": "弯曲",
+  "en": "Bow"
+ },
+ "frameWorkshop.fx.param.branches": {
+  "zh": "分叉数",
+  "en": "Branches"
+ },
+ "frameWorkshop.fx.param.brass": {
+  "zh": "黄铜颜色",
+  "en": "Brass color"
+ },
+ "frameWorkshop.fx.param.breast": {
+  "zh": "胸羽颜色",
+  "en": "Breast color"
+ },
+ "frameWorkshop.fx.param.bubbles": {
+  "zh": "气泡数量",
+  "en": "Bubbles"
+ },
+ "frameWorkshop.fx.param.canister": {
+  "zh": "罐体颜色",
+  "en": "Canister color"
+ },
+ "frameWorkshop.fx.param.cap": {
+  "zh": "菌盖颜色",
+  "en": "Cap color"
+ },
+ "frameWorkshop.fx.param.cells": {
+  "zh": "格数",
+  "en": "Cells"
+ },
+ "frameWorkshop.fx.param.charge": {
+  "zh": "蓄力时长",
+  "en": "Charge time"
+ },
+ "frameWorkshop.fx.param.chips": {
+  "zh": "碎屑数量",
+  "en": "Chips"
+ },
+ "frameWorkshop.fx.param.clod": {
+  "zh": "土块颜色",
+  "en": "Clod color"
+ },
+ "frameWorkshop.fx.param.cloud": {
+  "zh": "云层颜色",
+  "en": "Cloud color"
+ },
+ "frameWorkshop.fx.param.coins": {
+  "zh": "金币数量",
+  "en": "Coins"
+ },
+ "frameWorkshop.fx.param.color": {
+  "zh": "遮幕颜色",
+  "en": "Screen color"
+ },
+ "frameWorkshop.fx.param.copper": {
+  "zh": "铜线颜色",
+  "en": "Copper color"
+ },
+ "frameWorkshop.fx.param.core": {
+  "zh": "核心颜色",
+  "en": "Core color"
+ },
+ "frameWorkshop.fx.param.count": {
+  "zh": "数量",
+  "en": "Count"
+ },
+ "frameWorkshop.fx.param.crackle": {
+  "zh": "噪点",
+  "en": "Static"
+ },
+ "frameWorkshop.fx.param.cracks": {
+  "zh": "裂纹数量",
+  "en": "Cracks"
+ },
+ "frameWorkshop.fx.param.critters/bat.width": {
+  "zh": "飞行范围",
+  "en": "Flight range"
+ },
+ "frameWorkshop.fx.param.critters/butterfly.height": {
+  "zh": "上下范围",
+  "en": "Vertical range"
+ },
+ "frameWorkshop.fx.param.critters/butterfly.width": {
+  "zh": "飞行范围",
+  "en": "Flight range"
+ },
+ "frameWorkshop.fx.param.critters/fish-school.count": {
+  "zh": "鱼的数量",
+  "en": "Fish"
+ },
+ "frameWorkshop.fx.param.critters/flying-skull.height": {
+  "zh": "火焰高度",
+  "en": "Flame height"
+ },
+ "frameWorkshop.fx.param.critters/frog.height": {
+  "zh": "起跳高度",
+  "en": "Jump height"
+ },
+ "frameWorkshop.fx.param.critters/ghost.width": {
+  "zh": "飘动幅度",
+  "en": "Drift"
+ },
+ "frameWorkshop.fx.param.critters/jellyfish.tendrils": {
+  "zh": "触须数量",
+  "en": "Tendrils"
+ },
+ "frameWorkshop.fx.param.critters/snake.height": {
+  "zh": "隆起高度",
+  "en": "Hump height"
+ },
+ "frameWorkshop.fx.param.critters/snake.length": {
+  "zh": "身体长度",
+  "en": "Body length"
+ },
+ "frameWorkshop.fx.param.critters/wisp.height": {
+  "zh": "火焰尾长",
+  "en": "Flame tail"
+ },
+ "frameWorkshop.fx.param.critters/wisp.width": {
+  "zh": "飞行范围",
+  "en": "Flight range"
+ },
+ "frameWorkshop.fx.param.curl": {
+  "zh": "卷曲",
+  "en": "Curl"
+ },
+ "frameWorkshop.fx.param.dark": {
+  "zh": "暗部颜色",
+  "en": "Dark color"
+ },
+ "frameWorkshop.fx.param.debris": {
+  "zh": "碎块数量",
+  "en": "Debris"
+ },
+ "frameWorkshop.fx.param.density": {
+  "zh": "密度",
+  "en": "Density"
+ },
+ "frameWorkshop.fx.param.drops": {
+  "zh": "液滴数量",
+  "en": "Drops"
+ },
+ "frameWorkshop.fx.param.dust": {
+  "zh": "尘土颜色",
+  "en": "Dust color"
+ },
+ "frameWorkshop.fx.param.embers": {
+  "zh": "余烬数量",
+  "en": "Embers"
+ },
+ "frameWorkshop.fx.param.emerge/dark-pool.bubbles": {
+  "zh": "气泡数",
+  "en": "Bubbles"
+ },
+ "frameWorkshop.fx.param.emerge/dark-pool.churn": {
+  "zh": "翻涌程度",
+  "en": "Churn"
+ },
+ "frameWorkshop.fx.param.emerge/magic-circle.motes": {
+  "zh": "上升光点",
+  "en": "Rising motes"
+ },
+ "frameWorkshop.fx.param.emerge/magic-circle.runes": {
+  "zh": "符文数",
+  "en": "Runes"
+ },
+ "frameWorkshop.fx.param.emerge/portal.arms": {
+  "zh": "旋臂数",
+  "en": "Spiral arms"
+ },
+ "frameWorkshop.fx.param.emerge/portal.motes": {
+  "zh": "吸入光点",
+  "en": "Motes"
+ },
+ "frameWorkshop.fx.param.emerge/portal.spin": {
+  "zh": "旋转速度",
+  "en": "Spin"
+ },
+ "frameWorkshop.fx.param.emerge/ripples.rings": {
+  "zh": "涟漪圈数",
+  "en": "Rings"
+ },
+ "frameWorkshop.fx.param.emerge/ripples.thickness": {
+  "zh": "波峰宽度",
+  "en": "Swell width"
+ },
+ "frameWorkshop.fx.param.emerge/rune-circle.motes": {
+  "zh": "上升光点",
+  "en": "Rising motes"
+ },
+ "frameWorkshop.fx.param.emerge/rune-circle.runes": {
+  "zh": "符文数",
+  "en": "Runes"
+ },
+ "frameWorkshop.fx.param.emerge/rune-circle.spin": {
+  "zh": "旋转圈数",
+  "en": "Spin"
+ },
+ "frameWorkshop.fx.param.explosions/barrel-explosion.debris": {
+  "zh": "桶板数量",
+  "en": "Staves"
+ },
+ "frameWorkshop.fx.param.explosions/barrel-explosion.size": {
+  "zh": "爆炸大小",
+  "en": "Blast size"
+ },
+ "frameWorkshop.fx.param.explosions/cartoon-pow.stars": {
+  "zh": "小星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.explosions/dirt-explosion.density": {
+  "zh": "碎石密度",
+  "en": "Grit density"
+ },
+ "frameWorkshop.fx.param.explosions/firework-burst.height": {
+  "zh": "升空高度",
+  "en": "Launch height"
+ },
+ "frameWorkshop.fx.param.explosions/firework-burst.size": {
+  "zh": "爆炸大小",
+  "en": "Burst size"
+ },
+ "frameWorkshop.fx.param.explosions/firework-burst.stars": {
+  "zh": "星火数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.explosions/firework-rocket.count": {
+  "zh": "枝条数量",
+  "en": "Fronds"
+ },
+ "frameWorkshop.fx.param.explosions/firework-rocket.height": {
+  "zh": "升空高度",
+  "en": "Launch height"
+ },
+ "frameWorkshop.fx.param.explosions/firework-rocket.size": {
+  "zh": "爆炸大小",
+  "en": "Burst size"
+ },
+ "frameWorkshop.fx.param.explosions/grenade.debris": {
+  "zh": "弹片数量",
+  "en": "Shrapnel"
+ },
+ "frameWorkshop.fx.param.explosions/grenade.size": {
+  "zh": "爆炸大小",
+  "en": "Blast size"
+ },
+ "frameWorkshop.fx.param.explosions/smoke-bomb.count": {
+  "zh": "烟团数量",
+  "en": "Smoke puffs"
+ },
+ "frameWorkshop.fx.param.explosions/smoke-bomb.size": {
+  "zh": "烟云大小",
+  "en": "Cloud size"
+ },
+ "frameWorkshop.fx.param.eyes": {
+  "zh": "眼睛颜色",
+  "en": "Eye color"
+ },
+ "frameWorkshop.fx.param.fire": {
+  "zh": "火焰颜色",
+  "en": "Fire color"
+ },
+ "frameWorkshop.fx.param.fire/campfire.smoke": {
+  "zh": "烟雾量",
+  "en": "Smoke"
+ },
+ "frameWorkshop.fx.param.fire/candle.motes": {
+  "zh": "尘粒数量",
+  "en": "Dust motes"
+ },
+ "frameWorkshop.fx.param.fire/fireball.length": {
+  "zh": "拖尾长度",
+  "en": "Tail length"
+ },
+ "frameWorkshop.fx.param.fire/fireball.motes": {
+  "zh": "火星数量",
+  "en": "Fire flecks"
+ },
+ "frameWorkshop.fx.param.fire/flamethrower.drops": {
+  "zh": "火滴数量",
+  "en": "Fire drops"
+ },
+ "frameWorkshop.fx.param.flaps": {
+  "zh": "振翅次数",
+  "en": "Wingbeats"
+ },
+ "frameWorkshop.fx.param.flesh": {
+  "zh": "血肉颜色",
+  "en": "Flesh color"
+ },
+ "frameWorkshop.fx.param.floor": {
+  "zh": "地面效果",
+  "en": "Ground effects"
+ },
+ "frameWorkshop.fx.param.fold": {
+  "zh": "褶皱",
+  "en": "Folds"
+ },
+ "frameWorkshop.fx.param.fringe": {
+  "zh": "边缘色",
+  "en": "Fringe color"
+ },
+ "frameWorkshop.fx.param.from": {
+  "zh": "起始值",
+  "en": "Start value"
+ },
+ "frameWorkshop.fx.param.gate": {
+  "zh": "出现方式",
+  "en": "Comes out of"
+ },
+ "frameWorkshop.fx.param.gate.dark-pool": {
+  "zh": "黑水",
+  "en": "Dark water"
+ },
+ "frameWorkshop.fx.param.gate.magic-circle": {
+  "zh": "魔法阵",
+  "en": "Magic circle"
+ },
+ "frameWorkshop.fx.param.gate.none": {
+  "zh": "无（光点凝聚）",
+  "en": "None (forms out of light)"
+ },
+ "frameWorkshop.fx.param.gate.portal": {
+  "zh": "传送门",
+  "en": "Portal"
+ },
+ "frameWorkshop.fx.param.gate.rift": {
+  "zh": "裂隙",
+  "en": "Rift"
+ },
+ "frameWorkshop.fx.param.gate.ripples": {
+  "zh": "涟漪",
+  "en": "Ripples"
+ },
+ "frameWorkshop.fx.param.gate.rune-circle": {
+  "zh": "符文阵",
+  "en": "Rune circle"
+ },
+ "frameWorkshop.fx.param.gems": {
+  "zh": "宝石数量",
+  "en": "Gems"
+ },
+ "frameWorkshop.fx.param.glint": {
+  "zh": "闪光",
+  "en": "Glints"
+ },
+ "frameWorkshop.fx.param.glitch": {
+  "zh": "故障强度",
+  "en": "Glitch"
+ },
+ "frameWorkshop.fx.param.glow": {
+  "zh": "光晕颜色",
+  "en": "Glow color"
+ },
+ "frameWorkshop.fx.param.go": {
+  "zh": "结束字颜色",
+  "en": "Final word color"
+ },
+ "frameWorkshop.fx.param.golds": {
+  "zh": "黄叶颜色",
+  "en": "Yellow leaf color"
+ },
+ "frameWorkshop.fx.param.grass": {
+  "zh": "草地颜色",
+  "en": "Grass color"
+ },
+ "frameWorkshop.fx.param.gravity": {
+  "zh": "重力",
+  "en": "Gravity"
+ },
+ "frameWorkshop.fx.param.groundhits/cleave.cracks": {
+  "zh": "裂纹数量",
+  "en": "Cracks"
+ },
+ "frameWorkshop.fx.param.groundhits/cleave.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.groundhits/cleave.sparkcount": {
+  "zh": "火星数量",
+  "en": "Sparks"
+ },
+ "frameWorkshop.fx.param.groundhits/cleave.stone": {
+  "zh": "石块颜色",
+  "en": "Stone color"
+ },
+ "frameWorkshop.fx.param.groundhits/frost.density": {
+  "zh": "冰晶密度",
+  "en": "Crystal density"
+ },
+ "frameWorkshop.fx.param.groundhits/frost.height": {
+  "zh": "冰晶高度",
+  "en": "Crystal height"
+ },
+ "frameWorkshop.fx.param.groundhits/frost.shards": {
+  "zh": "碎冰数量",
+  "en": "Shards"
+ },
+ "frameWorkshop.fx.param.groundhits/hammer.cracks": {
+  "zh": "裂纹数量",
+  "en": "Cracks"
+ },
+ "frameWorkshop.fx.param.groundhits/hammer.debris": {
+  "zh": "碎石数量",
+  "en": "Debris"
+ },
+ "frameWorkshop.fx.param.groundhits/hammer.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.groundhits/hammer.sparkcount": {
+  "zh": "火星数量",
+  "en": "Sparks"
+ },
+ "frameWorkshop.fx.param.groundhits/hammer.stone": {
+  "zh": "石块颜色",
+  "en": "Stone color"
+ },
+ "frameWorkshop.fx.param.groundhits/shockwave.cracks": {
+  "zh": "裂纹数量",
+  "en": "Cracks"
+ },
+ "frameWorkshop.fx.param.groundhits/shockwave.debris": {
+  "zh": "碎石数量",
+  "en": "Debris"
+ },
+ "frameWorkshop.fx.param.groundhits/shockwave.reach": {
+  "zh": "冲击环范围",
+  "en": "Ring range"
+ },
+ "frameWorkshop.fx.param.groundhits/shockwave.sparkcount": {
+  "zh": "火星数量",
+  "en": "Sparks"
+ },
+ "frameWorkshop.fx.param.groundhits/smite.cracks": {
+  "zh": "裂纹数",
+  "en": "Cracks"
+ },
+ "frameWorkshop.fx.param.groundhits/smite.debris": {
+  "zh": "石屑数量",
+  "en": "Debris"
+ },
+ "frameWorkshop.fx.param.groundhits/smite.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.groundhits/smite.stone": {
+  "zh": "石块颜色",
+  "en": "Stone colour"
+ },
+ "frameWorkshop.fx.param.groundhits/thunder.arcs": {
+  "zh": "地面电弧数",
+  "en": "Ground arcs"
+ },
+ "frameWorkshop.fx.param.groundhits/thunder.jag": {
+  "zh": "电弧曲折",
+  "en": "Arc jaggedness"
+ },
+ "frameWorkshop.fx.param.groundhits/thunder.sparkcount": {
+  "zh": "火花数量",
+  "en": "Sparks"
+ },
+ "frameWorkshop.fx.param.groundhits/thunder.sparks": {
+  "zh": "火花颜色",
+  "en": "Spark colours"
+ },
+ "frameWorkshop.fx.param.groundhits/thunder.thickness": {
+  "zh": "电弧粗细",
+  "en": "Arc thickness"
+ },
+ "frameWorkshop.fx.param.heart": {
+  "zh": "花心颜色",
+  "en": "Flower heart color"
+ },
+ "frameWorkshop.fx.param.heat": {
+  "zh": "灼热颜色",
+  "en": "Heat color"
+ },
+ "frameWorkshop.fx.param.height": {
+  "zh": "高度",
+  "en": "Height"
+ },
+ "frameWorkshop.fx.param.hold": {
+  "zh": "持续时长（秒）",
+  "en": "Running time (s)"
+ },
+ "frameWorkshop.fx.param.holy/blessing.count": {
+  "zh": "闪光数量",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.fx.param.holy/blessing.height": {
+  "zh": "光锥高度",
+  "en": "Cone height"
+ },
+ "frameWorkshop.fx.param.holy/blessing.width": {
+  "zh": "光锥宽度",
+  "en": "Cone width"
+ },
+ "frameWorkshop.fx.param.holy/divine-shield.lines": {
+  "zh": "经线数量",
+  "en": "Meridians"
+ },
+ "frameWorkshop.fx.param.holy/divine-shield.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.holy/feather-burst.count": {
+  "zh": "羽毛数量",
+  "en": "Feathers"
+ },
+ "frameWorkshop.fx.param.holy/feather-burst.size": {
+  "zh": "羽毛大小",
+  "en": "Feather size"
+ },
+ "frameWorkshop.fx.param.holy/halo.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.holy/heal-aoe.count": {
+  "zh": "十字数量",
+  "en": "Crosses"
+ },
+ "frameWorkshop.fx.param.holy/heal.size": {
+  "zh": "莲花大小",
+  "en": "Lotus size"
+ },
+ "frameWorkshop.fx.param.holy/holy-pillar.radius": {
+  "zh": "圣印半径",
+  "en": "Sigil radius"
+ },
+ "frameWorkshop.fx.param.holy/holy-pillar.spread": {
+  "zh": "光束张角",
+  "en": "Beam spread"
+ },
+ "frameWorkshop.fx.param.holy/resurrection.size": {
+  "zh": "光翼大小",
+  "en": "Wing size"
+ },
+ "frameWorkshop.fx.param.holy/resurrection.width": {
+  "zh": "光柱宽度",
+  "en": "Beam width"
+ },
+ "frameWorkshop.fx.param.holy/smite.height": {
+  "zh": "落下高度",
+  "en": "Drop height"
+ },
+ "frameWorkshop.fx.param.holy/sunburst.length": {
+  "zh": "光线长度",
+  "en": "Ray length"
+ },
+ "frameWorkshop.fx.param.holy/sunburst.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.hop": {
+  "zh": "跳跃高度",
+  "en": "Hop height"
+ },
+ "frameWorkshop.fx.param.horn": {
+  "zh": "犄角颜色",
+  "en": "Horn color"
+ },
+ "frameWorkshop.fx.param.hover": {
+  "zh": "悬浮高度",
+  "en": "Hover height"
+ },
+ "frameWorkshop.fx.param.hull": {
+  "zh": "船体颜色",
+  "en": "Hull color"
+ },
+ "frameWorkshop.fx.param.ice/blizzard-vortex.radius": {
+  "zh": "漏斗口半径",
+  "en": "Mouth radius"
+ },
+ "frameWorkshop.fx.param.ice/frost-breath.lines": {
+  "zh": "风线数量",
+  "en": "Wind lines"
+ },
+ "frameWorkshop.fx.param.ice/frost-breath.size": {
+  "zh": "霜雾大小",
+  "en": "Puff size"
+ },
+ "frameWorkshop.fx.param.ice/frost-nova.density": {
+  "zh": "冰晶密度",
+  "en": "Crystal density"
+ },
+ "frameWorkshop.fx.param.ice/ice-crystal.height": {
+  "zh": "悬浮高度",
+  "en": "Hover height"
+ },
+ "frameWorkshop.fx.param.ice/ice-crystal.motes": {
+  "zh": "霜粒数量",
+  "en": "Frost motes"
+ },
+ "frameWorkshop.fx.param.ice/ice-shatter.density": {
+  "zh": "碎块密度",
+  "en": "Chunk density"
+ },
+ "frameWorkshop.fx.param.ice/ice-spikes.density": {
+  "zh": "冰刺密度",
+  "en": "Spike density"
+ },
+ "frameWorkshop.fx.param.ice/icicle-fall.length": {
+  "zh": "冰锥长度",
+  "en": "Icicle length"
+ },
+ "frameWorkshop.fx.param.ice/icicle-fall.radius": {
+  "zh": "霜溅半径",
+  "en": "Splash radius"
+ },
+ "frameWorkshop.fx.param.ice/snowflake-burst.count": {
+  "zh": "雪花数量",
+  "en": "Snowflakes"
+ },
+ "frameWorkshop.fx.param.impact.cleave": {
+  "zh": "重劈落地",
+  "en": "Cleave strike"
+ },
+ "frameWorkshop.fx.param.impact.dirt": {
+  "zh": "泥土爆炸",
+  "en": "Dirt explosion"
+ },
+ "frameWorkshop.fx.param.impact.frost": {
+  "zh": "冰霜新星",
+  "en": "Frost"
+ },
+ "frameWorkshop.fx.param.impact.hammer": {
+  "zh": "重锤砸地",
+  "en": "Hammer strike"
+ },
+ "frameWorkshop.fx.param.impact.lightning": {
+  "zh": "雷电",
+  "en": "Lightning"
+ },
+ "frameWorkshop.fx.param.impact.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.fx.param.impact.plasma": {
+  "zh": "电浆爆炸",
+  "en": "Plasma burst"
+ },
+ "frameWorkshop.fx.param.impact.shock": {
+  "zh": "冲击波",
+  "en": "Shockwave"
+ },
+ "frameWorkshop.fx.param.impact.slam": {
+  "zh": "重击地面",
+  "en": "Ground slam"
+ },
+ "frameWorkshop.fx.param.impact.smite": {
+  "zh": "神圣惩击",
+  "en": "Holy smite"
+ },
+ "frameWorkshop.fx.param.impact.thunder": {
+  "zh": "雷霆一击",
+  "en": "Thunder"
+ },
+ "frameWorkshop.fx.param.impacts/blunt-hit.density": {
+  "zh": "尘雾密度",
+  "en": "Dust density"
+ },
+ "frameWorkshop.fx.param.impacts/crit-hit.radius": {
+  "zh": "冲击环半径",
+  "en": "Ring radius"
+ },
+ "frameWorkshop.fx.param.impacts/ground-slam.height": {
+  "zh": "冲击波高度",
+  "en": "Shock wave height"
+ },
+ "frameWorkshop.fx.param.impacts/ground-slam.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.impacts/heavy-landing.density": {
+  "zh": "尘雾密度",
+  "en": "Dust density"
+ },
+ "frameWorkshop.fx.param.impacts/heavy-landing.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.impacts/heavy-landing.radius": {
+  "zh": "尘圈半径",
+  "en": "Dust ring radius"
+ },
+ "frameWorkshop.fx.param.impacts/hit-flash.length": {
+  "zh": "打击线长度",
+  "en": "Hit line length"
+ },
+ "frameWorkshop.fx.param.impacts/hit-flash.lines": {
+  "zh": "打击线数量",
+  "en": "Hit lines"
+ },
+ "frameWorkshop.fx.param.impacts/hit-flash.size": {
+  "zh": "爆点大小",
+  "en": "Burst size"
+ },
+ "frameWorkshop.fx.param.impacts/hit-spark.length": {
+  "zh": "光芒长度",
+  "en": "Flare length"
+ },
+ "frameWorkshop.fx.param.impacts/impact-frame.lines": {
+  "zh": "集中线数量",
+  "en": "Focus lines"
+ },
+ "frameWorkshop.fx.param.impacts/impact-frame.radius": {
+  "zh": "留白半径",
+  "en": "Clear center radius"
+ },
+ "frameWorkshop.fx.param.impacts/impact-frame.size": {
+  "zh": "爆点大小",
+  "en": "Burst size"
+ },
+ "frameWorkshop.fx.param.impacts/parry.radius": {
+  "zh": "冲击环半径",
+  "en": "Ring radius"
+ },
+ "frameWorkshop.fx.param.impacts/ricochet.length": {
+  "zh": "尾迹长度",
+  "en": "Tracer length"
+ },
+ "frameWorkshop.fx.param.impacts/shield-block.density": {
+  "zh": "网格密度",
+  "en": "Grid density"
+ },
+ "frameWorkshop.fx.param.impacts/shield-block.height": {
+  "zh": "护盾高度",
+  "en": "Shield height"
+ },
+ "frameWorkshop.fx.param.impacts/shield-block.width": {
+  "zh": "护盾厚度",
+  "en": "Shield depth"
+ },
+ "frameWorkshop.fx.param.inner": {
+  "zh": "内径",
+  "en": "Inner radius"
+ },
+ "frameWorkshop.fx.param.iris": {
+  "zh": "瞳孔颜色",
+  "en": "Iris color"
+ },
+ "frameWorkshop.fx.param.iron": {
+  "zh": "铁器颜色",
+  "en": "Iron color"
+ },
+ "frameWorkshop.fx.param.jag": {
+  "zh": "锯齿",
+  "en": "Jaggedness"
+ },
+ "frameWorkshop.fx.param.jitter": {
+  "zh": "随机错落",
+  "en": "Jitter"
+ },
+ "frameWorkshop.fx.param.lean": {
+  "zh": "倾斜",
+  "en": "Lean"
+ },
+ "frameWorkshop.fx.param.leaves": {
+  "zh": "叶片颜色",
+  "en": "Leaf color"
+ },
+ "frameWorkshop.fx.param.ledge": {
+  "zh": "岩台",
+  "en": "Rock ledge"
+ },
+ "frameWorkshop.fx.param.length": {
+  "zh": "长度",
+  "en": "Length"
+ },
+ "frameWorkshop.fx.param.lightning/ball-lightning.bolts": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.lightning/ball-lightning.length": {
+  "zh": "电弧长度",
+  "en": "Arc length"
+ },
+ "frameWorkshop.fx.param.lightning/ball-lightning.spread": {
+  "zh": "漂移幅度",
+  "en": "Drift range"
+ },
+ "frameWorkshop.fx.param.lightning/chain-lightning.bolts": {
+  "zh": "每段股数",
+  "en": "Strands"
+ },
+ "frameWorkshop.fx.param.lightning/lightning-strike.height": {
+  "zh": "落雷高度",
+  "en": "Strike height"
+ },
+ "frameWorkshop.fx.param.lightning/spark-arc.bolts": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.lightning/spark-arc.height": {
+  "zh": "爬升高度",
+  "en": "Climb height"
+ },
+ "frameWorkshop.fx.param.lightning/spark-arc.spread": {
+  "zh": "电极间距",
+  "en": "Pole spacing"
+ },
+ "frameWorkshop.fx.param.lightning/storm-cloud.density": {
+  "zh": "雨量",
+  "en": "Rain density"
+ },
+ "frameWorkshop.fx.param.lightning/tesla-coil.bolts": {
+  "zh": "每波电弧数",
+  "en": "Arcs per volley"
+ },
+ "frameWorkshop.fx.param.lightning/tesla-coil.length": {
+  "zh": "电弧长度",
+  "en": "Arc length"
+ },
+ "frameWorkshop.fx.param.lightning/zap-hit.length": {
+  "zh": "电弧长度",
+  "en": "Arc length"
+ },
+ "frameWorkshop.fx.param.lightning/zap-hit.reach": {
+  "zh": "灼痕范围",
+  "en": "Scorch radius"
+ },
+ "frameWorkshop.fx.param.lines": {
+  "zh": "速度线数量",
+  "en": "Speed lines"
+ },
+ "frameWorkshop.fx.param.marks": {
+  "zh": "符号颜色",
+  "en": "Mark color"
+ },
+ "frameWorkshop.fx.param.melee/claw-swipe.count": {
+  "zh": "爪痕数量",
+  "en": "Claw marks"
+ },
+ "frameWorkshop.fx.param.melee/claw-swipe.drops": {
+  "zh": "滴落数量",
+  "en": "Drips"
+ },
+ "frameWorkshop.fx.param.melee/claw-swipe.radius": {
+  "zh": "弧半径",
+  "en": "Arc radius"
+ },
+ "frameWorkshop.fx.param.melee/dagger-flurry.count": {
+  "zh": "刀光数",
+  "en": "Cuts"
+ },
+ "frameWorkshop.fx.param.melee/dagger-flurry.radius": {
+  "zh": "收尾刀光半径",
+  "en": "Finisher radius"
+ },
+ "frameWorkshop.fx.param.melee/dagger-flurry.size": {
+  "zh": "刀光大小",
+  "en": "Cut size"
+ },
+ "frameWorkshop.fx.param.melee/double-slash.radius": {
+  "zh": "弧半径",
+  "en": "Arc radius"
+ },
+ "frameWorkshop.fx.param.melee/double-slash.size": {
+  "zh": "交叉闪光大小",
+  "en": "Flare size"
+ },
+ "frameWorkshop.fx.param.melee/flame-slash.tongues": {
+  "zh": "火舌强度",
+  "en": "Flame tongues"
+ },
+ "frameWorkshop.fx.param.melee/hammer-smash.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.melee/hammer-smash.radius": {
+  "zh": "冲击波半径",
+  "en": "Shock dome radius"
+ },
+ "frameWorkshop.fx.param.melee/heavy-cleave.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.melee/scythe-reap.density": {
+  "zh": "幽魂丝密度",
+  "en": "Wisp density"
+ },
+ "frameWorkshop.fx.param.melee/scythe-reap.radius": {
+  "zh": "弧半径",
+  "en": "Arc radius"
+ },
+ "frameWorkshop.fx.param.melee/spear-sweep.density": {
+  "zh": "扬尘密度",
+  "en": "Dust density"
+ },
+ "frameWorkshop.fx.param.melee/spear-sweep.radius": {
+  "zh": "横扫半径",
+  "en": "Sweep radius"
+ },
+ "frameWorkshop.fx.param.melee/spin-slash.density": {
+  "zh": "光屑密度",
+  "en": "Shaving density"
+ },
+ "frameWorkshop.fx.param.melee/spin-slash.stars": {
+  "zh": "闪光数量",
+  "en": "Twinkles"
+ },
+ "frameWorkshop.fx.param.melee/thrust.density": {
+  "zh": "速度线密度",
+  "en": "Speed line density"
+ },
+ "frameWorkshop.fx.param.melee/uppercut.radius": {
+  "zh": "弧半径",
+  "en": "Arc radius"
+ },
+ "frameWorkshop.fx.param.melee/uppercut.size": {
+  "zh": "冲击星大小",
+  "en": "Impact star size"
+ },
+ "frameWorkshop.fx.param.melee/whip-crack.size": {
+  "zh": "爆响大小",
+  "en": "Crack size"
+ },
+ "frameWorkshop.fx.param.metal": {
+  "zh": "金属颜色",
+  "en": "Metal color"
+ },
+ "frameWorkshop.fx.param.motes": {
+  "zh": "光点数量",
+  "en": "Motes"
+ },
+ "frameWorkshop.fx.param.nature/earth-spike.spikes": {
+  "zh": "侧刺数量",
+  "en": "Side spikes"
+ },
+ "frameWorkshop.fx.param.nature/healing-bloom.height": {
+  "zh": "花茎高度",
+  "en": "Stem height"
+ },
+ "frameWorkshop.fx.param.nature/healing-bloom.size": {
+  "zh": "花朵大小",
+  "en": "Flower size"
+ },
+ "frameWorkshop.fx.param.nature/leaf-storm.count": {
+  "zh": "叶片数量",
+  "en": "Leaves"
+ },
+ "frameWorkshop.fx.param.nature/leaf-storm.lines": {
+  "zh": "风线数量",
+  "en": "Wind lines"
+ },
+ "frameWorkshop.fx.param.nature/poison-cloud.count": {
+  "zh": "毒雾团数",
+  "en": "Plumes"
+ },
+ "frameWorkshop.fx.param.nature/poison-cloud.spread": {
+  "zh": "毒云大小",
+  "en": "Cloud size"
+ },
+ "frameWorkshop.fx.param.nature/quake.thickness": {
+  "zh": "裂缝宽度",
+  "en": "Crack width"
+ },
+ "frameWorkshop.fx.param.nature/root-snare.count": {
+  "zh": "树根数量",
+  "en": "Roots"
+ },
+ "frameWorkshop.fx.param.nature/root-snare.curl": {
+  "zh": "缠绕圈数",
+  "en": "Turns"
+ },
+ "frameWorkshop.fx.param.nature/spore-burst.count": {
+  "zh": "云团数量",
+  "en": "Cloud puffs"
+ },
+ "frameWorkshop.fx.param.nature/spore-burst.motes": {
+  "zh": "孢子数量",
+  "en": "Spores"
+ },
+ "frameWorkshop.fx.param.nature/thorns.count": {
+  "zh": "尖刺数量",
+  "en": "Thorns"
+ },
+ "frameWorkshop.fx.param.nature/thorns.curl": {
+  "zh": "弯钩",
+  "en": "Hook"
+ },
+ "frameWorkshop.fx.param.nature/toxic-puddle.count": {
+  "zh": "毒汽数量",
+  "en": "Vapour wisps"
+ },
+ "frameWorkshop.fx.param.nature/toxic-puddle.size": {
+  "zh": "气泡大小",
+  "en": "Bubble size"
+ },
+ "frameWorkshop.fx.param.open": {
+  "zh": "张开度",
+  "en": "Openness"
+ },
+ "frameWorkshop.fx.param.orbit": {
+  "zh": "环绕半径",
+  "en": "Orbit radius"
+ },
+ "frameWorkshop.fx.param.orbs": {
+  "zh": "光球数量",
+  "en": "Orbs"
+ },
+ "frameWorkshop.fx.param.outline": {
+  "zh": "描边颜色",
+  "en": "Outline color"
+ },
+ "frameWorkshop.fx.param.paint": {
+  "zh": "涂装颜色",
+  "en": "Paint color"
+ },
+ "frameWorkshop.fx.param.pearl": {
+  "zh": "日冕颜色",
+  "en": "Corona color"
+ },
+ "frameWorkshop.fx.param.pellets": {
+  "zh": "弹丸数量",
+  "en": "Pellets"
+ },
+ "frameWorkshop.fx.param.petal": {
+  "zh": "花瓣颜色",
+  "en": "Petal color"
+ },
+ "frameWorkshop.fx.param.petals": {
+  "zh": "花瓣数量",
+  "en": "Petals"
+ },
+ "frameWorkshop.fx.param.phase": {
+  "zh": "阶段",
+  "en": "Phase"
+ },
+ "frameWorkshop.fx.param.phase.appear": {
+  "zh": "出现",
+  "en": "Appear"
+ },
+ "frameWorkshop.fx.param.phase.full": {
+  "zh": "出现→持续→消失",
+  "en": "Appear, run, vanish"
+ },
+ "frameWorkshop.fx.param.phase.loop": {
+  "zh": "持续（循环）",
+  "en": "Running (loop)"
+ },
+ "frameWorkshop.fx.param.phase.vanish": {
+  "zh": "消失",
+  "en": "Vanish"
+ },
+ "frameWorkshop.fx.param.pickups/chest-open.length": {
+  "zh": "光芒长度",
+  "en": "Ray length"
+ },
+ "frameWorkshop.fx.param.pickups/chest-open.power": {
+  "zh": "喷出力度",
+  "en": "Launch power"
+ },
+ "frameWorkshop.fx.param.pickups/coin-spin.stars": {
+  "zh": "闪光数量",
+  "en": "Twinkles"
+ },
+ "frameWorkshop.fx.param.pickups/collect-burst.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.pickups/crystal-shard.radius": {
+  "zh": "环绕半径",
+  "en": "Orbit radius"
+ },
+ "frameWorkshop.fx.param.pickups/gem-spin.stars": {
+  "zh": "闪光数量",
+  "en": "Twinkles"
+ },
+ "frameWorkshop.fx.param.pickups/heart-pickup.count": {
+  "zh": "小心数量",
+  "en": "Little hearts"
+ },
+ "frameWorkshop.fx.param.pickups/key-glint.stars": {
+  "zh": "闪光数量",
+  "en": "Twinkles"
+ },
+ "frameWorkshop.fx.param.pickups/loot-beam.radius": {
+  "zh": "光环半径",
+  "en": "Ring radius"
+ },
+ "frameWorkshop.fx.param.pickups/power-star.length": {
+  "zh": "光芒长度",
+  "en": "Ray length"
+ },
+ "frameWorkshop.fx.param.pickups/xp-orb.length": {
+  "zh": "拖尾长度",
+  "en": "Tail length"
+ },
+ "frameWorkshop.fx.param.pickups/xp-orb.radius": {
+  "zh": "轨迹大小",
+  "en": "Path size"
+ },
+ "frameWorkshop.fx.param.pilot": {
+  "zh": "引火颜色",
+  "en": "Pilot flame color"
+ },
+ "frameWorkshop.fx.param.points": {
+  "zh": "星芒数量",
+  "en": "Star points"
+ },
+ "frameWorkshop.fx.param.pops": {
+  "zh": "爆裂次数",
+  "en": "Pops"
+ },
+ "frameWorkshop.fx.param.power": {
+  "zh": "力度",
+  "en": "Force"
+ },
+ "frameWorkshop.fx.param.projectiles/arrow.lines": {
+  "zh": "气流线条",
+  "en": "Air streaks"
+ },
+ "frameWorkshop.fx.param.projectiles/arrow.spread": {
+  "zh": "气流范围",
+  "en": "Air spread"
+ },
+ "frameWorkshop.fx.param.projectiles/cannonball.density": {
+  "zh": "硝烟浓度",
+  "en": "Smoke density"
+ },
+ "frameWorkshop.fx.param.projectiles/cannonball.size": {
+  "zh": "炮弹大小",
+  "en": "Ball size"
+ },
+ "frameWorkshop.fx.param.projectiles/energy-disc.bolts": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.projectiles/flare.density": {
+  "zh": "滴落火花",
+  "en": "Drip rate"
+ },
+ "frameWorkshop.fx.param.projectiles/flare.size": {
+  "zh": "信号星大小",
+  "en": "Star size"
+ },
+ "frameWorkshop.fx.param.projectiles/homing-missile.rise": {
+  "zh": "弹道高度",
+  "en": "Arc height"
+ },
+ "frameWorkshop.fx.param.projectiles/homing-missile.size": {
+  "zh": "爆炸大小",
+  "en": "Blast size"
+ },
+ "frameWorkshop.fx.param.projectiles/laser-bolt.lines": {
+  "zh": "尾部碎线",
+  "en": "Tail dashes"
+ },
+ "frameWorkshop.fx.param.projectiles/magic-missile.thickness": {
+  "zh": "丝带宽度",
+  "en": "Ribbon width"
+ },
+ "frameWorkshop.fx.param.projectiles/magic-missile.wobble": {
+  "zh": "蛇形摆动",
+  "en": "Weave"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-pistol.embers": {
+  "zh": "火药颗粒",
+  "en": "Powder grains"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-pistol.size": {
+  "zh": "枪口焰大小",
+  "en": "Flash size"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-shotgun.size": {
+  "zh": "枪口焰大小",
+  "en": "Flash size"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-shotgun.spread": {
+  "zh": "扩散角",
+  "en": "Spread angle"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-smg.size": {
+  "zh": "枪口焰大小",
+  "en": "Flash size"
+ },
+ "frameWorkshop.fx.param.projectiles/muzzle-smg.sparkcount": {
+  "zh": "每发火花",
+  "en": "Sparks per shot"
+ },
+ "frameWorkshop.fx.param.projectiles/plasma-shot.bolts": {
+  "zh": "表面电弧",
+  "en": "Corona arcs"
+ },
+ "frameWorkshop.fx.param.projectiles/rocket.density": {
+  "zh": "烟雾浓度",
+  "en": "Smoke density"
+ },
+ "frameWorkshop.fx.param.projectiles/rocket.length": {
+  "zh": "尾焰长度",
+  "en": "Jet length"
+ },
+ "frameWorkshop.fx.param.projectiles/rocket.thickness": {
+  "zh": "尾焰粗细",
+  "en": "Jet width"
+ },
+ "frameWorkshop.fx.param.radius": {
+  "zh": "半径",
+  "en": "Radius"
+ },
+ "frameWorkshop.fx.param.rain": {
+  "zh": "雨水颜色",
+  "en": "Rain color"
+ },
+ "frameWorkshop.fx.param.rays": {
+  "zh": "光芒数量",
+  "en": "Rays"
+ },
+ "frameWorkshop.fx.param.reach": {
+  "zh": "范围",
+  "en": "Range"
+ },
+ "frameWorkshop.fx.param.reds": {
+  "zh": "红叶颜色",
+  "en": "Red leaf color"
+ },
+ "frameWorkshop.fx.param.ribbon": {
+  "zh": "绶带颜色",
+  "en": "Ribbon color"
+ },
+ "frameWorkshop.fx.param.ribbons": {
+  "zh": "彩带数量",
+  "en": "Streamers"
+ },
+ "frameWorkshop.fx.param.rings": {
+  "zh": "光环数量",
+  "en": "Rings"
+ },
+ "frameWorkshop.fx.param.rise": {
+  "zh": "上升",
+  "en": "Rise"
+ },
+ "frameWorkshop.fx.param.rock": {
+  "zh": "岩石颜色",
+  "en": "Rock color"
+ },
+ "frameWorkshop.fx.param.root": {
+  "zh": "烛芯颜色",
+  "en": "Wick color"
+ },
+ "frameWorkshop.fx.param.rounds": {
+  "zh": "射速",
+  "en": "Fire rate"
+ },
+ "frameWorkshop.fx.param.runes": {
+  "zh": "符文数量",
+  "en": "Runes"
+ },
+ "frameWorkshop.fx.param.scifi/emp-blast.bolts": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.scifi/emp-blast.debris": {
+  "zh": "碎屑数量",
+  "en": "Pixel bits"
+ },
+ "frameWorkshop.fx.param.scifi/emp-blast.density": {
+  "zh": "爬弧频率",
+  "en": "Crawl arc rate"
+ },
+ "frameWorkshop.fx.param.scifi/emp-blast.length": {
+  "zh": "电弧长度",
+  "en": "Arc length"
+ },
+ "frameWorkshop.fx.param.scifi/energy-core.bolts": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.scifi/energy-core.radius": {
+  "zh": "核心半径",
+  "en": "Core radius"
+ },
+ "frameWorkshop.fx.param.scifi/force-field.density": {
+  "zh": "闪光频率",
+  "en": "Flash rate"
+ },
+ "frameWorkshop.fx.param.scifi/force-field.length": {
+  "zh": "裂纹长度",
+  "en": "Crack length"
+ },
+ "frameWorkshop.fx.param.scifi/force-field.size": {
+  "zh": "面板大小",
+  "en": "Panel size"
+ },
+ "frameWorkshop.fx.param.scifi/hologram.count": {
+  "zh": "数据粒子数",
+  "en": "Data bits"
+ },
+ "frameWorkshop.fx.param.scifi/hologram.height": {
+  "zh": "悬浮高度",
+  "en": "Hover height"
+ },
+ "frameWorkshop.fx.param.scifi/jetpack.thickness": {
+  "zh": "火焰宽度",
+  "en": "Flame width"
+ },
+ "frameWorkshop.fx.param.scifi/laser-grid.count": {
+  "zh": "光束数量",
+  "en": "Beams"
+ },
+ "frameWorkshop.fx.param.scifi/laser-grid.height": {
+  "zh": "立柱高度",
+  "en": "Post height"
+ },
+ "frameWorkshop.fx.param.scifi/laser-grid.motes": {
+  "zh": "浮尘数量",
+  "en": "Dust motes"
+ },
+ "frameWorkshop.fx.param.scifi/laser-grid.width": {
+  "zh": "立柱间距",
+  "en": "Post spacing"
+ },
+ "frameWorkshop.fx.param.scifi/scanner.density": {
+  "zh": "数据密度",
+  "en": "Data density"
+ },
+ "frameWorkshop.fx.param.scifi/scanner.length": {
+  "zh": "括号长度",
+  "en": "Bracket length"
+ },
+ "frameWorkshop.fx.param.scifi/teleporter-pad.height": {
+  "zh": "光柱高度",
+  "en": "Beam height"
+ },
+ "frameWorkshop.fx.param.scifi/teleporter-pad.radius": {
+  "zh": "台面半径",
+  "en": "Pad radius"
+ },
+ "frameWorkshop.fx.param.scifi/tractor-beam.debris": {
+  "zh": "岩块数量",
+  "en": "Rocks"
+ },
+ "frameWorkshop.fx.param.scifi/tractor-beam.height": {
+  "zh": "光束长度",
+  "en": "Beam length"
+ },
+ "frameWorkshop.fx.param.scifi/tractor-beam.width": {
+  "zh": "光束宽度",
+  "en": "Beam width"
+ },
+ "frameWorkshop.fx.param.scifi/warp-out.radius": {
+  "zh": "目标环半径",
+  "en": "Ring radius"
+ },
+ "frameWorkshop.fx.param.scifi/warp-out.stars": {
+  "zh": "星点数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.scifi/warp-out.width": {
+  "zh": "光束宽度",
+  "en": "Beam width"
+ },
+ "frameWorkshop.fx.param.shadow/black-hole.motes": {
+  "zh": "流光数量",
+  "en": "Light streaks"
+ },
+ "frameWorkshop.fx.param.shadow/black-hole.open": {
+  "zh": "盘面张开度",
+  "en": "Disk openness"
+ },
+ "frameWorkshop.fx.param.shadow/black-hole.tilt": {
+  "zh": "盘面倾角",
+  "en": "Disk tilt"
+ },
+ "frameWorkshop.fx.param.shadow/curse.debris": {
+  "zh": "碎骨数量",
+  "en": "Bone chunks"
+ },
+ "frameWorkshop.fx.param.shadow/curse.size": {
+  "zh": "骷髅大小",
+  "en": "Skull size"
+ },
+ "frameWorkshop.fx.param.shadow/dark-explosion.length": {
+  "zh": "黑星长度",
+  "en": "Star length"
+ },
+ "frameWorkshop.fx.param.shadow/dark-explosion.radius": {
+  "zh": "黑球半径",
+  "en": "Sphere radius"
+ },
+ "frameWorkshop.fx.param.shadow/dark-explosion.spread": {
+  "zh": "爆炸范围",
+  "en": "Blast range"
+ },
+ "frameWorkshop.fx.param.shadow/eclipse.length": {
+  "zh": "日冕长度",
+  "en": "Corona length"
+ },
+ "frameWorkshop.fx.param.shadow/eclipse.radius": {
+  "zh": "月亮半径",
+  "en": "Moon radius"
+ },
+ "frameWorkshop.fx.param.shadow/eclipse.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.shadow/grasping-hands.length": {
+  "zh": "手臂长度",
+  "en": "Arm length"
+ },
+ "frameWorkshop.fx.param.shadow/grasping-hands.radius": {
+  "zh": "暗池半径",
+  "en": "Pool radius"
+ },
+ "frameWorkshop.fx.param.shadow/life-steal.drops": {
+  "zh": "血滴数量",
+  "en": "Blood drops"
+ },
+ "frameWorkshop.fx.param.shadow/life-steal.orbs": {
+  "zh": "血球数量",
+  "en": "Blood orbs"
+ },
+ "frameWorkshop.fx.param.shadow/life-steal.size": {
+  "zh": "血球大小",
+  "en": "Orb size"
+ },
+ "frameWorkshop.fx.param.shadow/life-steal.spread": {
+  "zh": "飞散距离",
+  "en": "Burst distance"
+ },
+ "frameWorkshop.fx.param.shadow/necro-skulls.count": {
+  "zh": "骷髅数量",
+  "en": "Skulls"
+ },
+ "frameWorkshop.fx.param.shadow/necro-skulls.height": {
+  "zh": "火焰高度",
+  "en": "Flame height"
+ },
+ "frameWorkshop.fx.param.shadow/necro-skulls.radius": {
+  "zh": "轨道半径",
+  "en": "Orbit radius"
+ },
+ "frameWorkshop.fx.param.shadow/necro-skulls.tilt": {
+  "zh": "轨道倾角",
+  "en": "Orbit tilt"
+ },
+ "frameWorkshop.fx.param.shadow/shadow-flames.height": {
+  "zh": "火焰高度",
+  "en": "Flame height"
+ },
+ "frameWorkshop.fx.param.shadow/shadow-flames.spread": {
+  "zh": "火舌间距",
+  "en": "Tongue spacing"
+ },
+ "frameWorkshop.fx.param.shadow/shadow-tendrils.tendrils": {
+  "zh": "触手数量",
+  "en": "Tendrils"
+ },
+ "frameWorkshop.fx.param.shadow/soul-drain.count": {
+  "zh": "灵魂数量",
+  "en": "Souls"
+ },
+ "frameWorkshop.fx.param.shadow/soul-drain.lines": {
+  "zh": "流线数量",
+  "en": "Funnel lines"
+ },
+ "frameWorkshop.fx.param.shadow/soul-drain.reach": {
+  "zh": "汲取距离",
+  "en": "Drain reach"
+ },
+ "frameWorkshop.fx.param.shadow/void-orb.arms": {
+  "zh": "旋臂数量",
+  "en": "Vortex arms"
+ },
+ "frameWorkshop.fx.param.shadow/void-orb.reach": {
+  "zh": "漩涡范围",
+  "en": "Vortex reach"
+ },
+ "frameWorkshop.fx.param.shafts": {
+  "zh": "光束数量",
+  "en": "Light shafts"
+ },
+ "frameWorkshop.fx.param.shards": {
+  "zh": "碎片数量",
+  "en": "Shards"
+ },
+ "frameWorkshop.fx.param.sheen": {
+  "zh": "反光颜色",
+  "en": "Sheen color"
+ },
+ "frameWorkshop.fx.param.shell": {
+  "zh": "弹壳颜色",
+  "en": "Shell color"
+ },
+ "frameWorkshop.fx.param.shift": {
+  "zh": "色散",
+  "en": "RGB shift"
+ },
+ "frameWorkshop.fx.param.size": {
+  "zh": "大小",
+  "en": "Size"
+ },
+ "frameWorkshop.fx.param.sky": {
+  "zh": "夜空颜色",
+  "en": "Sky color"
+ },
+ "frameWorkshop.fx.param.slant": {
+  "zh": "斜度",
+  "en": "Slant"
+ },
+ "frameWorkshop.fx.param.slats": {
+  "zh": "叶片数",
+  "en": "Slats"
+ },
+ "frameWorkshop.fx.param.smear": {
+  "zh": "拖影",
+  "en": "Smear"
+ },
+ "frameWorkshop.fx.param.smoke": {
+  "zh": "烟雾颜色",
+  "en": "Smoke color"
+ },
+ "frameWorkshop.fx.param.soil": {
+  "zh": "泥土颜色",
+  "en": "Soil color"
+ },
+ "frameWorkshop.fx.param.soul": {
+  "zh": "灵魂颜色",
+  "en": "Soul color"
+ },
+ "frameWorkshop.fx.param.source": {
+  "zh": "钟乳石",
+  "en": "Dripstone"
+ },
+ "frameWorkshop.fx.param.sparkcount": {
+  "zh": "火花数量",
+  "en": "Sparks"
+ },
+ "frameWorkshop.fx.param.sparks": {
+  "zh": "火花颜色",
+  "en": "Spark color"
+ },
+ "frameWorkshop.fx.param.spawn/dissolve-burn.height": {
+  "zh": "火焰高度",
+  "en": "Flame height"
+ },
+ "frameWorkshop.fx.param.spawn/egg-hatch.shards": {
+  "zh": "蛋壳碎块",
+  "en": "Shell pieces"
+ },
+ "frameWorkshop.fx.param.spawn/poof.count": {
+  "zh": "烟球数量",
+  "en": "Smoke puffs"
+ },
+ "frameWorkshop.fx.param.spawn/poof.size": {
+  "zh": "烟球大小",
+  "en": "Puff size"
+ },
+ "frameWorkshop.fx.param.spawn/shatter-death.spikes": {
+  "zh": "冰刺数量",
+  "en": "Ice spikes"
+ },
+ "frameWorkshop.fx.param.speckle": {
+  "zh": "斑点颜色",
+  "en": "Speckle color"
+ },
+ "frameWorkshop.fx.param.speed": {
+  "zh": "速度",
+  "en": "Speed"
+ },
+ "frameWorkshop.fx.param.spikes": {
+  "zh": "尖刺数量",
+  "en": "Spikes"
+ },
+ "frameWorkshop.fx.param.spin": {
+  "zh": "旋转速度",
+  "en": "Spin"
+ },
+ "frameWorkshop.fx.param.split": {
+  "zh": "故障色",
+  "en": "Glitch color"
+ },
+ "frameWorkshop.fx.param.spots": {
+  "zh": "斑纹颜色",
+  "en": "Spot color"
+ },
+ "frameWorkshop.fx.param.spread": {
+  "zh": "扩散",
+  "en": "Spread"
+ },
+ "frameWorkshop.fx.param.spring": {
+  "zh": "弹跳",
+  "en": "Bounce"
+ },
+ "frameWorkshop.fx.param.stagger": {
+  "zh": "错落",
+  "en": "Stagger"
+ },
+ "frameWorkshop.fx.param.stain": {
+  "zh": "侵蚀高度",
+  "en": "Corruption"
+ },
+ "frameWorkshop.fx.param.stars": {
+  "zh": "星星颜色",
+  "en": "Star color"
+ },
+ "frameWorkshop.fx.param.status/charmed.count": {
+  "zh": "爱心数量",
+  "en": "Hearts"
+ },
+ "frameWorkshop.fx.param.status/charmed.sparkcount": {
+  "zh": "闪光数量",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.fx.param.status/confused.count": {
+  "zh": "问号数量",
+  "en": "Question marks"
+ },
+ "frameWorkshop.fx.param.status/confused.size": {
+  "zh": "螺旋大小",
+  "en": "Spiral size"
+ },
+ "frameWorkshop.fx.param.status/confused.sparkcount": {
+  "zh": "闪光数量",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.fx.param.status/cursed.size": {
+  "zh": "烟团大小",
+  "en": "Puff size"
+ },
+ "frameWorkshop.fx.param.status/rage.lines": {
+  "zh": "怒气线数量",
+  "en": "Anger lines"
+ },
+ "frameWorkshop.fx.param.status/sleep.count": {
+  "zh": "Z 的数量",
+  "en": "Zs"
+ },
+ "frameWorkshop.fx.param.status/sleep.spread": {
+  "zh": "漂移幅度",
+  "en": "Drift"
+ },
+ "frameWorkshop.fx.param.status/slowed.radius": {
+  "zh": "表盘半径",
+  "en": "Clock radius"
+ },
+ "frameWorkshop.fx.param.status/stunned.count": {
+  "zh": "环绕数量",
+  "en": "Orbiters"
+ },
+ "frameWorkshop.fx.param.status/stunned.sparkcount": {
+  "zh": "闪光数量",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.fx.param.steam": {
+  "zh": "蒸汽颜色",
+  "en": "Steam color"
+ },
+ "frameWorkshop.fx.param.steel": {
+  "zh": "钢铁颜色",
+  "en": "Steel color"
+ },
+ "frameWorkshop.fx.param.stem": {
+  "zh": "菌柄颜色",
+  "en": "Stem color"
+ },
+ "frameWorkshop.fx.param.stone": {
+  "zh": "碎石颜色",
+  "en": "Rubble color"
+ },
+ "frameWorkshop.fx.param.strands": {
+  "zh": "光丝数量",
+  "en": "Strands"
+ },
+ "frameWorkshop.fx.param.stripe": {
+  "zh": "条纹颜色",
+  "en": "Stripe color"
+ },
+ "frameWorkshop.fx.param.sway": {
+  "zh": "摇摆",
+  "en": "Sway"
+ },
+ "frameWorkshop.fx.param.swirl": {
+  "zh": "螺旋",
+  "en": "Swirl"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.gate": {
+  "zh": "出现方式",
+  "en": "Comes out of"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.gatecolor": {
+  "zh": "门颜色",
+  "en": "Gate colour"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.gatesize": {
+  "zh": "门大小（1=原尺寸）",
+  "en": "Gate size (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.motes": {
+  "zh": "粒子数量",
+  "en": "Gate particles"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.reach": {
+  "zh": "射程",
+  "en": "Reach"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.runes": {
+  "zh": "符文数（法阵）",
+  "en": "Runes (circles)"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.speed": {
+  "zh": "速度",
+  "en": "Speed"
+ },
+ "frameWorkshop.fx.param.swords/flying-sword.spin": {
+  "zh": "旋转速度",
+  "en": "Gate spin"
+ },
+ "frameWorkshop.fx.param.swords/giant-slash.impact": {
+  "zh": "落地特效",
+  "en": "Impact"
+ },
+ "frameWorkshop.fx.param.swords/giant-slash.radius": {
+  "zh": "冲击范围",
+  "en": "Impact range"
+ },
+ "frameWorkshop.fx.param.swords/giant-slash.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sky-sword.impact": {
+  "zh": "落地特效",
+  "en": "Impact"
+ },
+ "frameWorkshop.fx.param.swords/sky-sword.radius": {
+  "zh": "冲击范围",
+  "en": "Impact range"
+ },
+ "frameWorkshop.fx.param.swords/sky-sword.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.gate": {
+  "zh": "出现方式",
+  "en": "Comes out of"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.gatecolor": {
+  "zh": "门颜色",
+  "en": "Gate colour"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.gatesize": {
+  "zh": "门大小（1=原尺寸）",
+  "en": "Gate size (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.motes": {
+  "zh": "粒子数量",
+  "en": "Gate particles"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.portals": {
+  "zh": "传送门数量",
+  "en": "Portals"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.rate": {
+  "zh": "发射频率",
+  "en": "Fire rate"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.runes": {
+  "zh": "符文数（法阵）",
+  "en": "Runes (circles)"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.spin": {
+  "zh": "旋转速度",
+  "en": "Gate spin"
+ },
+ "frameWorkshop.fx.param.swords/sword-gate.spread": {
+  "zh": "扇面高度",
+  "en": "Fan height"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.count": {
+  "zh": "飞剑数量",
+  "en": "Swords"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.gate": {
+  "zh": "下方法阵",
+  "en": "Under the ring"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.gate.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.gatecolor": {
+  "zh": "法阵颜色",
+  "en": "Circle colour"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.gatesize": {
+  "zh": "法阵大小（1=原尺寸）",
+  "en": "Circle size (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.height": {
+  "zh": "悬浮高度",
+  "en": "Hover height"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.motes": {
+  "zh": "粒子数量",
+  "en": "Particles"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.radius": {
+  "zh": "环绕范围",
+  "en": "Ring size"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.runes": {
+  "zh": "符文数",
+  "en": "Runes"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.speed": {
+  "zh": "旋转速度（圈/2秒）",
+  "en": "Orbit speed (turns / 2 s)"
+ },
+ "frameWorkshop.fx.param.swords/sword-orbit.spin": {
+  "zh": "法阵转速",
+  "en": "Circle spin"
+ },
+ "frameWorkshop.fx.param.swords/sword-rain.count": {
+  "zh": "飞剑数量",
+  "en": "Swords"
+ },
+ "frameWorkshop.fx.param.swords/sword-rain.impact": {
+  "zh": "落地特效",
+  "en": "Impact"
+ },
+ "frameWorkshop.fx.param.swords/sword-rain.radius": {
+  "zh": "覆盖范围",
+  "en": "Area"
+ },
+ "frameWorkshop.fx.param.swords/sword-rain.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-rain.speed": {
+  "zh": "下落速度",
+  "en": "Fall speed"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.count": {
+  "zh": "飞剑数量",
+  "en": "Swords"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.gatecolor": {
+  "zh": "门颜色",
+  "en": "Gate colour"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.gatesize": {
+  "zh": "门大小（1=原尺寸）",
+  "en": "Gate size (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.height": {
+  "zh": "升起高度",
+  "en": "Rise height"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.motes": {
+  "zh": "粒子数量",
+  "en": "Gate particles"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.runes": {
+  "zh": "符文数（法阵）",
+  "en": "Runes (circles)"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.spin": {
+  "zh": "旋转速度",
+  "en": "Gate spin"
+ },
+ "frameWorkshop.fx.param.swords/sword-rise.spread": {
+  "zh": "队列宽度",
+  "en": "Row width"
+ },
+ "frameWorkshop.fx.param.swords/sword-volley.count": {
+  "zh": "飞剑数量",
+  "en": "Swords"
+ },
+ "frameWorkshop.fx.param.swords/sword-volley.scale": {
+  "zh": "飞剑缩放（1=原尺寸）",
+  "en": "Sword scale (1 = original)"
+ },
+ "frameWorkshop.fx.param.swords/sword-volley.speed": {
+  "zh": "速度",
+  "en": "Speed"
+ },
+ "frameWorkshop.fx.param.swords/sword-volley.spread": {
+  "zh": "上下分布",
+  "en": "Vertical spread"
+ },
+ "frameWorkshop.fx.param.teeth": {
+  "zh": "锯齿数量",
+  "en": "Teeth"
+ },
+ "frameWorkshop.fx.param.tendrils": {
+  "zh": "电弧数量",
+  "en": "Arcs"
+ },
+ "frameWorkshop.fx.param.thickness": {
+  "zh": "粗细",
+  "en": "Thickness"
+ },
+ "frameWorkshop.fx.param.thorn": {
+  "zh": "尖刺颜色",
+  "en": "Thorn color"
+ },
+ "frameWorkshop.fx.param.ticks": {
+  "zh": "跳动次数",
+  "en": "Ticks"
+ },
+ "frameWorkshop.fx.param.tilt": {
+  "zh": "倾角",
+  "en": "Tilt"
+ },
+ "frameWorkshop.fx.param.tips": {
+  "zh": "尾焰颜色",
+  "en": "Tip color"
+ },
+ "frameWorkshop.fx.param.to": {
+  "zh": "结束值",
+  "en": "End value"
+ },
+ "frameWorkshop.fx.param.trail": {
+  "zh": "尾迹长度",
+  "en": "Trail length"
+ },
+ "frameWorkshop.fx.param.transitions/blinds.dust": {
+  "zh": "浮尘量",
+  "en": "Dust"
+ },
+ "frameWorkshop.fx.param.transitions/burn-away.height": {
+  "zh": "火舌高度",
+  "en": "Flame height"
+ },
+ "frameWorkshop.fx.param.transitions/crt-off.power": {
+  "zh": "亮度",
+  "en": "Brightness"
+ },
+ "frameWorkshop.fx.param.transitions/glitch-wipe.lines": {
+  "zh": "碎线数量",
+  "en": "Data lines"
+ },
+ "frameWorkshop.fx.param.transitions/glitch-wipe.size": {
+  "zh": "条带粗细",
+  "en": "Band size"
+ },
+ "frameWorkshop.fx.param.transitions/iris.width": {
+  "zh": "边框宽度",
+  "en": "Border width"
+ },
+ "frameWorkshop.fx.param.transitions/pixel-dissolve.dust": {
+  "zh": "像素尘",
+  "en": "Pixel dust"
+ },
+ "frameWorkshop.fx.param.transitions/slash-wipe.density": {
+  "zh": "火花密度",
+  "en": "Spark density"
+ },
+ "frameWorkshop.fx.param.transitions/star-iris.spikes": {
+  "zh": "角数",
+  "en": "Points"
+ },
+ "frameWorkshop.fx.param.transitions/star-iris.width": {
+  "zh": "金边宽度",
+  "en": "Rim width"
+ },
+ "frameWorkshop.fx.param.ui/achievement.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.ui/coin-collect.count": {
+  "zh": "收集金币数",
+  "en": "Coins collected"
+ },
+ "frameWorkshop.fx.param.ui/coin-collect.from": {
+  "zh": "起始总数",
+  "en": "Starting total"
+ },
+ "frameWorkshop.fx.param.ui/combo-counter.count": {
+  "zh": "连击数",
+  "en": "Combo number"
+ },
+ "frameWorkshop.fx.param.ui/confetti.count": {
+  "zh": "纸屑数量",
+  "en": "Confetti"
+ },
+ "frameWorkshop.fx.param.ui/countdown.from": {
+  "zh": "起始数字",
+  "en": "Count from"
+ },
+ "frameWorkshop.fx.param.ui/crit-number.tips": {
+  "zh": "尖角数量",
+  "en": "Burst tips"
+ },
+ "frameWorkshop.fx.param.ui/health-bar-hit.from": {
+  "zh": "扣减前血量",
+  "en": "Health before"
+ },
+ "frameWorkshop.fx.param.ui/health-bar-hit.to": {
+  "zh": "扣减后血量",
+  "en": "Health after"
+ },
+ "frameWorkshop.fx.param.ui/quest-complete.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.upper": {
+  "zh": "上层光带颜色",
+  "en": "Upper band color"
+ },
+ "frameWorkshop.fx.param.wander": {
+  "zh": "游荡",
+  "en": "Wander"
+ },
+ "frameWorkshop.fx.param.warm": {
+  "zh": "闪光颜色",
+  "en": "Flash color"
+ },
+ "frameWorkshop.fx.param.water/bubbles.height": {
+  "zh": "水深",
+  "en": "Water depth"
+ },
+ "frameWorkshop.fx.param.water/bubbles.motes": {
+  "zh": "悬浮颗粒",
+  "en": "Particles"
+ },
+ "frameWorkshop.fx.param.water/fountain.count": {
+  "zh": "水流数量",
+  "en": "Water arcs"
+ },
+ "frameWorkshop.fx.param.water/fountain.motes": {
+  "zh": "水雾量",
+  "en": "Mist"
+ },
+ "frameWorkshop.fx.param.water/rain-splash.count": {
+  "zh": "雨滴数量",
+  "en": "Raindrops"
+ },
+ "frameWorkshop.fx.param.water/rain-splash.drops": {
+  "zh": "细雨数量",
+  "en": "Drizzle"
+ },
+ "frameWorkshop.fx.param.water/ripples.rings": {
+  "zh": "波纹圈数",
+  "en": "Rings"
+ },
+ "frameWorkshop.fx.param.water/splash.spikes": {
+  "zh": "水花数量",
+  "en": "Crown spikes"
+ },
+ "frameWorkshop.fx.param.water/splash.stone": {
+  "zh": "落石",
+  "en": "Falling stone"
+ },
+ "frameWorkshop.fx.param.water/water-orb.motes": {
+  "zh": "环绕水珠",
+  "en": "Orbiting drops"
+ },
+ "frameWorkshop.fx.param.water/waterfall.height": {
+  "zh": "落差",
+  "en": "Drop height"
+ },
+ "frameWorkshop.fx.param.water/wave-crash.height": {
+  "zh": "浪高",
+  "en": "Wave height"
+ },
+ "frameWorkshop.fx.param.water/whirlpool.count": {
+  "zh": "泡沫数量",
+  "en": "Foam flecks"
+ },
+ "frameWorkshop.fx.param.waves": {
+  "zh": "波数",
+  "en": "Waves"
+ },
+ "frameWorkshop.fx.param.wax": {
+  "zh": "蜡体颜色",
+  "en": "Wax color"
+ },
+ "frameWorkshop.fx.param.weather/aurora.power": {
+  "zh": "亮度",
+  "en": "Brightness"
+ },
+ "frameWorkshop.fx.param.weather/aurora.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.weather/cherry-blossoms.count": {
+  "zh": "花朵数量",
+  "en": "Blossoms"
+ },
+ "frameWorkshop.fx.param.weather/cherry-blossoms.wind": {
+  "zh": "风力",
+  "en": "Wind"
+ },
+ "frameWorkshop.fx.param.weather/falling-leaves.wind": {
+  "zh": "风力",
+  "en": "Wind"
+ },
+ "frameWorkshop.fx.param.weather/fireflies.count": {
+  "zh": "萤火虫数量",
+  "en": "Fireflies"
+ },
+ "frameWorkshop.fx.param.weather/god-rays.power": {
+  "zh": "亮度",
+  "en": "Brightness"
+ },
+ "frameWorkshop.fx.param.weather/rain.wind": {
+  "zh": "风力",
+  "en": "Wind"
+ },
+ "frameWorkshop.fx.param.weather/shooting-stars.stars": {
+  "zh": "星星数量",
+  "en": "Stars"
+ },
+ "frameWorkshop.fx.param.weather/snow.wind": {
+  "zh": "风力",
+  "en": "Wind"
+ },
+ "frameWorkshop.fx.param.weather/storm.wind": {
+  "zh": "风力",
+  "en": "Wind"
+ },
+ "frameWorkshop.fx.param.width": {
+  "zh": "宽度",
+  "en": "Width"
+ },
+ "frameWorkshop.fx.param.wind": {
+  "zh": "风痕颜色",
+  "en": "Wind streak color"
+ },
+ "frameWorkshop.fx.param.wisps": {
+  "zh": "光团数量",
+  "en": "Wisps"
+ },
+ "frameWorkshop.fx.param.wobble": {
+  "zh": "摆动幅度",
+  "en": "Wobble"
+ },
+ "frameWorkshop.fx.param.wood": {
+  "zh": "木材颜色",
+  "en": "Wood color"
+ },
+ "frameWorkshop.fx.param.writhe": {
+  "zh": "扭动",
+  "en": "Writhe"
+ },
+ "frameWorkshop.fx.params": {
+  "zh": "特效参数",
+  "en": "Effect settings"
+ },
+ "frameWorkshop.fx.pixelStyle": {
+  "zh": "像素风格",
+  "en": "Pixel style"
+ },
+ "frameWorkshop.fx.pixelStyleHint": {
+  "zh": "用抖动点阵代替半透明",
+  "en": "Ordered dither instead of soft transparency"
+ },
+ "frameWorkshop.fx.remove": {
+  "zh": "删除图层",
+  "en": "Delete layer"
+ },
+ "frameWorkshop.fx.rendering": {
+  "zh": "生成中…",
+  "en": "Generating…"
+ },
+ "frameWorkshop.fx.replace": {
+  "zh": "更换",
+  "en": "Change"
+ },
+ "frameWorkshop.fx.reroll": {
+  "zh": "换一种随机效果",
+  "en": "Another variation"
+ },
+ "frameWorkshop.fx.resetParams": {
+  "zh": "恢复默认参数",
+  "en": "Reset to defaults"
+ },
+ "frameWorkshop.fx.scale": {
+  "zh": "缩放",
+  "en": "Scale"
+ },
+ "frameWorkshop.fx.seed": {
+  "zh": "随机种子",
+  "en": "Seed"
+ },
+ "frameWorkshop.fx.stopRendering": {
+  "zh": "停止",
+  "en": "Stop"
+ },
+ "frameWorkshop.fx.stopRenderingHint": {
+  "zh": "停止生成。图层保留之前的帧，修改任意参数会重新生成。",
+  "en": "Stop generating. The layer keeps its previous frames; change any setting to generate again."
+ },
+ "frameWorkshop.fx.target": {
+  "zh": "跟随图层",
+  "en": "Follow layer"
+ },
+ "frameWorkshop.fx.timing": {
+  "zh": "时间",
+  "en": "Timing"
+ },
+ "frameWorkshop.fx.totalTime": {
+  "zh": "时长 {{seconds}} 秒",
+  "en": "Lasts {{seconds}} s"
+ },
+ "frameWorkshop.godotFx.bakedEffect": {
+  "zh": "{{name}} · 随角色帧导出",
+  "en": "{{name}} · Baked into character frames"
+ },
+ "frameWorkshop.godotFx.body": {
+  "zh": "图层特效会合成到角色帧。可以另外勾选在 Godot 中按名称播放的特效。",
+  "en": "Layer effects are included in the character frames. Choose any effects you want to play by name in Godot."
+ },
+ "frameWorkshop.godotFx.cancel": {
+  "zh": "取消",
+  "en": "Cancel"
+ },
+ "frameWorkshop.godotFx.done": {
+  "zh": "Godot 工程已导出。{{bakedCount}} 个图层特效随角色帧导出，{{count}} 个特效可按名称播放。",
+  "en": "Godot project exported. Baked layer effects: {{bakedCount}}. Effects playable by name: {{count}}."
+ },
+ "frameWorkshop.godotFx.duplicate": {
+  "zh": "名字不能重复。",
+  "en": "Names must be unique."
+ },
+ "frameWorkshop.godotFx.effects": {
+  "zh": "可按名称播放的特效",
+  "en": "Effects playable by name"
+ },
+ "frameWorkshop.godotFx.export": {
+  "zh": "导出工程",
+  "en": "Export project"
+ },
+ "frameWorkshop.godotFx.frameCount": {
+  "zh": "{{count}} 帧",
+  "en": "{{count}} frames"
+ },
+ "frameWorkshop.godotFx.name": {
+  "zh": "游戏内名字",
+  "en": "Name in game"
+ },
+ "frameWorkshop.godotFx.nameHint": {
+  "zh": "名字只能用小写字母、数字和下划线。",
+  "en": "Names: lowercase letters, digits and underscores."
+ },
+ "frameWorkshop.godotFx.noCharacter": {
+  "zh": "至少勾选一个序列帧作为角色。",
+  "en": "Choose at least one frame sequence as the character."
+ },
+ "frameWorkshop.godotFx.none": {
+  "zh": "所选序列帧没有包含特效。",
+  "en": "No effects are included with the selected sequences."
+ },
+ "frameWorkshop.godotFx.sequences": {
+  "zh": "序列帧（合成为角色动画）",
+  "en": "Frame sequences (baked as the character)"
+ },
+ "frameWorkshop.godotFx.title": {
+  "zh": "导出 Godot 代码驱动特效",
+  "en": "Export Godot code-driven effects"
+ },
+ "frameWorkshop.group.pickColor": {
+  "zh": "分组颜色",
+  "en": "Group color"
+ },
+ "frameWorkshop.group.remove": {
+  "zh": "取消分组",
+  "en": "Ungroup"
+ },
+ "frameWorkshop.group.select": {
+  "zh": "选择分组",
+  "en": "Select group"
+ },
+ "frameWorkshop.group.set": {
+  "zh": "设置分组",
+  "en": "Group"
+ },
+ "frameWorkshop.help": {
+  "zh": "快捷键",
+  "en": "Shortcuts"
+ },
+ "frameWorkshop.imageSequenceName": {
+  "zh": "图片序列",
+  "en": "Image sequence"
+ },
+ "frameWorkshop.import.empty": {
+  "zh": "当前画布没有可导入的图片或帧动画。",
+  "en": "There are no images or frame animations on this canvas."
+ },
+ "frameWorkshop.import.hint": {
+  "zh": "从画布选择图片或帧动画，也可以导入本地文件。",
+  "en": "Choose an image or frame animation from the canvas, or select a local file."
+ },
+ "frameWorkshop.import.local": {
+  "zh": "从本地导入",
+  "en": "From files"
+ },
+ "frameWorkshop.import.title": {
+  "zh": "导入图层",
+  "en": "Import layer"
+ },
+ "frameWorkshop.layer.hide": {
+  "zh": "隐藏图层",
+  "en": "Hide layer"
+ },
+ "frameWorkshop.layer.reorderHint": {
+  "zh": "拖动图层调整顺序，上方的图层在最前。同一图层下的图层特效从上到下依次叠加（发光始终最后）",
+  "en": "Drag layers to reorder; the top layer is in front. Layer effects on a layer apply top to bottom (glow always last)"
+ },
+ "frameWorkshop.layer.show": {
+  "zh": "显示图层",
+  "en": "Show layer"
+ },
+ "frameWorkshop.layerFx.bake": {
+  "zh": "合并到图层",
+  "en": "Merge into layer"
+ },
+ "frameWorkshop.layerFx.bakeChainHint": {
+  "zh": "图层特效按顺序叠加，请先合并它上面的特效",
+  "en": "Layer effects apply in order: merge the ones above this one first"
+ },
+ "frameWorkshop.layerFx.bakeHint": {
+  "zh": "把结果写进图层的帧里，并移除这个特效",
+  "en": "Write the result into the layer's frames and remove the effect"
+ },
+ "frameWorkshop.layerFx.cycles": {
+  "zh": "循环次数",
+  "en": "Cycles"
+ },
+ "frameWorkshop.layerFx.from": {
+  "zh": "起始帧",
+  "en": "Start frame"
+ },
+ "frameWorkshop.layerFx.fromHere": {
+  "zh": "从当前帧开始",
+  "en": "Start here"
+ },
+ "frameWorkshop.layerFx.group.appear": {
+  "zh": "出现",
+  "en": "Appear"
+ },
+ "frameWorkshop.layerFx.group.status": {
+  "zh": "状态",
+  "en": "Status"
+ },
+ "frameWorkshop.layerFx.group.stylize": {
+  "zh": "风格化",
+  "en": "Stylize"
+ },
+ "frameWorkshop.layerFx.group.vanish": {
+  "zh": "消失",
+  "en": "Vanish"
+ },
+ "frameWorkshop.layerFx.hold": {
+  "zh": "保持消失",
+  "en": "Stay gone"
+ },
+ "frameWorkshop.layerFx.holdHint": {
+  "zh": "结束之后的帧保持空白，不会突然变回来",
+  "en": "Frames past the end stay empty instead of popping back"
+ },
+ "frameWorkshop.layerFx.item.beam-out": {
+  "zh": "光柱传送",
+  "en": "Beam out"
+ },
+ "frameWorkshop.layerFx.item.beam-out.desc": {
+  "zh": "竖条被拉向上方，融入光柱后消失。",
+  "en": "Slices stretch up into a column of light and vanish."
+ },
+ "frameWorkshop.layerFx.item.burn": {
+  "zh": "燃烧成灰",
+  "en": "Burn to ash"
+ },
+ "frameWorkshop.layerFx.item.burn.desc": {
+  "zh": "火线烧过后炭化，随后碎成灰烬并升起火星。",
+  "en": "A fire front chars the image, then it crumbles with rising sparks."
+ },
+ "frameWorkshop.layerFx.item.burning": {
+  "zh": "着火",
+  "en": "On fire"
+ },
+ "frameWorkshop.layerFx.item.burning.desc": {
+  "zh": "火焰从上方边缘窜起，并飘出火星。",
+  "en": "Flames lick up from the top edges with drifting embers."
+ },
+ "frameWorkshop.layerFx.item.comet-flame": {
+  "zh": "拖尾火焰",
+  "en": "Comet flame"
+ },
+ "frameWorkshop.layerFx.item.comet-flame.desc": {
+  "zh": "物体裹着模拟火焰飞行，火焰朝运动反方向拖出，并带火星。",
+  "en": "The layer flies wrapped in simulated fire that streams back from its heading, with sparks."
+ },
+ "frameWorkshop.layerFx.item.disintegrate": {
+  "zh": "风化消散",
+  "en": "Disintegrate"
+ },
+ "frameWorkshop.layerFx.item.disintegrate.desc": {
+  "zh": "像素从一侧剥离，随风化作尘埃飘散。",
+  "en": "Pixels peel off one side and blow away as dust."
+ },
+ "frameWorkshop.layerFx.item.dissolve": {
+  "zh": "溶解",
+  "en": "Dissolve"
+ },
+ "frameWorkshop.layerFx.item.dissolve.desc": {
+  "zh": "沿噪点图案烧蚀消失，边缘带高亮热边。",
+  "en": "Burns away through a noise pattern with a glowing hot edge."
+ },
+ "frameWorkshop.layerFx.item.electrify": {
+  "zh": "触电",
+  "en": "Electrify"
+ },
+ "frameWorkshop.layerFx.item.electrify.desc": {
+  "zh": "电弧沿轮廓游走，并不时闪现电击。",
+  "en": "Arcs crawl around the outline with flashing strikes."
+ },
+ "frameWorkshop.layerFx.item.fade-dither": {
+  "zh": "抖动淡出",
+  "en": "Dither fade"
+ },
+ "frameWorkshop.layerFx.item.fade-dither.desc": {
+  "zh": "用清晰的点阵图案淡出，不产生半透明。",
+  "en": "Fades with a crisp dot pattern instead of transparency."
+ },
+ "frameWorkshop.layerFx.item.freeze": {
+  "zh": "冰冻",
+  "en": "Freeze"
+ },
+ "frameWorkshop.layerFx.item.freeze.desc": {
+  "zh": "冰层逐渐覆盖，结出霜花、冰柱并闪光。",
+  "en": "Ice creeps over the image with frost, icicles and glints."
+ },
+ "frameWorkshop.layerFx.item.glitch": {
+  "zh": "故障干扰",
+  "en": "Glitch"
+ },
+ "frameWorkshop.layerFx.item.glitch.desc": {
+  "zh": "间歇出现的行错位、色边和块状错位。",
+  "en": "Torn rows, color fringes and displaced blocks in bursts."
+ },
+ "frameWorkshop.layerFx.item.glow": {
+  "zh": "发光",
+  "en": "Glow"
+ },
+ "frameWorkshop.layerFx.item.glow.desc": {
+  "zh": "亮部按自身颜色发光，中心过曝更炽热，本体更有体积感。",
+  "en": "Bright parts emit light in their own colour, with a hot core and more depth."
+ },
+ "frameWorkshop.layerFx.item.hit-flash": {
+  "zh": "受击闪白",
+  "en": "Hit flash"
+ },
+ "frameWorkshop.layerFx.item.hit-flash.desc": {
+  "zh": "以纯色闪烁，并带轻微的击退抖动。",
+  "en": "Blinks in a flat color with a small knockback shake."
+ },
+ "frameWorkshop.layerFx.item.hologram": {
+  "zh": "全息投影",
+  "en": "Hologram"
+ },
+ "frameWorkshop.layerFx.item.hologram.desc": {
+  "zh": "带色调的透明扫描线，伴随闪烁和扫光。",
+  "en": "Tinted see-through scanlines with flicker and a sweep."
+ },
+ "frameWorkshop.layerFx.item.materialize": {
+  "zh": "扫描显现",
+  "en": "Materialize"
+ },
+ "frameWorkshop.layerFx.item.materialize.desc": {
+  "zh": "先勾出轮廓，再由扫描线逐行填充成形。",
+  "en": "An outline is drawn, then a scan line fills the image in."
+ },
+ "frameWorkshop.layerFx.item.melt": {
+  "zh": "融化",
+  "en": "Melt"
+ },
+ "frameWorkshop.layerFx.item.melt.desc": {
+  "zh": "向下垂落滴淌，化成一滩保留原色的液体。",
+  "en": "Sags and drips down into a puddle that keeps its colors."
+ },
+ "frameWorkshop.layerFx.item.outline-glow": {
+  "zh": "描边发光",
+  "en": "Outline glow"
+ },
+ "frameWorkshop.layerFx.item.outline-glow.desc": {
+  "zh": "脉动的像素描边，外圈带点阵光晕。",
+  "en": "A pulsing pixel outline with a dithered halo."
+ },
+ "frameWorkshop.layerFx.item.petrify": {
+  "zh": "石化",
+  "en": "Petrify"
+ },
+ "frameWorkshop.layerFx.item.petrify.desc": {
+  "zh": "从一侧开始逐渐变成带裂纹的石像。",
+  "en": "Turns to cracked stone, spreading from one side."
+ },
+ "frameWorkshop.layerFx.item.pixelate-out": {
+  "zh": "马赛克消失",
+  "en": "Pixelate out"
+ },
+ "frameWorkshop.layerFx.item.pixelate-out.desc": {
+  "zh": "先变成越来越大的马赛克方块，再逐块弹掉。",
+  "en": "Turns into growing mosaic blocks that pop away."
+ },
+ "frameWorkshop.layerFx.item.poison": {
+  "zh": "中毒",
+  "en": "Poison"
+ },
+ "frameWorkshop.layerFx.item.poison.desc": {
+  "zh": "病态的色调脉动，气泡上升、毒液滴落。",
+  "en": "A sickly tint pulses while bubbles rise and drops fall."
+ },
+ "frameWorkshop.layerFx.item.pop-in": {
+  "zh": "弹出登场",
+  "en": "Pop in"
+ },
+ "frameWorkshop.layerFx.item.pop-in.desc": {
+  "zh": "伴随闪光和星点从地面弹出。",
+  "en": "Springs up from the ground in a flash with sparkles."
+ },
+ "frameWorkshop.layerFx.item.sand-fall": {
+  "zh": "沙化坠落",
+  "en": "Sand fall"
+ },
+ "frameWorkshop.layerFx.item.sand-fall.desc": {
+  "zh": "像素像沙粒一样垂直落下并堆成沙堆。",
+  "en": "Pixels fall straight down like sand and pile up."
+ },
+ "frameWorkshop.layerFx.item.shatter": {
+  "zh": "碎裂",
+  "en": "Shatter"
+ },
+ "frameWorkshop.layerFx.item.shatter.desc": {
+  "zh": "先出现裂纹，再碎成旋转飞散、受重力下落的碎片。",
+  "en": "Cracks, then breaks into shards that spin away and fall."
+ },
+ "frameWorkshop.layerFx.item.shiver": {
+  "zh": "颤抖",
+  "en": "Shiver"
+ },
+ "frameWorkshop.layerFx.item.shiver.desc": {
+  "zh": "原地发抖，身旁带颤动标记。",
+  "en": "Trembles in place with small tremble marks."
+ },
+ "frameWorkshop.layerFx.item.shrink-pop": {
+  "zh": "收缩消失",
+  "en": "Shrink pop"
+ },
+ "frameWorkshop.layerFx.item.shrink-pop.desc": {
+  "zh": "被挤成一道光线，随后闪一下消失。",
+  "en": "Squeezes into a line of light, then pops with a glint."
+ },
+ "frameWorkshop.layerFx.option.axis.both": {
+  "zh": "任意",
+  "en": "Both"
+ },
+ "frameWorkshop.layerFx.option.axis.x": {
+  "zh": "水平",
+  "en": "Horizontal"
+ },
+ "frameWorkshop.layerFx.option.axis.y": {
+  "zh": "垂直",
+  "en": "Vertical"
+ },
+ "frameWorkshop.layerFx.option.direction.down": {
+  "zh": "向下",
+  "en": "Downward"
+ },
+ "frameWorkshop.layerFx.option.direction.left": {
+  "zh": "向左",
+  "en": "Leftward"
+ },
+ "frameWorkshop.layerFx.option.direction.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.layerFx.option.direction.right": {
+  "zh": "向右",
+  "en": "Rightward"
+ },
+ "frameWorkshop.layerFx.option.direction.up": {
+  "zh": "向上",
+  "en": "Upward"
+ },
+ "frameWorkshop.layerFx.option.halo.pixel": {
+  "zh": "像素色阶",
+  "en": "Pixel bands"
+ },
+ "frameWorkshop.layerFx.option.halo.soft": {
+  "zh": "柔光",
+  "en": "Soft"
+ },
+ "frameWorkshop.layerFx.option.look.normal": {
+  "zh": "标准",
+  "en": "Standard"
+ },
+ "frameWorkshop.layerFx.option.look.strong": {
+  "zh": "强烈",
+  "en": "Strong"
+ },
+ "frameWorkshop.layerFx.option.look.subtle": {
+  "zh": "克制",
+  "en": "Subtle"
+ },
+ "frameWorkshop.layerFx.option.pattern.bayer": {
+  "zh": "网格",
+  "en": "Grid"
+ },
+ "frameWorkshop.layerFx.option.pattern.lines": {
+  "zh": "线条",
+  "en": "Lines"
+ },
+ "frameWorkshop.layerFx.option.pattern.noise": {
+  "zh": "噪点",
+  "en": "Noise"
+ },
+ "frameWorkshop.layerFx.param.amount": {
+  "zh": "强度",
+  "en": "Amount"
+ },
+ "frameWorkshop.layerFx.param.amplitude": {
+  "zh": "幅度",
+  "en": "Amplitude"
+ },
+ "frameWorkshop.layerFx.param.angle": {
+  "zh": "风向",
+  "en": "Wind angle"
+ },
+ "frameWorkshop.layerFx.param.arcs": {
+  "zh": "电弧数",
+  "en": "Arcs"
+ },
+ "frameWorkshop.layerFx.param.axis": {
+  "zh": "方向轴",
+  "en": "Axis"
+ },
+ "frameWorkshop.layerFx.param.band": {
+  "zh": "发光带",
+  "en": "Glow band"
+ },
+ "frameWorkshop.layerFx.param.beam": {
+  "zh": "光柱",
+  "en": "Light column"
+ },
+ "frameWorkshop.layerFx.param.blockSize": {
+  "zh": "方块大小",
+  "en": "Block size"
+ },
+ "frameWorkshop.layerFx.param.blocks": {
+  "zh": "错位块",
+  "en": "Displaced blocks"
+ },
+ "frameWorkshop.layerFx.param.bubbles": {
+  "zh": "气泡数",
+  "en": "Bubbles"
+ },
+ "frameWorkshop.layerFx.param.cell": {
+  "zh": "点大小",
+  "en": "Dot size"
+ },
+ "frameWorkshop.layerFx.param.charring": {
+  "zh": "炭化范围",
+  "en": "Charring"
+ },
+ "frameWorkshop.layerFx.param.color": {
+  "zh": "颜色",
+  "en": "Color"
+ },
+ "frameWorkshop.layerFx.param.cracks": {
+  "zh": "裂纹数",
+  "en": "Cracks"
+ },
+ "frameWorkshop.layerFx.param.cycles": {
+  "zh": "跳动次数",
+  "en": "Flicker cycles"
+ },
+ "frameWorkshop.layerFx.param.density": {
+  "zh": "密度",
+  "en": "Density"
+ },
+ "frameWorkshop.layerFx.param.direction": {
+  "zh": "方向",
+  "en": "Direction"
+ },
+ "frameWorkshop.layerFx.param.dripLength": {
+  "zh": "滴落长度",
+  "en": "Drip length"
+ },
+ "frameWorkshop.layerFx.param.drips": {
+  "zh": "滴落",
+  "en": "Drips"
+ },
+ "frameWorkshop.layerFx.param.dust": {
+  "zh": "粉尘",
+  "en": "Dust"
+ },
+ "frameWorkshop.layerFx.param.duty": {
+  "zh": "闪烁占比",
+  "en": "Flash length"
+ },
+ "frameWorkshop.layerFx.param.edgeWidth": {
+  "zh": "边缘宽度",
+  "en": "Edge width"
+ },
+ "frameWorkshop.layerFx.param.embers": {
+  "zh": "火星",
+  "en": "Embers"
+ },
+ "frameWorkshop.layerFx.param.fade": {
+  "zh": "碎片淡出",
+  "en": "Fade shards"
+ },
+ "frameWorkshop.layerFx.param.flameSize": {
+  "zh": "火焰大小",
+  "en": "Flame size"
+ },
+ "frameWorkshop.layerFx.param.flash": {
+  "zh": "闪光",
+  "en": "Flash"
+ },
+ "frameWorkshop.layerFx.param.flashes": {
+  "zh": "闪烁次数",
+  "en": "Flashes"
+ },
+ "frameWorkshop.layerFx.param.flicker": {
+  "zh": "闪烁",
+  "en": "Flicker"
+ },
+ "frameWorkshop.layerFx.param.force": {
+  "zh": "冲击力",
+  "en": "Force"
+ },
+ "frameWorkshop.layerFx.param.frost": {
+  "zh": "霜花",
+  "en": "Frost"
+ },
+ "frameWorkshop.layerFx.param.glints": {
+  "zh": "闪光点",
+  "en": "Glints"
+ },
+ "frameWorkshop.layerFx.param.glow": {
+  "zh": "光晕大小",
+  "en": "Glow size"
+ },
+ "frameWorkshop.layerFx.param.glowAmount": {
+  "zh": "发光强度",
+  "en": "Glow"
+ },
+ "frameWorkshop.layerFx.param.grain": {
+  "zh": "颗粒大小",
+  "en": "Grain size"
+ },
+ "frameWorkshop.layerFx.param.gravity": {
+  "zh": "重力",
+  "en": "Gravity"
+ },
+ "frameWorkshop.layerFx.param.grit": {
+  "zh": "粗糙度",
+  "en": "Grit"
+ },
+ "frameWorkshop.layerFx.param.halo": {
+  "zh": "光晕",
+  "en": "Halo"
+ },
+ "frameWorkshop.layerFx.param.heading": {
+  "zh": "运动方向",
+  "en": "Heading"
+ },
+ "frameWorkshop.layerFx.param.height": {
+  "zh": "高度",
+  "en": "Height"
+ },
+ "frameWorkshop.layerFx.param.icicles": {
+  "zh": "冰柱长度",
+  "en": "Icicle length"
+ },
+ "frameWorkshop.layerFx.param.intensity": {
+  "zh": "强度",
+  "en": "Intensity"
+ },
+ "frameWorkshop.layerFx.param.jitter": {
+  "zh": "抖动",
+  "en": "Jitter"
+ },
+ "frameWorkshop.layerFx.param.length": {
+  "zh": "电弧长度",
+  "en": "Arc length"
+ },
+ "frameWorkshop.layerFx.param.look": {
+  "zh": "风格",
+  "en": "Look"
+ },
+ "frameWorkshop.layerFx.param.marks": {
+  "zh": "颤动标记",
+  "en": "Tremble marks"
+ },
+ "frameWorkshop.layerFx.param.noiseScale": {
+  "zh": "噪点大小",
+  "en": "Noise size"
+ },
+ "frameWorkshop.layerFx.param.originX": {
+  "zh": "起点 X",
+  "en": "Origin X"
+ },
+ "frameWorkshop.layerFx.param.originY": {
+  "zh": "起点 Y",
+  "en": "Origin Y"
+ },
+ "frameWorkshop.layerFx.param.outline": {
+  "zh": "描边",
+  "en": "Outline"
+ },
+ "frameWorkshop.layerFx.param.overshoot": {
+  "zh": "回弹",
+  "en": "Overshoot"
+ },
+ "frameWorkshop.layerFx.param.palette": {
+  "zh": "配色",
+  "en": "Colors"
+ },
+ "frameWorkshop.layerFx.param.pattern": {
+  "zh": "图案",
+  "en": "Pattern"
+ },
+ "frameWorkshop.layerFx.param.pile": {
+  "zh": "堆积",
+  "en": "Pile up"
+ },
+ "frameWorkshop.layerFx.param.puddle": {
+  "zh": "水滩",
+  "en": "Puddle"
+ },
+ "frameWorkshop.layerFx.param.pulses": {
+  "zh": "脉动次数",
+  "en": "Pulses"
+ },
+ "frameWorkshop.layerFx.param.rate": {
+  "zh": "每轮变化次数",
+  "en": "Changes per loop"
+ },
+ "frameWorkshop.layerFx.param.rim": {
+  "zh": "灼热边缘",
+  "en": "Hot rim"
+ },
+ "frameWorkshop.layerFx.param.ripple": {
+  "zh": "波动",
+  "en": "Ripple"
+ },
+ "frameWorkshop.layerFx.param.rounded": {
+  "zh": "圆角",
+  "en": "Rounded corners"
+ },
+ "frameWorkshop.layerFx.param.scatter": {
+  "zh": "散落",
+  "en": "Scatter"
+ },
+ "frameWorkshop.layerFx.param.seed": {
+  "zh": "随机种子",
+  "en": "Seed"
+ },
+ "frameWorkshop.layerFx.param.shake": {
+  "zh": "抖动",
+  "en": "Shake"
+ },
+ "frameWorkshop.layerFx.param.shardSize": {
+  "zh": "碎片大小",
+  "en": "Shard size"
+ },
+ "frameWorkshop.layerFx.param.shift": {
+  "zh": "行偏移",
+  "en": "Row shift"
+ },
+ "frameWorkshop.layerFx.param.slices": {
+  "zh": "切片宽度",
+  "en": "Slice width"
+ },
+ "frameWorkshop.layerFx.param.spacing": {
+  "zh": "扫描线间距",
+  "en": "Line spacing"
+ },
+ "frameWorkshop.layerFx.param.sparkles": {
+  "zh": "星点",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.layerFx.param.speed": {
+  "zh": "速度",
+  "en": "Speed"
+ },
+ "frameWorkshop.layerFx.param.spin": {
+  "zh": "旋转",
+  "en": "Spin"
+ },
+ "frameWorkshop.layerFx.param.split": {
+  "zh": "色彩分离",
+  "en": "Color split"
+ },
+ "frameWorkshop.layerFx.param.spread": {
+  "zh": "延迟扩散",
+  "en": "Delay spread"
+ },
+ "frameWorkshop.layerFx.param.strength": {
+  "zh": "风力",
+  "en": "Wind strength"
+ },
+ "frameWorkshop.layerFx.param.stretch": {
+  "zh": "拉伸",
+  "en": "Stretch"
+ },
+ "frameWorkshop.layerFx.param.sweep": {
+  "zh": "扫光",
+  "en": "Sweep line"
+ },
+ "frameWorkshop.layerFx.param.tint": {
+  "zh": "染色",
+  "en": "Tint"
+ },
+ "frameWorkshop.layerFx.param.trail": {
+  "zh": "拖尾长度",
+  "en": "Trail length"
+ },
+ "frameWorkshop.layerFx.param.turbulence": {
+  "zh": "乱流",
+  "en": "Turbulence"
+ },
+ "frameWorkshop.layerFx.param.variance": {
+  "zh": "速度差异",
+  "en": "Speed variance"
+ },
+ "frameWorkshop.layerFx.param.waviness": {
+  "zh": "波浪程度",
+  "en": "Waviness"
+ },
+ "frameWorkshop.layerFx.param.width": {
+  "zh": "宽度",
+  "en": "Width"
+ },
+ "frameWorkshop.layerFx.param.wireframe": {
+  "zh": "先画轮廓",
+  "en": "Outline first"
+ },
+ "frameWorkshop.layerFx.picker.add": {
+  "zh": "应用到图层",
+  "en": "Apply to layer"
+ },
+ "frameWorkshop.layerFx.picker.addHint": {
+  "zh": "循环类特效默认作用于整段动画，消失和出现类从当前帧开始；挂在图层下方，之后可以调整作用帧范围和参数。",
+  "en": "Looping effects cover the whole layer; vanish and appear start on the current frame. It hangs under the layer; change the frame range and settings afterwards."
+ },
+ "frameWorkshop.layerFx.picker.hint": {
+  "zh": "用你自己的帧实时演示。悬停播放，双击直接应用。",
+  "en": "Shown on your own frames. Hover to play, double-click to apply."
+ },
+ "frameWorkshop.layerFx.picker.replaceTitle": {
+  "zh": "更换图层特效",
+  "en": "Change layer effect"
+ },
+ "frameWorkshop.layerFx.picker.title": {
+  "zh": "添加图层特效",
+  "en": "Apply a layer effect"
+ },
+ "frameWorkshop.layerFx.range": {
+  "zh": "作用帧",
+  "en": "Frames"
+ },
+ "frameWorkshop.layerFx.rangeLabel": {
+  "zh": "第 {{from}}–{{to}} 帧",
+  "en": "Frames {{from}}–{{to}}"
+ },
+ "frameWorkshop.layerFx.reverse": {
+  "zh": "倒放",
+  "en": "Play backwards"
+ },
+ "frameWorkshop.layerFx.reverseHint": {
+  "zh": "消失变成出现",
+  "en": "A vanish becomes an appear"
+ },
+ "frameWorkshop.layerFx.target": {
+  "zh": "应用到",
+  "en": "Apply to"
+ },
+ "frameWorkshop.layerFx.to": {
+  "zh": "结束帧",
+  "en": "End frame"
+ },
+ "frameWorkshop.layerFx.toHere": {
+  "zh": "到当前帧结束",
+  "en": "End here"
+ },
+ "frameWorkshop.loading": {
+  "zh": "正在解码帧…",
+  "en": "Decoding frames…"
+ },
+ "frameWorkshop.onion.hint": {
+  "zh": "暂停时叠加附近的动画帧，前面的帧为红色，后面的帧为蓝色。",
+  "en": "Overlay nearby frames of the animation while paused. Earlier frames are red and later ones are blue."
+ },
+ "frameWorkshop.onion.label": {
+  "zh": "洋葱皮",
+  "en": "Onion skin"
+ },
+ "frameWorkshop.onion.next": {
+  "zh": "后",
+  "en": "After"
+ },
+ "frameWorkshop.onion.previous": {
+  "zh": "前",
+  "en": "Before"
+ },
+ "frameWorkshop.open": {
+  "zh": "游戏工坊",
+  "en": "Game Workshop"
+ },
+ "frameWorkshop.pause": {
+  "zh": "暂停",
+  "en": "Pause"
+ },
+ "frameWorkshop.picker.add": {
+  "zh": "添加为图层",
+  "en": "Add as layer"
+ },
+ "frameWorkshop.picker.addHint": {
+  "zh": "从当前帧开始，跟随所选动画；添加后可在舞台上拖动位置。",
+  "en": "Starts on the current frame and follows the chosen animation. Drag it on the stage afterwards."
+ },
+ "frameWorkshop.picker.categories": {
+  "zh": "分类",
+  "en": "Categories"
+ },
+ "frameWorkshop.picker.hint": {
+  "zh": "悬停播放，单击在右侧预览，双击直接添加。",
+  "en": "Hover to play; click to preview on the right; double-click to add."
+ },
+ "frameWorkshop.picker.replace": {
+  "zh": "换成这个特效",
+  "en": "Use this effect"
+ },
+ "frameWorkshop.picker.replaceHint": {
+  "zh": "保留图层的位置、时机和配色。",
+  "en": "Keeps the layer's position, timing and colours."
+ },
+ "frameWorkshop.picker.replaceTitle": {
+  "zh": "更换特效",
+  "en": "Change effect"
+ },
+ "frameWorkshop.picker.results": {
+  "zh": "找到 {{count}} 个",
+  "en": "{{count}} found"
+ },
+ "frameWorkshop.picker.search": {
+  "zh": "搜索特效",
+  "en": "Search effects"
+ },
+ "frameWorkshop.picker.title": {
+  "zh": "添加特效",
+  "en": "Add an effect"
+ },
+ "frameWorkshop.play": {
+  "zh": "播放",
+  "en": "Play"
+ },
+ "frameWorkshop.redo": {
+  "zh": "重做",
+  "en": "Redo"
+ },
+ "frameWorkshop.references.meowaSkill": {
+  "zh": "Meowa 技能",
+  "en": "Meowa Skill"
+ },
+ "frameWorkshop.references.title": {
+  "zh": "参考项目",
+  "en": "Reference projects"
+ },
+ "frameWorkshop.shortcuts": {
+  "zh": "空格 播放/暂停 · ⌘+滚轮 缩放 · Shift+1 适应 · Shift+0 100% · ⌘Z 撤销",
+  "en": "Space play/pause · ⌘+wheel zoom · Shift+1 fit · Shift+0 100% · ⌘Z undo"
+ },
+ "frameWorkshop.stageBackground.black": {
+  "zh": "黑色",
+  "en": "Black"
+ },
+ "frameWorkshop.stageBackground.checker": {
+  "zh": "透明格子",
+  "en": "Transparent (checker)"
+ },
+ "frameWorkshop.stageBackground.dark": {
+  "zh": "深色",
+  "en": "Dark"
+ },
+ "frameWorkshop.stageBackground.dungeon": {
+  "zh": "地牢（仅预览）",
+  "en": "Dungeon (preview)"
+ },
+ "frameWorkshop.stageBackground.gray": {
+  "zh": "灰色",
+  "en": "Gray"
+ },
+ "frameWorkshop.stageBackground.label": {
+  "zh": "背景",
+  "en": "Backdrop"
+ },
+ "frameWorkshop.stageBackground.light": {
+  "zh": "浅灰",
+  "en": "Light gray"
+ },
+ "frameWorkshop.sword.edit": {
+  "zh": "调整飞剑 / 更换特效",
+  "en": "Change sword / effect"
+ },
+ "frameWorkshop.sword.group.blade": {
+  "zh": "剑身",
+  "en": "Blade"
+ },
+ "frameWorkshop.sword.group.collar": {
+  "zh": "剑格（护手下方衔接件）",
+  "en": "Collar (under the guard)"
+ },
+ "frameWorkshop.sword.group.gem": {
+  "zh": "宝石",
+  "en": "Gem"
+ },
+ "frameWorkshop.sword.group.glow": {
+  "zh": "发光",
+  "en": "Glow"
+ },
+ "frameWorkshop.sword.group.grip": {
+  "zh": "剑柄",
+  "en": "Grip"
+ },
+ "frameWorkshop.sword.group.guard": {
+  "zh": "护手",
+  "en": "Guard"
+ },
+ "frameWorkshop.sword.group.runes": {
+  "zh": "符文（需血槽）",
+  "en": "Runes (need a groove)"
+ },
+ "frameWorkshop.sword.option.channelEnd.point": {
+  "zh": "随剑尖收尖",
+  "en": "Follows the tip"
+ },
+ "frameWorkshop.sword.option.channelEnd.round": {
+  "zh": "圆头",
+  "en": "Round"
+ },
+ "frameWorkshop.sword.option.channelEnd.square": {
+  "zh": "平头",
+  "en": "Flat"
+ },
+ "frameWorkshop.sword.option.collarShape.point": {
+  "zh": "尖角",
+  "en": "Pointed"
+ },
+ "frameWorkshop.sword.option.collarShape.rect": {
+  "zh": "方",
+  "en": "Square"
+ },
+ "frameWorkshop.sword.option.collarShape.taper": {
+  "zh": "收窄",
+  "en": "Narrowing"
+ },
+ "frameWorkshop.sword.option.fuller.channel": {
+  "zh": "血槽",
+  "en": "Groove"
+ },
+ "frameWorkshop.sword.option.fuller.flat": {
+  "zh": "平面",
+  "en": "Flat"
+ },
+ "frameWorkshop.sword.option.fuller.ridge": {
+  "zh": "中脊高光",
+  "en": "Bright ridge"
+ },
+ "frameWorkshop.sword.option.gemShape.diamond": {
+  "zh": "菱形",
+  "en": "Diamond"
+ },
+ "frameWorkshop.sword.option.gemShape.round": {
+  "zh": "圆形",
+  "en": "Round"
+ },
+ "frameWorkshop.sword.option.gemShape.square": {
+  "zh": "方形",
+  "en": "Square"
+ },
+ "frameWorkshop.sword.option.guard.bar": {
+  "zh": "横条",
+  "en": "Crossbar"
+ },
+ "frameWorkshop.sword.option.guard.crescent": {
+  "zh": "月牙",
+  "en": "Crescent"
+ },
+ "frameWorkshop.sword.option.guard.disc": {
+  "zh": "圆盘",
+  "en": "Disc"
+ },
+ "frameWorkshop.sword.option.guard.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.sword.option.guard.ornate": {
+  "zh": "华饰",
+  "en": "Ornate"
+ },
+ "frameWorkshop.sword.option.guard.wings": {
+  "zh": "羽翼",
+  "en": "Wings"
+ },
+ "frameWorkshop.sword.option.pommel.ball": {
+  "zh": "圆球",
+  "en": "Ball"
+ },
+ "frameWorkshop.sword.option.pommel.cap": {
+  "zh": "平顶",
+  "en": "Flat cap"
+ },
+ "frameWorkshop.sword.option.pommel.diamond": {
+  "zh": "菱形",
+  "en": "Diamond"
+ },
+ "frameWorkshop.sword.option.pommel.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.sword.option.pommel.ring": {
+  "zh": "圆环",
+  "en": "Ring"
+ },
+ "frameWorkshop.sword.option.profile.leaf": {
+  "zh": "柳叶",
+  "en": "Leaf"
+ },
+ "frameWorkshop.sword.option.profile.straight": {
+  "zh": "笔直",
+  "en": "Straight"
+ },
+ "frameWorkshop.sword.option.profile.taper": {
+  "zh": "渐窄",
+  "en": "Narrowing"
+ },
+ "frameWorkshop.sword.option.profile.wavy": {
+  "zh": "波纹",
+  "en": "Wavy"
+ },
+ "frameWorkshop.sword.option.runes.dots": {
+  "zh": "光点",
+  "en": "Dots of light"
+ },
+ "frameWorkshop.sword.option.runes.futhark": {
+  "zh": "符文字",
+  "en": "Rune letters"
+ },
+ "frameWorkshop.sword.option.runes.line": {
+  "zh": "光线",
+  "en": "Line of light"
+ },
+ "frameWorkshop.sword.option.runes.none": {
+  "zh": "无",
+  "en": "None"
+ },
+ "frameWorkshop.sword.option.tip.blunt": {
+  "zh": "钝",
+  "en": "Blunt"
+ },
+ "frameWorkshop.sword.option.tip.chisel": {
+  "zh": "斜切",
+  "en": "Angled"
+ },
+ "frameWorkshop.sword.option.tip.long": {
+  "zh": "长尖",
+  "en": "Long point"
+ },
+ "frameWorkshop.sword.option.tip.point": {
+  "zh": "尖",
+  "en": "Point"
+ },
+ "frameWorkshop.sword.param.bevel": {
+  "zh": "刃口亮边",
+  "en": "Bright edge"
+ },
+ "frameWorkshop.sword.param.blade": {
+  "zh": "剑身色",
+  "en": "Blade colour"
+ },
+ "frameWorkshop.sword.param.bladeTone": {
+  "zh": "明暗",
+  "en": "Brightness"
+ },
+ "frameWorkshop.sword.param.bladeWidth": {
+  "zh": "剑身宽",
+  "en": "Blade width"
+ },
+ "frameWorkshop.sword.param.channelEnd": {
+  "zh": "槽尾",
+  "en": "Groove end"
+ },
+ "frameWorkshop.sword.param.channelWidth": {
+  "zh": "槽宽",
+  "en": "Groove width"
+ },
+ "frameWorkshop.sword.param.collarHeight": {
+  "zh": "高度",
+  "en": "Height"
+ },
+ "frameWorkshop.sword.param.collarShape": {
+  "zh": "形状",
+  "en": "Shape"
+ },
+ "frameWorkshop.sword.param.collarWidth": {
+  "zh": "宽度(0无)",
+  "en": "Width (0 none)"
+ },
+ "frameWorkshop.sword.param.discRing": {
+  "zh": "圆盘镂空",
+  "en": "Disc hollow"
+ },
+ "frameWorkshop.sword.param.fade": {
+  "zh": "渐变",
+  "en": "Darken toward guard"
+ },
+ "frameWorkshop.sword.param.fuller": {
+  "zh": "剑脊",
+  "en": "Spine"
+ },
+ "frameWorkshop.sword.param.gem": {
+  "zh": "显示",
+  "en": "Show"
+ },
+ "frameWorkshop.sword.param.gemColor": {
+  "zh": "宝石色",
+  "en": "Gem colour"
+ },
+ "frameWorkshop.sword.param.gemShape": {
+  "zh": "形状",
+  "en": "Shape"
+ },
+ "frameWorkshop.sword.param.gemSize": {
+  "zh": "大小(0自动)",
+  "en": "Size (0 auto)"
+ },
+ "frameWorkshop.sword.param.glow": {
+  "zh": "剑身光",
+  "en": "Blade glow"
+ },
+ "frameWorkshop.sword.param.grip": {
+  "zh": "柄色",
+  "en": "Grip colour"
+ },
+ "frameWorkshop.sword.param.gripLength": {
+  "zh": "柄长",
+  "en": "Grip length"
+ },
+ "frameWorkshop.sword.param.gripWidth": {
+  "zh": "柄宽",
+  "en": "Grip width"
+ },
+ "frameWorkshop.sword.param.guard": {
+  "zh": "样式",
+  "en": "Style"
+ },
+ "frameWorkshop.sword.param.guardCurve": {
+  "zh": "弯曲",
+  "en": "Bend"
+ },
+ "frameWorkshop.sword.param.guardThick": {
+  "zh": "厚度",
+  "en": "Thickness"
+ },
+ "frameWorkshop.sword.param.guardWidth": {
+  "zh": "宽度",
+  "en": "Width"
+ },
+ "frameWorkshop.sword.param.length": {
+  "zh": "总长",
+  "en": "Length"
+ },
+ "frameWorkshop.sword.param.metal": {
+  "zh": "金属色",
+  "en": "Metal colour"
+ },
+ "frameWorkshop.sword.param.outline": {
+  "zh": "描边",
+  "en": "Outline"
+ },
+ "frameWorkshop.sword.param.pommel": {
+  "zh": "柄头",
+  "en": "Pommel"
+ },
+ "frameWorkshop.sword.param.pommelSize": {
+  "zh": "柄头大小",
+  "en": "Pommel size"
+ },
+ "frameWorkshop.sword.param.profile": {
+  "zh": "轮廓",
+  "en": "Outline"
+ },
+ "frameWorkshop.sword.param.rune": {
+  "zh": "符文色",
+  "en": "Rune colour"
+ },
+ "frameWorkshop.sword.param.runeGap": {
+  "zh": "符文间距",
+  "en": "Rune spacing"
+ },
+ "frameWorkshop.sword.param.runeGlow": {
+  "zh": "符文发光",
+  "en": "Rune glow"
+ },
+ "frameWorkshop.sword.param.runeScale": {
+  "zh": "符文大小",
+  "en": "Rune size"
+ },
+ "frameWorkshop.sword.param.runes": {
+  "zh": "符文",
+  "en": "Runes"
+ },
+ "frameWorkshop.sword.param.seed": {
+  "zh": "符文种子",
+  "en": "Rune seed"
+ },
+ "frameWorkshop.sword.param.taper": {
+  "zh": "轮廓强度",
+  "en": "Outline strength"
+ },
+ "frameWorkshop.sword.param.tip": {
+  "zh": "剑尖",
+  "en": "Tip"
+ },
+ "frameWorkshop.sword.param.tipLength": {
+  "zh": "剑尖长",
+  "en": "Tip length"
+ },
+ "frameWorkshop.sword.preset.bamboo": {
+  "zh": "青竹",
+  "en": "Bamboo"
+ },
+ "frameWorkshop.sword.preset.crimson": {
+  "zh": "赤血",
+  "en": "Crimson"
+ },
+ "frameWorkshop.sword.preset.disc": {
+  "zh": "圆盘",
+  "en": "Disc"
+ },
+ "frameWorkshop.sword.preset.dusk": {
+  "zh": "暗刃",
+  "en": "Dusk blade"
+ },
+ "frameWorkshop.sword.preset.frost": {
+  "zh": "寒霜",
+  "en": "Frost"
+ },
+ "frameWorkshop.sword.preset.giant": {
+  "zh": "巨剑",
+  "en": "Giant sword"
+ },
+ "frameWorkshop.sword.preset.gold-rune": {
+  "zh": "金符",
+  "en": "Gold rune"
+ },
+ "frameWorkshop.sword.preset.ring-disc": {
+  "zh": "环盘",
+  "en": "Ring disc"
+ },
+ "frameWorkshop.sword.preset.spirit": {
+  "zh": "灵剑",
+  "en": "Spirit"
+ },
+ "frameWorkshop.sword.preset.sword-10": {
+  "zh": "新剑 10",
+  "en": "Sword 10"
+ },
+ "frameWorkshop.sword.preset.sword-11": {
+  "zh": "新剑 11",
+  "en": "Sword 11"
+ },
+ "frameWorkshop.sword.preset.sword-12": {
+  "zh": "新剑 12",
+  "en": "Sword 12"
+ },
+ "frameWorkshop.sword.preset.sword-13": {
+  "zh": "新剑 13",
+  "en": "Sword 13"
+ },
+ "frameWorkshop.sword.preset.sword-14": {
+  "zh": "新剑 14",
+  "en": "Sword 14"
+ },
+ "frameWorkshop.sword.preset.sword-15": {
+  "zh": "新剑 15",
+  "en": "Sword 15"
+ },
+ "frameWorkshop.sword.preset.sword-16": {
+  "zh": "新剑 16",
+  "en": "Sword 16"
+ },
+ "frameWorkshop.sword.preset.sword-17": {
+  "zh": "新剑 17",
+  "en": "Sword 17"
+ },
+ "frameWorkshop.sword.preset.sword-18": {
+  "zh": "新剑 18",
+  "en": "Sword 18"
+ },
+ "frameWorkshop.sword.preset.sword-19": {
+  "zh": "新剑 19",
+  "en": "Sword 19"
+ },
+ "frameWorkshop.sword.section": {
+  "zh": "飞剑",
+  "en": "Flying sword"
+ },
+ "frameWorkshop.swordPicker.custom": {
+  "zh": "自定义飞剑",
+  "en": "Custom sword"
+ },
+ "frameWorkshop.swordPicker.detail": {
+  "zh": "详细调整",
+  "en": "Adjust in detail"
+ },
+ "frameWorkshop.swordPicker.detailHint": {
+  "zh": "剑身、符文、护手、宝石、剑格、剑柄和发光都可以调整。",
+  "en": "Blade, runes, guard, gem, collar, grip and glow can all be adjusted."
+ },
+ "frameWorkshop.swordPicker.editTitle": {
+  "zh": "调整飞剑",
+  "en": "Change the flying sword"
+ },
+ "frameWorkshop.swordPicker.effects": {
+  "zh": "特效",
+  "en": "Effect"
+ },
+ "frameWorkshop.swordPicker.effectsHint": {
+  "zh": "预览用的是上面选中的飞剑。双击直接添加。",
+  "en": "Previews use the sword above. Double-click to add."
+ },
+ "frameWorkshop.swordPicker.reroll": {
+  "zh": "随机一批",
+  "en": "New batch"
+ },
+ "frameWorkshop.swordPicker.reset": {
+  "zh": "恢复预设",
+  "en": "Back to preset"
+ },
+ "frameWorkshop.swordPicker.swords": {
+  "zh": "飞剑",
+  "en": "Sword"
+ },
+ "frameWorkshop.swordPicker.tab.preset": {
+  "zh": "预制飞剑",
+  "en": "Preset swords"
+ },
+ "frameWorkshop.swordPicker.tab.random": {
+  "zh": "随机飞剑",
+  "en": "Random swords"
+ },
+ "frameWorkshop.swordPicker.title": {
+  "zh": "新建飞剑",
+  "en": "New flying sword"
+ },
+ "frameWorkshop.swordPicker.tuned": {
+  "zh": "已调整",
+  "en": "adjusted"
+ },
+ "frameWorkshop.tab.align": {
+  "zh": "帧对齐",
+  "en": "Frame alignment"
+ },
+ "frameWorkshop.title": {
+  "zh": "游戏工坊",
+  "en": "Game Workshop"
+ },
+ "frameWorkshop.track.dragHint": {
+  "zh": "拖动改变开始时间，会吸附到其它图层的帧边界；单击跳到该时间",
+  "en": "Drag to change when this layer starts; snaps to other layers' frames. Click to jump there."
+ },
+ "frameWorkshop.track.hint": {
+  "zh": "拖动色条调整时间；按住 Alt 滚动滚轮缩放时间",
+  "en": "Drag bars to move; Alt + scroll to zoom time"
+ },
+ "frameWorkshop.track.locked": {
+  "zh": "跟随所属动画图层（请移动或设置那个图层）",
+  "en": "Follows its animation layer (move or loop that layer instead)"
+ },
+ "frameWorkshop.track.loop": {
+  "zh": "循环播放",
+  "en": "Loop"
+ },
+ "frameWorkshop.track.loopOff": {
+  "zh": "只播放一次",
+  "en": "Plays once"
+ },
+ "frameWorkshop.track.loopOn": {
+  "zh": "循环中：一直重复到时间轴结束，再和所有图层一起从头开始",
+  "en": "Looping: repeats until the timeline ends, then restarts with every layer"
+ },
+ "frameWorkshop.track.toggle": {
+  "zh": "轨道视图",
+  "en": "Tracks"
+ },
+ "frameWorkshop.track.toggleHint": {
+  "zh": "把所有图层排在同一条时间轴上，拖动调整先后、设置循环",
+  "en": "Show every layer on a shared timeline to move and loop them"
+ },
+ "frameWorkshop.track.zoom": {
+  "zh": "缩放",
+  "en": "Zoom"
+ },
+ "frameWorkshop.trail.backLayerHint": {
+  "zh": "这一层绘制角色身后的刀光。请在它所属的刀光图层里编辑。",
+  "en": "This layer draws the portions of the trail behind the character. Edit it through its trail."
+ },
+ "frameWorkshop.trail.backName": {
+  "zh": "{{name}}·身后",
+  "en": "{{name}} · back"
+ },
+ "frameWorkshop.trail.changeSkin": {
+  "zh": "更换风格",
+  "en": "Change style"
+ },
+ "frameWorkshop.trail.clearSlot": {
+  "zh": "清除",
+  "en": "Clear"
+ },
+ "frameWorkshop.trail.currentFrame": {
+  "zh": "当前第 {{frame}} 帧",
+  "en": "Current frame: {{frame}}"
+ },
+ "frameWorkshop.trail.dissolve": {
+  "zh": "结束消散时长（毫秒）",
+  "en": "End fade-out (ms)"
+ },
+ "frameWorkshop.trail.editOwner": {
+  "zh": "编辑所属刀光",
+  "en": "Edit the trail"
+ },
+ "frameWorkshop.trail.fade": {
+  "zh": "尾部渐隐",
+  "en": "Tail fade"
+ },
+ "frameWorkshop.trail.flatHint": {
+  "zh": "按屏幕上看到的样子（透视缩短）画关键刀身，关键刀身之间的挥动会在这个水平面上计算。",
+  "en": "Draw each key blade as it looks on screen (foreshortened); the swing between keys is worked out on the plane."
+ },
+ "frameWorkshop.trail.frameDepth": {
+  "zh": "本帧前后",
+  "en": "Depth on this frame"
+ },
+ "frameWorkshop.trail.frameDepth.auto": {
+  "zh": "沿用",
+  "en": "Inherit"
+ },
+ "frameWorkshop.trail.frameDepth.back": {
+  "zh": "身后",
+  "en": "Behind"
+ },
+ "frameWorkshop.trail.frameDepth.front": {
+  "zh": "身前",
+  "en": "In front"
+ },
+ "frameWorkshop.trail.frameDepthHint": {
+  "zh": "从本帧起切换前后，后续帧沿用直到下一次切换。先前生成的粒子保留原有前后位置。",
+  "en": "Starts a depth change on this frame. Later frames inherit it until the next change. Earlier particles keep their side."
+ },
+ "frameWorkshop.trail.glow": {
+  "zh": "外发光",
+  "en": "Glow"
+ },
+ "frameWorkshop.trail.jumpKey": {
+  "zh": "跳到这一帧",
+  "en": "Go to this frame"
+ },
+ "frameWorkshop.trail.keys": {
+  "zh": "关键刀身 {{count}} 个",
+  "en": "Key blades: {{count}}"
+ },
+ "frameWorkshop.trail.layerSide": {
+  "zh": "图层位置",
+  "en": "Layer order"
+ },
+ "frameWorkshop.trail.layerSide.behind": {
+  "zh": "角色后面",
+  "en": "Behind"
+ },
+ "frameWorkshop.trail.layerSide.behindHint": {
+  "zh": "拖尾画在所跟随图层的下面，武器不会被挡住。",
+  "en": "The trail is drawn under the layer it follows, so the weapon stays visible."
+ },
+ "frameWorkshop.trail.layerSide.front": {
+  "zh": "角色前面",
+  "en": "In front"
+ },
+ "frameWorkshop.trail.layerSide.frontHint": {
+  "zh": "拖尾画在所跟随图层的上面。",
+  "en": "The trail is drawn over the layer it follows."
+ },
+ "frameWorkshop.trail.length": {
+  "zh": "拖尾长度（像素）",
+  "en": "Trail length (px)"
+ },
+ "frameWorkshop.trail.moon.belly": {
+  "zh": "鳍身宽度",
+  "en": "Body width"
+ },
+ "frameWorkshop.trail.moon.blend": {
+  "zh": "层间柔和",
+  "en": "Layer softness"
+ },
+ "frameWorkshop.trail.moon.bodyK": {
+  "zh": "鳍身饱满",
+  "en": "Body fullness"
+ },
+ "frameWorkshop.trail.moon.colorJit": {
+  "zh": "分界齿深",
+  "en": "Border tooth depth"
+ },
+ "frameWorkshop.trail.moon.colorPow": {
+  "zh": "外圈偏重",
+  "en": "Bias to the outer edge"
+ },
+ "frameWorkshop.trail.moon.innerRim": {
+  "zh": "内缘包边宽",
+  "en": "Inner edging width"
+ },
+ "frameWorkshop.trail.moon.rim": {
+  "zh": "外缘包边宽",
+  "en": "Outer edging width"
+ },
+ "frameWorkshop.trail.moon.rimPow": {
+  "zh": "包边尾端收细",
+  "en": "Edging taper"
+ },
+ "frameWorkshop.trail.moon.rimTone": {
+  "zh": "外缘包边颜色",
+  "en": "Outer edging colour"
+ },
+ "frameWorkshop.trail.moon.rimTone.body": {
+  "zh": "主体色",
+  "en": "Body"
+ },
+ "frameWorkshop.trail.moon.rimTone.trans": {
+  "zh": "过渡色",
+  "en": "Transition"
+ },
+ "frameWorkshop.trail.moon.rimTone.white": {
+  "zh": "最亮色",
+  "en": "Brightest"
+ },
+ "frameWorkshop.trail.moon.rootPow": {
+  "zh": "根部外扩（越大越贴剑）",
+  "en": "Flare at the blade (higher = closer to it)"
+ },
+ "frameWorkshop.trail.moon.sparkLife": {
+  "zh": "粒子寿命（秒）",
+  "en": "Sparkle life (s)"
+ },
+ "frameWorkshop.trail.moon.sparkSize": {
+  "zh": "粒子大小",
+  "en": "Sparkle size"
+ },
+ "frameWorkshop.trail.moon.sparkSpeed": {
+  "zh": "飘散速度",
+  "en": "Drift speed"
+ },
+ "frameWorkshop.trail.moon.sparkSpread": {
+  "zh": "分布宽度",
+  "en": "Spread"
+ },
+ "frameWorkshop.trail.moon.sparkTwinkle": {
+  "zh": "闪烁",
+  "en": "Twinkle"
+ },
+ "frameWorkshop.trail.moon.sparks": {
+  "zh": "粒子数量",
+  "en": "Sparkle count"
+ },
+ "frameWorkshop.trail.moon.teeth": {
+  "zh": "齿深",
+  "en": "Tooth depth"
+ },
+ "frameWorkshop.trail.moon.teethHarm": {
+  "zh": "谐波叠加",
+  "en": "Second wave"
+ },
+ "frameWorkshop.trail.moon.teethN": {
+  "zh": "齿数",
+  "en": "Teeth"
+ },
+ "frameWorkshop.trail.moon.teethSharp": {
+  "zh": "齿尖锐度",
+  "en": "Tooth sharpness"
+ },
+ "frameWorkshop.trail.moon.tipFade": {
+  "zh": "齿向鳍尖缩小",
+  "en": "Teeth shrink towards the tip"
+ },
+ "frameWorkshop.trail.moon.tipSharp": {
+  "zh": "鳍尖尖锐",
+  "en": "Tip sharpness"
+ },
+ "frameWorkshop.trail.moon.transIn": {
+  "zh": "过渡色长度·内圈",
+  "en": "Transition length, inner"
+ },
+ "frameWorkshop.trail.moon.transOut": {
+  "zh": "过渡色长度·外圈",
+  "en": "Transition length, outer"
+ },
+ "frameWorkshop.trail.moon.whiteIn": {
+  "zh": "亮色长度·内圈",
+  "en": "Bright length, inner"
+ },
+ "frameWorkshop.trail.moon.whiteOut": {
+  "zh": "亮色长度·外圈",
+  "en": "Bright length, outer"
+ },
+ "frameWorkshop.trail.moonGroup.color": {
+  "zh": "分层着色",
+  "en": "Colour layers"
+ },
+ "frameWorkshop.trail.moonGroup.shape": {
+  "zh": "形状",
+  "en": "Shape"
+ },
+ "frameWorkshop.trail.moonGroup.sparks": {
+  "zh": "粒子",
+  "en": "Sparkles"
+ },
+ "frameWorkshop.trail.moonGroup.teeth": {
+  "zh": "锯齿",
+  "en": "Teeth"
+ },
+ "frameWorkshop.trail.moonReset": {
+  "zh": "恢复该特效默认参数",
+  "en": "Reset to the effect's defaults"
+ },
+ "frameWorkshop.trail.opacity": {
+  "zh": "不透明度",
+  "en": "Opacity"
+ },
+ "frameWorkshop.trail.param.accentPalette": {
+  "zh": "粒子配色",
+  "en": "Particle colours"
+ },
+ "frameWorkshop.trail.param.core": {
+  "zh": "高亮内芯",
+  "en": "Hot core"
+ },
+ "frameWorkshop.trail.param.particles": {
+  "zh": "粒子量",
+  "en": "Particles"
+ },
+ "frameWorkshop.trail.param.particles.sim": {
+  "zh": "火星",
+  "en": "Sparks"
+ },
+ "frameWorkshop.trail.param.sparkle": {
+  "zh": "刀尖闪光",
+  "en": "Tip sparkle"
+ },
+ "frameWorkshop.trail.param.streaks": {
+  "zh": "尾缘拉丝",
+  "en": "Streaked edge"
+ },
+ "frameWorkshop.trail.param.streaks.sim": {
+  "zh": "火舌强度",
+  "en": "Flame tongues"
+ },
+ "frameWorkshop.trail.param.tailPalette": {
+  "zh": "尾部配色",
+  "en": "Tail colours"
+ },
+ "frameWorkshop.trail.pixelMode": {
+  "zh": "像素化方式",
+  "en": "Pixelation"
+ },
+ "frameWorkshop.trail.pixelMode.bands": {
+  "zh": "色阶硬边",
+  "en": "Colour steps"
+ },
+ "frameWorkshop.trail.pixelMode.bandsHint": {
+  "zh": "实心像素，靠色阶逐级变暗来渐隐，接近手绘像素特效；外发光只保留几档柔和透明度。",
+  "en": "Solid pixels; fades by stepping down the colour ramp, like hand-made pixel effects. Glow in a few soft steps."
+ },
+ "frameWorkshop.trail.pixelMode.bayer": {
+  "zh": "网格抖动",
+  "en": "Grid dither"
+ },
+ "frameWorkshop.trail.pixelMode.bayerHint": {
+  "zh": "经典 4×4 有序抖动，渐隐处是规则的棋盘格。",
+  "en": "Classic 4×4 ordered dither: a regular checker pattern in the fades."
+ },
+ "frameWorkshop.trail.pixelMode.noise": {
+  "zh": "噪点抖动",
+  "en": "Noise dither"
+ },
+ "frameWorkshop.trail.pixelMode.noiseHint": {
+  "zh": "用随机散布的像素渐隐，没有规则网格感。",
+  "en": "Fades with scattered pixels, no visible pattern."
+ },
+ "frameWorkshop.trail.pixelMode.smooth": {
+  "zh": "平滑半透明",
+  "en": "Smooth"
+ },
+ "frameWorkshop.trail.pixelMode.smoothHint": {
+  "zh": "半透明过渡，适合高清美术。",
+  "en": "Partial transparency, for high-resolution art."
+ },
+ "frameWorkshop.trail.pixelMode.steps": {
+  "zh": "半透明色阶",
+  "en": "Translucent steps"
+ },
+ "frameWorkshop.trail.pixelMode.stepsHint": {
+  "zh": "清晰像素 + 几档半透明（25/50/75/100%），不用抖动镂空。",
+  "en": "Crisp pixels with a few levels of transparency (25 / 50 / 75 / 100%) instead of dither holes."
+ },
+ "frameWorkshop.trail.plane": {
+  "zh": "挥砍维度",
+  "en": "Swing dimension"
+ },
+ "frameWorkshop.trail.plane.flat": {
+  "zh": "3维刀光",
+  "en": "3D slash"
+ },
+ "frameWorkshop.trail.plane.flatHint": {
+  "zh": "刀在倾斜视角下的水平面上横扫：刀尖沿椭圆绕身体一圈",
+  "en": "The blade sweeps on a horizontal plane seen at an angle: the tip runs on an ellipse around the body"
+ },
+ "frameWorkshop.trail.plane.screen": {
+  "zh": "2维刀光",
+  "en": "2D slash"
+ },
+ "frameWorkshop.trail.plane.screenHint": {
+  "zh": "刀在画面平面内转动（劈砍、上挑）",
+  "en": "The blade turns in the picture plane (overhead chops, upward slashes)"
+ },
+ "frameWorkshop.trail.shape": {
+  "zh": "形状",
+  "en": "Shape"
+ },
+ "frameWorkshop.trail.shape.crescent": {
+  "zh": "月牙",
+  "en": "Crescent"
+ },
+ "frameWorkshop.trail.shape.even": {
+  "zh": "均匀",
+  "en": "Even"
+ },
+ "frameWorkshop.trail.shape.head": {
+  "zh": "尾细头粗",
+  "en": "Thin tail"
+ },
+ "frameWorkshop.trail.showGuide": {
+  "zh": "在舞台上显示平面参考",
+  "en": "Show plane on stage"
+ },
+ "frameWorkshop.trail.showGuideHint": {
+  "zh": "刀光位置显示网格圆盘：虚线是远侧半圈（角色后面）。拖圆形手柄调倾斜，拖方形手柄调俯视程度。",
+  "en": "A grid disc on the blade: dashed = far half (behind the character). Drag the round handle to tilt, the square one to change the view from above."
+ },
+ "frameWorkshop.trail.skin.blade": {
+  "zh": "刀光",
+  "en": "Blade"
+ },
+ "frameWorkshop.trail.skin.blaze": {
+  "zh": "不规则火焰",
+  "en": "Wild flame"
+ },
+ "frameWorkshop.trail.skin.bloodMoon": {
+  "zh": "血月斩",
+  "en": "Blood crescent"
+ },
+ "frameWorkshop.trail.skin.claw": {
+  "zh": "爪痕",
+  "en": "Claws"
+ },
+ "frameWorkshop.trail.skin.crimson": {
+  "zh": "血刃",
+  "en": "Crimson cut"
+ },
+ "frameWorkshop.trail.skin.fire": {
+  "zh": "火焰",
+  "en": "Flame"
+ },
+ "frameWorkshop.trail.skin.frostMoon": {
+  "zh": "寒冰斩",
+  "en": "Frost slash"
+ },
+ "frameWorkshop.trail.skin.holy": {
+  "zh": "圣光",
+  "en": "Holy light"
+ },
+ "frameWorkshop.trail.skin.ice": {
+  "zh": "冰霜",
+  "en": "Frost"
+ },
+ "frameWorkshop.trail.skin.lightning": {
+  "zh": "雷电",
+  "en": "Lightning"
+ },
+ "frameWorkshop.trail.skin.magma": {
+  "zh": "熔岩",
+  "en": "Magma"
+ },
+ "frameWorkshop.trail.skin.moon": {
+  "zh": "月牙斩",
+  "en": "Crescent slash"
+ },
+ "frameWorkshop.trail.skin.petal": {
+  "zh": "落樱",
+  "en": "Petals"
+ },
+ "frameWorkshop.trail.skin.poison": {
+  "zh": "毒液",
+  "en": "Poison"
+ },
+ "frameWorkshop.trail.skin.prism": {
+  "zh": "虹光",
+  "en": "Prism"
+ },
+ "frameWorkshop.trail.skin.radiant": {
+  "zh": "光刃",
+  "en": "Radiant blade"
+ },
+ "frameWorkshop.trail.skin.shadow": {
+  "zh": "暗影",
+  "en": "Shadow"
+ },
+ "frameWorkshop.trail.skin.sparkSlash": {
+  "zh": "火花斩",
+  "en": "Spark slash"
+ },
+ "frameWorkshop.trail.skin.starSlash": {
+  "zh": "星辉斩",
+  "en": "Starlight slash"
+ },
+ "frameWorkshop.trail.skin.void": {
+  "zh": "虚空裂隙",
+  "en": "Void rift"
+ },
+ "frameWorkshop.trail.skin.water": {
+  "zh": "水流",
+  "en": "Tide"
+ },
+ "frameWorkshop.trail.skin.wind": {
+  "zh": "疾风",
+  "en": "Gale"
+ },
+ "frameWorkshop.trail.skinLabel": {
+  "zh": "特效",
+  "en": "Effect"
+ },
+ "frameWorkshop.trail.slotFrame": {
+  "zh": "第 {{frame}} 帧",
+  "en": "Frame {{frame}}"
+ },
+ "frameWorkshop.trail.smoothness": {
+  "zh": "平滑度",
+  "en": "Smoothness"
+ },
+ "frameWorkshop.trail.splitDepth": {
+  "zh": "远侧半圈在角色后面",
+  "en": "Far half behind the character"
+ },
+ "frameWorkshop.trail.splitDepthHint": {
+  "zh": "自动生成一个放在角色下面的联动图层，画横扫转到身后的部分",
+  "en": "Adds a linked layer under the character for the part of the sweep that goes behind"
+ },
+ "frameWorkshop.trail.splitHere": {
+  "zh": "从此帧拆分刀光",
+  "en": "Split swing here"
+ },
+ "frameWorkshop.trail.splitHint": {
+  "zh": "上一刀从此帧开始收尾，下一刀沿用此帧刀姿。",
+  "en": "End the first swing here and start a new one from the same blade pose."
+ },
+ "frameWorkshop.trail.splitUnavailable": {
+  "zh": "选中首尾关键刀身之间的一帧即可拆分。",
+  "en": "Select a frame between the first and last blade keys to split the swing."
+ },
+ "frameWorkshop.trail.squash": {
+  "zh": "俯视程度",
+  "en": "View from above"
+ },
+ "frameWorkshop.trail.stepDone": {
+  "zh": "可在其它帧继续加关键刀身（A→B→C…）来约束轨迹；拖端点微调，Delete 删除本帧关键刀身。",
+  "en": "Add more keys on other frames to steer the path (A → B → C …). Drag a key’s ends to adjust; Delete removes the key on this frame."
+ },
+ "frameWorkshop.trail.stepEnd": {
+  "zh": "再切到挥砍的另一帧（. 键下一帧）画第二笔（B），几笔会按帧顺序连成刀光。",
+  "en": "Go to another frame of the swing (. = next frame) and draw the blade again; the strokes join into a trail."
+ },
+ "frameWorkshop.trail.stepStart": {
+  "zh": "切到挥砍的某一帧，在舞台上从刀柄拖到刀尖画出刀身（A）。",
+  "en": "Go to a frame of the swing and drag from the grip to the blade tip."
+ },
+ "frameWorkshop.trail.taper": {
+  "zh": "尾部宽度",
+  "en": "Tail width"
+ },
+ "frameWorkshop.trail.tilt": {
+  "zh": "平面倾斜",
+  "en": "Plane tilt"
+ },
+ "frameWorkshop.trail.turn": {
+  "zh": "挥动方向",
+  "en": "Swing direction"
+ },
+ "frameWorkshop.trail.turn.auto": {
+  "zh": "自动",
+  "en": "Shortest"
+ },
+ "frameWorkshop.trail.turn.ccw": {
+  "zh": "逆时针",
+  "en": "Counter-clockwise"
+ },
+ "frameWorkshop.trail.turn.cw": {
+  "zh": "顺时针",
+  "en": "Clockwise"
+ },
+ "frameWorkshop.trail.width": {
+  "zh": "宽度",
+  "en": "Width"
+ },
+ "frameWorkshop.trailPicker.more": {
+  "zh": "更多设置…添加后在右侧面板调节。",
+  "en": "More settings… adjust them in the side panel after adding."
+ },
+ "frameWorkshop.trailPicker.recommended": {
+  "zh": "推荐",
+  "en": "Recommended"
+ },
+ "frameWorkshop.trailPicker.replaceTitle": {
+  "zh": "更换拖尾特效",
+  "en": "Change the trail effect"
+ },
+ "frameWorkshop.trailPicker.skins": {
+  "zh": "轨迹上的特效",
+  "en": "Effect along the path"
+ },
+ "frameWorkshop.trailPicker.skinsHint": {
+  "zh": "轨迹（关键刀身）只需画一次，上面可以渲染任意一种特效，之后也能随时切换。光刃、火花斩、星辉斩等带发光。爪击、回旋斩等固定特效在「特效 → 近战」里。",
+  "en": "You draw the path (blade keys) once; any of these can be drawn along it, and you can switch later. Radiant, spark and star slashes glow. Fixed pixel attacks (claw swipe, spin slash…) are under Effects → Melee."
+ },
+ "frameWorkshop.trailPicker.title": {
+  "zh": "新建攻击拖尾",
+  "en": "New attack trail"
+ },
+ "frameWorkshop.undo": {
+  "zh": "撤销",
+  "en": "Undo"
+ },
+ "frameWorkshop.view.frames": {
+  "zh": "帧",
+  "en": "Frames"
+ },
+ "frameWorkshop.zoom.fit": {
+  "zh": "适应窗口",
+  "en": "Fit to view"
+ },
+ "frameWorkshop.zoom.in": {
+  "zh": "放大",
+  "en": "Zoom in"
+ },
+ "frameWorkshop.zoom.label": {
+  "zh": "缩放",
+  "en": "Zoom"
+ },
+ "frameWorkshop.zoom.out": {
+  "zh": "缩小",
+  "en": "Zoom out"
+ }
+}

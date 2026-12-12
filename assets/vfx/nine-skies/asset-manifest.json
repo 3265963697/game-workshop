@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [{
+    "id": "nine-skies",
+    "role": "青龙升空单次特效",
+    "path": "sheet.png",
+    "source": "../../../tools/vfx-gen/fx/dragon/nine-skies.js",
+    "provenance": "原创程序化像素绘制，无第三方素材",
+    "technical": {
+      "dimensions": "3456x3200", "frame_size": "288x400",
+      "alpha": true, "anchor": [144, 360], "frames": 96,
+      "duration_ms": 3200, "filtering": "nearest"
+    }
+  }]
+}

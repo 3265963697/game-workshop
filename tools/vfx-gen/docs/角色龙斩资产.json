@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "dragon-slash-act",
+      "role": "角色与靶子演出、剑光及火路（一次性）",
+      "path": "out/z-dragon-slash-act/sheet.png",
+      "status": "delivered",
+      "technical": {
+        "frame_size": [
+          232,
+          168
+        ],
+        "alpha": true,
+        "anchor": [
+          116,
+          140
+        ],
+        "frames": 59,
+        "fps": 24,
+        "filtering": "nearest",
+        "preview_scene": "ground"
+      },
+      "source": {
+        "kind": "procedural",
+        "url_or_tool": "本地 vfx-gen / pixelfx",
+        "license": "底层 pixelfx 及其注明的衍生代码为 MIT，见 LICENSE-pixelfx.txt / NOTICE-pixelfx.md",
+        "prompt_or_source_record": "fx/dragon/z-dragon-slash-act.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true
+      }
+    },
+    {
+      "id": "dragon-slash-ice",
+      "role": "角色与靶子演出、剑光及火路（一次性）",
+      "path": "out/z-dragon-slash-ice/sheet.png",
+      "status": "delivered",
+      "technical": {
+        "frame_size": [
+          232,
+          168
+        ],
+        "alpha": true,
+        "anchor": [
+          116,
+          140
+        ],
+        "frames": 59,
+        "fps": 24,
+        "filtering": "nearest",
+        "preview_scene": "sky"
+      },
+      "source": {
+        "kind": "procedural",
+        "url_or_tool": "本地 vfx-gen / pixelfx",
+        "license": "底层 pixelfx 及其注明的衍生代码为 MIT，见 LICENSE-pixelfx.txt / NOTICE-pixelfx.md",
+        "prompt_or_source_record": "fx/dragon/z-dragon-slash-act.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

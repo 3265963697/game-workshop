@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/ui/pixel-block-transition.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 100, "maxLightPct": 0, "minEdgePx": 0, "maxColors": 1 }
+}

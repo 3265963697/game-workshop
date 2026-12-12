@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "knight-soldier-longsword-right",
+      "role": "Standing idle pose for a side-scrolling medieval knight",
+      "path": "knight-soldier-longsword-right.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "alpha_mode": "binary",
+        "frames": 1,
+        "facing": "right",
+        "anchor": [
+          32,
+          121
+        ],
+        "anchor_rule": "footprint midpoint at the ground edge, in pixels from top left",
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "ai_generated",
+        "provider": "PocketCity",
+        "model": "gpt-image-2.5-sunburst",
+        "original": "generated/knight-soldier-longsword-right-gpt-image-2.5-sunburst-20261208T090534Z-a95e31c9-1.png",
+        "prompt_or_source_record": "generated/knight-soldier-longsword-right-gpt-image-2.5-sunburst-20261208T090534Z-a95e31c9.json",
+        "license": "Subject to applicable PocketCity/model terms; no third-party image used."
+      },
+      "processing": "Binarized the source alpha to remove edge haze. Nearest-neighbor sampling and a limited color palette on the game sprite.",
+      "verification": {
+        "native_scale_reviewed": false,
+        "technical_checks_passed": false,
+        "in_engine_reviewed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/pickups/chest-reward-burst.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 5, "maxLightPct": 0, "minEdgePx": 1, "maxColors": 7 }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "amxha15qdo3m",
+ "name": "黑日反爆 · 裂冠冲击波 · 近侧",
+ "frames": [
+  {
+   "path": "assets/amxha15qdo3m/000.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/001.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/002.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/003.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/004.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/005.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/006.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/007.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/008.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/009.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/010.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/011.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/012.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/013.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/014.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/015.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/016.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/017.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/018.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/019.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/020.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/021.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/022.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/023.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/024.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/025.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/026.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/027.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/028.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/029.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/030.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/031.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/032.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/033.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/034.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  },
+  {
+   "path": "assets/amxha15qdo3m/035.png",
+   "w": 192,
+   "h": 80,
+   "duration": 40
+  }
+ ],
+ "count": 36,
+ "savedAt": "2026-12-10T08:10:02.506Z"
+}

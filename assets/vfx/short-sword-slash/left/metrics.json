@@ -1,0 +1,69 @@
+{
+ "effect": "普通剑斩",
+ "size": [
+  64,
+  64
+ ],
+ "origin": [
+  32,
+  32
+ ],
+ "fps": 50,
+ "frames": 9,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 192,
+  "h": 192
+ },
+ "columns": 3,
+ "rows": 3,
+ "peakFrame": 2,
+ "peakInk": 5.3,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 1,
+ "nearEmptyFrames": 4,
+ "deadTailFrames": 3,
+ "bleed": false,
+ "bounds": {
+  "x": -28,
+  "y": -22,
+  "width": 17,
+  "height": 44
+ },
+ "firstLastInk": [
+  0.66,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 9,
+   "maxLightPct": 0,
+   "minEdgePx": 4,
+   "maxColors": 6
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 5.2979,
+    "frame": 2
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 4,
+    "frame": 5
+   },
+   "maxColors": {
+    "value": 6,
+    "frame": 1
+   }
+  }
+ },
+ "warnings": [
+  "1 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 3 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

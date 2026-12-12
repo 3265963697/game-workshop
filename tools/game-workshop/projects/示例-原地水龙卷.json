@@ -1,0 +1,28 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "示例-原地水龙卷",
+  "layers": [
+    {
+      "id": "water-tornado",
+      "type": "vfxgen",
+      "name": "水龙卷 · 原地循环",
+      "visible": true,
+      "presetId": "vfxgen/water-tornado",
+      "options": {
+        "palette": "water-tornado",
+        "seed": 314,
+        "turns": 2,
+        "direction": "clockwise",
+        "height": 1,
+        "width": 1,
+        "band": 1,
+        "foam": 1,
+        "spray": 1
+      }
+    }
+  ],
+  "activeId": "water-tornado",
+  "canvas": { "w": 224, "h": 208, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 224, "h": 208 }
+}

@@ -1,0 +1,69 @@
+{
+ "effect": "青锋交叉斩",
+ "size": [
+  164,
+  108
+ ],
+ "origin": [
+  44,
+  92
+ ],
+ "fps": 30,
+ "frames": 24,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 656,
+  "h": 648
+ },
+ "columns": 4,
+ "rows": 6,
+ "peakFrame": 10,
+ "peakInk": 6.53,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 2,
+ "nearEmptyFrames": 8,
+ "deadTailFrames": 6,
+ "bleed": false,
+ "bounds": {
+  "x": 7,
+  "y": -81,
+  "width": 100,
+  "height": 74
+ },
+ "firstLastInk": [
+  0.29,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 18,
+   "maxLightPct": 0,
+   "minEdgePx": 10,
+   "maxColors": 16
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 6.5266,
+    "frame": 10
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 11,
+    "frame": 10
+   },
+   "maxColors": {
+    "value": 14,
+    "frame": 9
+   }
+  }
+ },
+ "warnings": [
+  "2 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 6 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

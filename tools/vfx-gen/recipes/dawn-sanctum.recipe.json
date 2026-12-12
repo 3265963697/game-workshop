@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/holy/dawn-sanctum.js",
+  "opts": { "seed": 72, "span": 1, "intensity": 1, "sealSize": 1 },
+  "render": { "fps": 30, "seed": 72, "shake": 0 }
+}

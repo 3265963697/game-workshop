@@ -1,0 +1,40 @@
+{
+ "effect": "Z dragon slash",
+ "size": [
+  208,
+  168
+ ],
+ "origin": [
+  104,
+  96
+ ],
+ "fps": 24,
+ "frames": 30,
+ "scale": 2,
+ "seed": 5,
+ "sheet": {
+  "w": 2080,
+  "h": 2016
+ },
+ "columns": 5,
+ "rows": 6,
+ "peakFrame": 0,
+ "peakInk": 100,
+ "lightPeakFrame": 12,
+ "lightPeakPct": 4.46,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": true,
+ "bounds": {
+  "x": -104,
+  "y": -96,
+  "width": 208,
+  "height": 168
+ },
+ "firstLastInk": [
+  100,
+  100
+ ],
+ "warnings": []
+}

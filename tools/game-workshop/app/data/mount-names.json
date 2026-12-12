@@ -1,0 +1,277 @@
+{
+ "trail/moon": {
+  "name": "月牙斩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/bloodMoon": {
+  "name": "血月斩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/frostMoon": {
+  "name": "寒冰斩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/blaze": {
+  "name": "不规则火焰",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/prism": {
+  "name": "虹光",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/lightning": {
+  "name": "雷电",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/radiant": {
+  "name": "光刃",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/sparkSlash": {
+  "name": "火花斩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/starSlash": {
+  "name": "星辉斩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/blade": {
+  "name": "刀光",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/claw": {
+  "name": "爪痕",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/fire": {
+  "name": "火焰",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/poison": {
+  "name": "毒液",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/ice": {
+  "name": "冰霜",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/wind": {
+  "name": "疾风",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/shadow": {
+  "name": "暗影",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/holy": {
+  "name": "圣光",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/water": {
+  "name": "水流",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/crimson": {
+  "name": "血刃",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/petal": {
+  "name": "落樱",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/magma": {
+  "name": "熔岩",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "trail/void": {
+  "name": "虚空裂隙",
+  "desc": null,
+  "group": "刀光皮肤"
+ },
+ "afterimage/classic": {
+  "name": "经典",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/flame": {
+  "name": "烈焰冲刺",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/frost": {
+  "name": "寒霜回响",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/shadow": {
+  "name": "影分身",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/blink": {
+  "name": "雷光闪现",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/rainbow": {
+  "name": "彩虹",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/hologram": {
+  "name": "全息投影",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/smear": {
+  "name": "速度拖影",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "afterimage/shockwave": {
+  "name": "冲击波",
+  "desc": null,
+  "group": "残影外观"
+ },
+ "layerfx/dissolve": {
+  "name": "溶解",
+  "desc": "沿噪点图案烧蚀消失，边缘带高亮热边。",
+  "group": "消失"
+ },
+ "layerfx/shatter": {
+  "name": "碎裂",
+  "desc": "先出现裂纹，再碎成旋转飞散、受重力下落的碎片。",
+  "group": "消失"
+ },
+ "layerfx/melt": {
+  "name": "融化",
+  "desc": "向下垂落滴淌，化成一滩保留原色的液体。",
+  "group": "消失"
+ },
+ "layerfx/disintegrate": {
+  "name": "风化消散",
+  "desc": "像素从一侧剥离，随风化作尘埃飘散。",
+  "group": "消失"
+ },
+ "layerfx/pixelate-out": {
+  "name": "马赛克消失",
+  "desc": "先变成越来越大的马赛克方块，再逐块弹掉。",
+  "group": "消失"
+ },
+ "layerfx/burn": {
+  "name": "燃烧成灰",
+  "desc": "火线烧过后炭化，随后碎成灰烬并升起火星。",
+  "group": "消失"
+ },
+ "layerfx/beam-out": {
+  "name": "光柱传送",
+  "desc": "竖条被拉向上方，融入光柱后消失。",
+  "group": "消失"
+ },
+ "layerfx/sand-fall": {
+  "name": "沙化坠落",
+  "desc": "像素像沙粒一样垂直落下并堆成沙堆。",
+  "group": "消失"
+ },
+ "layerfx/shrink-pop": {
+  "name": "收缩消失",
+  "desc": "被挤成一道光线，随后闪一下消失。",
+  "group": "消失"
+ },
+ "layerfx/fade-dither": {
+  "name": "抖动淡出",
+  "desc": "用清晰的点阵图案淡出，不产生半透明。",
+  "group": "消失"
+ },
+ "layerfx/materialize": {
+  "name": "扫描显现",
+  "desc": "先勾出轮廓，再由扫描线逐行填充成形。",
+  "group": "出现"
+ },
+ "layerfx/pop-in": {
+  "name": "弹出登场",
+  "desc": "伴随闪光和星点从地面弹出。",
+  "group": "出现"
+ },
+ "layerfx/hit-flash": {
+  "name": "受击闪白",
+  "desc": "以纯色闪烁，并带轻微的击退抖动。",
+  "group": "状态"
+ },
+ "layerfx/shiver": {
+  "name": "颤抖",
+  "desc": "原地发抖，身旁带颤动标记。",
+  "group": "状态"
+ },
+ "layerfx/freeze": {
+  "name": "冰冻",
+  "desc": "冰层逐渐覆盖，结出霜花、冰柱并闪光。",
+  "group": "状态"
+ },
+ "layerfx/petrify": {
+  "name": "石化",
+  "desc": "从一侧开始逐渐变成带裂纹的石像。",
+  "group": "状态"
+ },
+ "layerfx/poison": {
+  "name": "中毒",
+  "desc": "病态的色调脉动，气泡上升、毒液滴落。",
+  "group": "状态"
+ },
+ "layerfx/electrify": {
+  "name": "触电",
+  "desc": "电弧沿轮廓游走，并不时闪现电击。",
+  "group": "状态"
+ },
+ "layerfx/burning": {
+  "name": "着火",
+  "desc": "火焰从上方边缘窜起，并飘出火星。",
+  "group": "状态"
+ },
+ "layerfx/outline-glow": {
+  "name": "描边发光",
+  "desc": "脉动的像素描边，外圈带点阵光晕。",
+  "group": "风格化"
+ },
+ "layerfx/glitch": {
+  "name": "故障干扰",
+  "desc": "间歇出现的行错位、色边和块状错位。",
+  "group": "风格化"
+ },
+ "layerfx/hologram": {
+  "name": "全息投影",
+  "desc": "带色调的透明扫描线，伴随闪烁和扫光。",
+  "group": "风格化"
+ },
+ "layerfx/comet-flame": {
+  "name": "拖尾火焰",
+  "desc": "物体裹着模拟火焰飞行，火焰朝运动反方向拖出，并带火星。",
+  "group": "状态"
+ },
+ "layerfx/glow": {
+  "name": "发光",
+  "desc": "亮部按自身颜色发光，中心过曝更炽热，本体更有体积感。",
+  "group": "风格化"
+ }
+}

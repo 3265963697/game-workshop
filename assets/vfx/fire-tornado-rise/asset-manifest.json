@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "fire-tornado-rise",
+      "role": "一次性火龙卷动画",
+      "path": "sheet.png",
+      "status": "review",
+      "technical": {
+        "dimensions": "1728x1568",
+        "frame_size": "192x196",
+        "alpha": true,
+        "anchor": [96, 168],
+        "frames": 72,
+        "duration_ms": 2400,
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "procedural",
+        "url_or_tool": "../../../tools/vfx-gen/fx/fire/fire-tornado-rise.js",
+        "creator": "游戏工坊；火焰绘制改编自 Pixelfx（Patch、Hugo Duprez）",
+        "created_at": "2026-12-11",
+        "license": "MIT（Pixelfx 绘制代码）；见 ../../../tools/vfx-gen/LICENSE-pixelfx.txt。渲染未使用外部图像素材。",
+        "prompt_or_source_record": "../../../tools/vfx-gen/recipes/fire-tornado-rise.recipe.json"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "effect": "魔刀千刃 · 碎刃归位",
+ "size": [
+  232,
+  320
+ ],
+ "origin": [
+  116,
+  264
+ ],
+ "fps": 30,
+ "frames": 72,
+ "scale": 1,
+ "seed": 7,
+ "sheet": {
+  "w": 2320,
+  "h": 2560
+ },
+ "columns": 10,
+ "rows": 8,
+ "peakFrame": 55,
+ "peakInk": 5.89,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -100,
+  "y": -259,
+  "width": 199,
+  "height": 295
+ },
+ "firstLastInk": [
+  1.21,
+  5.28
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 12,
+   "maxLightPct": 0,
+   "minEdgePx": 3,
+   "maxColors": 24
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 5.8863,
+    "frame": 55
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 5,
+    "frame": 55
+   },
+   "maxColors": {
+    "value": 18,
+    "frame": 21
+   }
+  }
+ },
+ "warnings": []
+}

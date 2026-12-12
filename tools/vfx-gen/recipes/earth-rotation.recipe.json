@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "fx": "fx/earth/earth-rotation.js",
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 72, "maxLightPct": 0, "minEdgePx": 3, "maxColors": 60000 }
+}

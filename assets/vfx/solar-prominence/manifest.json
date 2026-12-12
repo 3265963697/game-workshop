@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "solar-prominence",
+      "role": "Looping solar sphere with intermittent front-facing plasma eruptions",
+      "path": "sheet.png",
+      "frame_table": "sheet.json",
+      "package": "solar-prominence.zip",
+      "status": "delivered",
+      "technical": {
+        "dimensions": "224x224 per frame",
+        "atlas_dimensions": "2688x2688",
+        "alpha": true,
+        "anchor": [112, 112],
+        "frames": 144,
+        "fps": 24,
+        "duration_ms": 6000,
+        "loop": true,
+        "sampling": "point"
+      },
+      "visual_locks": ["fixed sphere center", "granular photosphere", "three surface vents with molten spray and quiet gaps"],
+      "source": {
+        "kind": "authored-procedural",
+        "url_or_tool": "Game Workshop vfx-gen",
+        "created_at": "2026-12-11",
+        "license": "Original project asset; no third-party imagery.",
+        "prompt_or_source_record": "../../../tools/vfx-gen/fx/fire/solar-prominence.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

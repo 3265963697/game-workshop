@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fx": "fx/beast/red-fox-pounce-deepseekv4-1flash.js",
+  "opts": {
+    "seed": 7,
+    "palette": [
+      "#F0A868",
+      "#D57A3C",
+      "#B0551F",
+      "#7E3A16",
+      "#FFF6E4",
+      "#F2E4C8",
+      "#DCC8A5",
+      "#B79E7E",
+      "#7C5545",
+      "#5C3E31",
+      "#402B21",
+      "#2A1A15",
+      "#180C07",
+      "#1F0F0A",
+      "#C9A98C",
+      "#2A1710"
+    ],
+    "reach": 55,
+    "depth": 1,
+    "tailFlex": 1
+  },
+  "render": {
+    "fps": 25,
+    "seed": 7,
+    "shake": 0,
+    "gif": false
+  },
+  "budget": {
+    "maxInkPct": 10,
+    "maxLightPct": 0,
+    "minEdgePx": 5,
+    "maxColors": 18
+  }
+}

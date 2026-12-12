@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "小花 · 微风摆动",
+  "layers": [
+    {
+      "id": "flower-breeze-loop",
+      "type": "vfxgen",
+      "name": "小花 · 微风摆动",
+      "visible": true,
+      "presetId": "vfxgen/flower-breeze-loop",
+      "options": { "palette": "flower-breeze-loop", "seed": 12, "sway": 1 }
+    }
+  ],
+  "activeId": "flower-breeze-loop",
+  "canvas": { "w": 160, "h": 160, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 160, "h": 160 },
+  "savedAt": "2026-12-11T07:57:41.967Z"
+}

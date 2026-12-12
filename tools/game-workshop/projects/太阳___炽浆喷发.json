@@ -1,0 +1,19 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "太阳 · 炽浆喷发",
+  "layers": [
+    {
+      "id": "solar-prominence",
+      "type": "vfxgen",
+      "name": "太阳 · 炽浆喷发",
+      "visible": true,
+      "presetId": "vfxgen/solar-prominence",
+      "options": { "palette": "solar-prominence", "seed": 37, "activity": 1, "corona": 1 }
+    }
+  ],
+  "activeId": "solar-prominence",
+  "canvas": { "w": 224, "h": 224, "ox": 0, "oy": 0, "auto": true },
+  "base": { "w": 224, "h": 224 },
+  "savedAt": "2026-12-11T08:15:17.485Z"
+}

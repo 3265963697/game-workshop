@@ -1,0 +1,66 @@
+{
+ "effect": "水护盾 · 回潮",
+ "size": [
+  128,
+  128
+ ],
+ "origin": [
+  64,
+  64
+ ],
+ "fps": 24,
+ "frames": 48,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 896,
+  "h": 896
+ },
+ "columns": 7,
+ "rows": 7,
+ "peakFrame": 3,
+ "peakInk": 40.73,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -46,
+  "y": -51,
+  "width": 93,
+  "height": 109
+ },
+ "firstLastInk": [
+  40.72,
+  40.72
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 48,
+   "maxLightPct": 0,
+   "minEdgePx": 3,
+   "maxColors": 24
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 40.7349,
+    "frame": 16
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 6,
+    "frame": 35
+   },
+   "maxColors": {
+    "value": 7,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": []
+}

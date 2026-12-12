@@ -1,0 +1,8 @@
+Earth day-map texture: Solar System Scope (based on NASA Blue Marble imagery and other geodata).
+Source: https://www.solarsystemscope.com/textures/
+Original texture: https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg
+Texture licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: projected the day map onto a rotating sphere; added lighting, a thin blue atmosphere and transparent padding.
+
+Land and sea positions were cross-checked against Natural Earth 1:50m land data:
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/

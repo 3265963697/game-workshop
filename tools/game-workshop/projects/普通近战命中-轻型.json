@@ -1,0 +1,32 @@
+{
+  "activeId": "light-melee-hit",
+  "layers": [
+    {
+      "options": {
+        "seed": 1,
+        "palette": "light-melee-hit",
+        "attackAngle": 0
+      },
+      "name": "普通近战命中｜轻型",
+      "id": "light-melee-hit",
+      "presetId": "vfxgen/light-melee-hit",
+      "type": "vfxgen",
+      "visible": true
+    }
+  ],
+  "version": 2,
+  "app": "game-workshop-local",
+  "base": {
+    "h": 48,
+    "w": 48
+  },
+  "canvas": {
+    "h": 48,
+    "auto": true,
+    "ox": 0,
+    "oy": 0,
+    "w": 48
+  },
+  "savedAt": "2026-12-11T03:37:55.6790242Z",
+  "name": "普通近战命中｜轻型"
+}

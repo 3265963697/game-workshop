@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "fx": "fx/earth/meteor-quake.js",
+  "opts": {
+    "seed": 71,
+    "palette": [
+      "#151226",
+      "#282039",
+      "#42304c",
+      "#60405c",
+      "#805263",
+      "#a96f74",
+      "#d69687",
+      "#711d4a",
+      "#b4294a",
+      "#e83d46",
+      "#ff663f",
+      "#ffac53",
+      "#ffda7f",
+      "#fff5db"
+    ],
+    "shakeStrength": 1,
+    "debris": 29,
+    "fractures": 11
+  },
+  "render": {
+    "fps": 30,
+    "seed": 71,
+    "gif": true,
+    "bg": "dark"
+  },
+  "budget": {
+    "maxInkPct": 28,
+    "maxLightPct": 1,
+    "minEdgePx": 4,
+    "maxColors": 3600
+  }
+}

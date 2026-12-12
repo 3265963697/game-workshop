@@ -1,0 +1,110 @@
+{
+ "id": "amxeueec190j",
+ "name": "飞鸟 · 原地振翅",
+ "frames": [
+  {
+   "path": "assets/amxeueec190j/000.png",
+   "w": 54,
+   "h": 46,
+   "duration": 14
+  },
+  {
+   "path": "assets/amxeueec190j/001.png",
+   "w": 54,
+   "h": 46,
+   "duration": 27
+  },
+  {
+   "path": "assets/amxeueec190j/002.png",
+   "w": 54,
+   "h": 46,
+   "duration": 26
+  },
+  {
+   "path": "assets/amxeueec190j/003.png",
+   "w": 54,
+   "h": 46,
+   "duration": 25
+  },
+  {
+   "path": "assets/amxeueec190j/004.png",
+   "w": 54,
+   "h": 46,
+   "duration": 24
+  },
+  {
+   "path": "assets/amxeueec190j/005.png",
+   "w": 54,
+   "h": 46,
+   "duration": 23
+  },
+  {
+   "path": "assets/amxeueec190j/006.png",
+   "w": 54,
+   "h": 46,
+   "duration": 26
+  },
+  {
+   "path": "assets/amxeueec190j/007.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/008.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/009.png",
+   "w": 54,
+   "h": 46,
+   "duration": 27
+  },
+  {
+   "path": "assets/amxeueec190j/010.png",
+   "w": 54,
+   "h": 46,
+   "duration": 27
+  },
+  {
+   "path": "assets/amxeueec190j/011.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/012.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/013.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/014.png",
+   "w": 54,
+   "h": 46,
+   "duration": 28
+  },
+  {
+   "path": "assets/amxeueec190j/015.png",
+   "w": 54,
+   "h": 46,
+   "duration": 29
+  },
+  {
+   "path": "assets/amxeueec190j/016.png",
+   "w": 54,
+   "h": 46,
+   "duration": 14
+  }
+ ],
+ "count": 17,
+ "savedAt": "2026-12-08T15:16:53.916Z"
+}

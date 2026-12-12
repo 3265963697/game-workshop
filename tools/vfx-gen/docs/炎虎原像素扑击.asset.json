@@ -1,0 +1,53 @@
+{
+  "asset": "flame-tiger-reference-pounce",
+  "files": [
+    "../fx/fire/assets/flame-tiger-reference.json",
+    "../fx/fire/flame-tiger-reference-art.js",
+    "../fx/fire/flame-tiger-reference-motion.js",
+    "../fx/fire/flame-tiger-reference-pounce.js",
+    "../recipes/flame-tiger-reference-pounce.recipe.json"
+  ],
+  "source": {
+    "kind": "user-provided-sprite",
+    "name": "download-146x68.png",
+    "workshopAsset": "amxe2n1bbmv3",
+    "sha256": "35e995c3eac6acc25ed0eea1c1a58cd0aeab81114c4dc4ada9417f0a20f7a748"
+  },
+  "license": "User-provided for this local effect; original image license not supplied.",
+  "size": [146, 68],
+  "palette_colors": 32,
+  "transparent": true,
+  "variants": [
+    {
+      "id": "flame-tiger-reference-pounce-no-slash",
+      "files": ["../fx/fire/flame-tiger-reference-pounce-no-slash.js", "../fx/fire/flame-tiger-workshop-landing.js", "../fx/fire/flame-tiger-workshop-art.js", "../fx/fire/assets/flame-tiger-workshop-87x46.json", "../recipes/flame-tiger-reference-pounce-no-slash.recipe.json"],
+      "source": {
+        "kind": "user-provided-sprite",
+        "name": "ChatGPT 图像 2026年12月8日 18_44_56-87x46",
+        "workshopAsset": "amxfu3ul3bv8",
+        "sha256": "eabdfc4a52cd19f56a575037ab376ba8cfe774b9b0329e34af5f9082db7cd732"
+      },
+      "source_size": [87, 46],
+      "render_size": [216, 106],
+      "palette_colors": 24,
+      "license": "Same terms as the base effect.",
+      "change": "Opens with an upright, planted stance, then shifts back and springs into the supplied pounce pose. The pounce key at frame index 17 is a pixel-for-pixel copy of the supplied sprite. The landing starts from that same 87×46 sprite and animates the head pitch, lower jaw, planted front paws and shifting shoulders on its native grid. The blade version informs only the timing of those actions. The variant retains its low flame wave behind the tiger.",
+      "pixel_quality": {
+        "scope": "First 31 frames at 30 fps, from standing through the bite and recovery; measured on transparent 1x source pixels before the atlas is published.",
+        "checks": "Match the approved 87×46 source eye and cheek during the opening. Throughout the checked frames, measure the minimum opaque interior and cap isolated high-contrast texture at 29% overall and 46% within a sampled 24 px square. The blade version uses a different source head.",
+        "regression": "Disable particles and align neighboring frames by integer translation. Check both silhouette and matching coat colors across the junction and through recovery. The previous texture-warp opener fails and leaves no atlas. The landing wave is verified to leave the tiger's pixels untouched."
+      },
+      "technical_checks_passed": true
+    }
+  ],
+  "animation": {
+    "size": [360, 176],
+    "origin": [43, 133],
+    "fps": 30,
+    "frames": 42,
+    "pose_frames_zero_based": [3, 9, 11, 14, 17, 20, 22, 24, 27, 32],
+    "impact_frame": 22,
+    "loop": false
+  },
+  "technical_checks_passed": true
+}

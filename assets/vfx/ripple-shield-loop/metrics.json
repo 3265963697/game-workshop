@@ -1,0 +1,66 @@
+{
+ "effect": "水纹护盾 · 持续循环",
+ "size": [
+  96,
+  96
+ ],
+ "origin": [
+  48,
+  48
+ ],
+ "fps": 30,
+ "frames": 48,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 672,
+  "h": 672
+ },
+ "columns": 7,
+ "rows": 7,
+ "peakFrame": 14,
+ "peakInk": 3.8,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -36,
+  "y": -41,
+  "width": 72,
+  "height": 82
+ },
+ "firstLastInk": [
+  3.29,
+  3.24
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 6,
+   "maxLightPct": 0,
+   "minEdgePx": 7,
+   "maxColors": 6
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 3.7977,
+    "frame": 14
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 7,
+    "frame": 0
+   },
+   "maxColors": {
+    "value": 6,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": []
+}

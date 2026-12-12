@@ -1,0 +1,43 @@
+{
+ "effect": "Dawn Sanctum",
+ "size": [
+  416,
+  336
+ ],
+ "origin": [
+  208,
+  269
+ ],
+ "fps": 30,
+ "frames": 72,
+ "scale": 1,
+ "seed": 72,
+ "sheet": {
+  "w": 3328,
+  "h": 3024
+ },
+ "columns": 8,
+ "rows": 9,
+ "peakFrame": 33,
+ "peakInk": 42.95,
+ "lightPeakFrame": 33,
+ "lightPeakPct": 43.59,
+ "emptyFrames": 2,
+ "nearEmptyFrames": 3,
+ "deadTailFrames": 3,
+ "bleed": false,
+ "bounds": {
+  "x": -199,
+  "y": -258,
+  "width": 398,
+  "height": 324
+ },
+ "firstLastInk": [
+  0,
+  0
+ ],
+ "warnings": [
+  "2 帧完全空白（首尾空帧在播放时会闪一下）",
+  "尾段 3 帧墨量 <0.6%，收尾会显得\"断掉\""
+ ]
+}

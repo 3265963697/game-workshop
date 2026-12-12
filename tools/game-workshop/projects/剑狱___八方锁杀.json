@@ -1,0 +1,22 @@
+{
+  "app": "game-workshop-local",
+  "version": 2,
+  "name": "剑狱 · 八方锁杀",
+  "layers": [{
+    "id": "eightfold-prison",
+    "type": "sword",
+    "presetId": "swords/eightfold-prison",
+    "name": "剑狱 · 八方锁杀",
+    "visible": true,
+    "options": {
+      "swordAppearance": "pixel-vermilion-phoenix",
+      "frameCount": 72, "frameMs": 33, "scale": 1, "flip": false,
+      "angle": 0, "seed": 1, "light": 1, "palette": null,
+      "params": { "scale": 1, "radius": 1, "pull": 1, "delay": 7, "embers": 64 }
+    }
+  }],
+  "activeId": "eightfold-prison",
+  "canvas": null,
+  "base": null,
+  "savedAt": "2026-12-12T09:35:03.537Z"
+}

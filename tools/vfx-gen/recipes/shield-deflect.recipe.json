@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "fx": "fx/impact/shield-deflect.js",
+  "opts": { "shieldAngle": 0 },
+  "render": { "seed": 1, "shake": 0 },
+  "budget": { "maxInkPct": 6, "maxLightPct": 0, "minEdgePx": 2, "maxColors": 5 }
+}

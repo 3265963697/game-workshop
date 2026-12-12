@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>原创特效音效试听 · 游戏工坊</title>
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/audio-review.css">
+  <script type="module" src="/js/audio-review.js"></script>
+</head>
+<body>
+  <main class="review">
+    <header>
+      <a href="/">← 返回游戏工坊</a>
+      <h1>原创特效音效试听</h1>
+      <p>选一个特效，按下播放即可同时看动画、听音效。点击动作时间可以跳到对应画面。</p>
+    </header>
+    <div class="review-grid">
+      <aside class="review-list">
+        <label for="preset">选择原创特效</label>
+        <select id="preset" size="14" disabled></select>
+      </aside>
+      <section class="review-card" aria-label="特效预览">
+        <div class="review-stage"><canvas id="preview" width="320" height="200" aria-label="与音效同步的动画预览"></canvas></div>
+        <div class="review-info">
+          <h2 id="name">正在加载原创特效…</h2>
+          <p id="status" role="status"></p>
+          <audio id="track" controls preload="auto" hidden aria-label="特效混音"></audio>
+          <div class="review-actions">
+            <button id="replay" class="primary" hidden>从头播放</button>
+            <a id="edit" class="ghost" hidden target="_blank" rel="noopener">在工坊打开并编辑</a>
+            <a id="wav" class="ghost" hidden download>下载 WAV</a>
+          </div>
+          <div id="cues" class="review-cues" aria-label="动作定位"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

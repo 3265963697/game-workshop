@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fx": "fx/fire/flame-breath-flame-tiger-keyframe.js",
+  "opts": {
+    "seed": 52,
+    "palette": ["#4b0713", "#720b18", "#94151b", "#b9241b", "#d83b17", "#f05410", "#ff790b",
+      "#ff9f10", "#ffc20e", "#ffde34", "#fff467", "#ffffa2", "#fffecb", "#fffef1"],
+    "intensity": 1, "embers": 1
+  },
+  "render": { "fps": 30, "seed": 52, "gif": true, "bg": "dark" },
+  "budget": { "maxInkPct": 34, "maxLightPct": 1, "minEdgePx": 3, "maxColors": 15 }
+}

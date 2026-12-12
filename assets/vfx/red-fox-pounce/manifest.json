@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "red-fox-pounce",
+      "role": "原创狐狸短扑动作",
+      "path": "sheet.png",
+      "timing": "sheet.json",
+      "status": "final",
+      "technical": {
+        "dimensions": "128x96",
+        "alpha": true,
+        "anchor": [64, 74],
+        "frames": 30,
+        "frame_ms": 40,
+        "duration_ms": 1200,
+        "loop": false,
+        "filtering": "nearest"
+      },
+      "source": {
+        "kind": "original procedural pixel drawing",
+        "url_or_tool": "Repository vfx-gen Painter and renderer",
+        "creator": "Codex",
+        "license": "Original deliverable for this workspace; no third-party source art",
+        "prompt_or_source_record": "../../../tools/vfx-gen/fx/character/red-fox-pounce.js"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true
+      }
+    }
+  ]
+}

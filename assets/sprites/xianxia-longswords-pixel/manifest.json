@@ -1,0 +1,270 @@
+{
+  "name": "Xianxia Longswords - Pixel Art",
+  "sheet": "xianxia-longswords-pixel-sheet.png",
+  "sheet_size_px": [
+    320,
+    288
+  ],
+  "layout": {
+    "columns": 5,
+    "rows": 2,
+    "cell_size_px": [
+      64,
+      144
+    ],
+    "order": "row-major"
+  },
+  "source": {
+    "kind": "AI-generated",
+    "provider": "PocketCity",
+    "model": "gemini-nano-banana-2.1",
+    "date": "2026-12-09",
+    "prompt": "prompt.txt",
+    "image": "source/xianxia-longswords-pixel-gemini-nano-banana-2.1-20261209T091344Z-b573b32f-1.png",
+    "reference": "source/reference.png",
+    "license_status": "Provider terms not verified"
+  },
+  "processing": "Green screen removal, 3:1 pixel grid normalization with flat colors, and slicing to aligned RGBA PNGs.",
+  "assets": [
+    {
+      "id": "frost-moon",
+      "path": "swords/01-frost-moon.png",
+      "sheet_xy": [
+        0,
+        0
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        19,
+        8,
+        46,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1433,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "vermilion-phoenix",
+      "path": "swords/02-vermilion-phoenix.png",
+      "sheet_xy": [
+        64,
+        0
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        17,
+        13,
+        53,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1577,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "tidal-jade",
+      "path": "swords/03-tidal-jade.png",
+      "sheet_xy": [
+        128,
+        0
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        18,
+        8,
+        47,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1437,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "thunder-seal",
+      "path": "swords/04-thunder-seal.png",
+      "sheet_xy": [
+        192,
+        0
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        18,
+        8,
+        46,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1563,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "dark-abyss",
+      "path": "swords/05-dark-abyss.png",
+      "sheet_xy": [
+        256,
+        0
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        19,
+        8,
+        47,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1607,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "white-lotus",
+      "path": "swords/06-white-lotus.png",
+      "sheet_xy": [
+        0,
+        144
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        16,
+        7,
+        50,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1480,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "golden-sun",
+      "path": "swords/07-golden-sun.png",
+      "sheet_xy": [
+        64,
+        144
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        16,
+        5,
+        49,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1424,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "azure-dragon",
+      "path": "swords/08-azure-dragon.png",
+      "sheet_xy": [
+        128,
+        144
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        19,
+        8,
+        48,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1531,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "cloud-crane",
+      "path": "swords/09-cloud-crane.png",
+      "sheet_xy": [
+        192,
+        144
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        18,
+        6,
+        49,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1306,
+      "technical_checks_passed": true
+    },
+    {
+      "id": "star-river",
+      "path": "swords/10-star-river.png",
+      "sheet_xy": [
+        256,
+        144
+      ],
+      "sprite_size_px": [
+        64,
+        144
+      ],
+      "visible_bbox_px": [
+        18,
+        5,
+        47,
+        138
+      ],
+      "anchor_px": [
+        32,
+        138
+      ],
+      "opaque_pixels": 1548,
+      "technical_checks_passed": true
+    }
+  ]
+}

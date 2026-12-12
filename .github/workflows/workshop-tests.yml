@@ -1,0 +1,30 @@
+name: Workshop regression
+
+on:
+  push:
+    paths: ["tools/game-workshop/**", "tools/vfx-gen/**", ".github/workflows/workshop-tests.yml"]
+  pull_request:
+    paths: ["tools/game-workshop/**", "tools/vfx-gen/**", ".github/workflows/workshop-tests.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/game-workshop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: tools/game-workshop/package-lock.json
+      - run: sudo apt-get update
+      - run: sudo apt-get install -y ffmpeg
+      - run: npm ci
+      - run: npx playwright-core install --with-deps chromium
+      - run: npm test
+      - run: npm run test:browser

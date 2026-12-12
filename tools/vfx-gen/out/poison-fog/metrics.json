@@ -1,0 +1,66 @@
+{
+ "effect": "毒雾 · 地面翻涌",
+ "size": [
+  224,
+  144
+ ],
+ "origin": [
+  112,
+  120
+ ],
+ "fps": 30,
+ "frames": 72,
+ "scale": 1,
+ "seed": 7,
+ "sheet": {
+  "w": 1568,
+  "h": 1584
+ },
+ "columns": 7,
+ "rows": 11,
+ "peakFrame": 69,
+ "peakInk": 18.42,
+ "lightPeakFrame": 22,
+ "lightPeakPct": 1.26,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -90,
+  "y": -53,
+  "width": 185,
+  "height": 61
+ },
+ "firstLastInk": [
+  18.09,
+  18.31
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 24,
+   "maxLightPct": 2,
+   "minEdgePx": 3,
+   "maxColors": 160
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 18.4183,
+    "frame": 69
+   },
+   "maxLightPct": {
+    "value": 1.2618,
+    "frame": 22
+   },
+   "minEdgePx": {
+    "value": 16,
+    "frame": 25
+   },
+   "maxColors": {
+    "value": 141,
+    "frame": 46
+   }
+  }
+ },
+ "warnings": []
+}

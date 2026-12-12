@@ -1,0 +1,66 @@
+{
+ "effect": "太阳 · 炽浆喷发",
+ "size": [
+  224,
+  224
+ ],
+ "origin": [
+  112,
+  112
+ ],
+ "fps": 24,
+ "frames": 144,
+ "scale": 1,
+ "seed": 37,
+ "sheet": {
+  "w": 2688,
+  "h": 2688
+ },
+ "columns": 12,
+ "rows": 12,
+ "peakFrame": 23,
+ "peakInk": 38.33,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 0,
+ "nearEmptyFrames": 0,
+ "deadTailFrames": 0,
+ "bleed": false,
+ "bounds": {
+  "x": -79,
+  "y": -84,
+  "width": 160,
+  "height": 161
+ },
+ "firstLastInk": [
+  38.29,
+  38.3
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 57,
+   "maxLightPct": 0,
+   "minEdgePx": 3,
+   "maxColors": 1536
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 38.3311,
+    "frame": 24
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 28,
+    "frame": 22
+   },
+   "maxColors": {
+    "value": 978,
+    "frame": 122
+   }
+  }
+ },
+ "warnings": []
+}

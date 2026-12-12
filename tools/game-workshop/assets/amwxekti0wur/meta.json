@@ -1,0 +1,80 @@
+{
+ "id": "amwxekti0wur",
+ "name": "挥剑角色-合并",
+ "frames": [
+  {
+   "path": "assets/amwxekti0wur/000.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/001.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/002.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/003.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/004.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/005.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/006.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/007.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/008.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/009.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/010.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  },
+  {
+   "path": "assets/amwxekti0wur/011.png",
+   "w": 31,
+   "h": 65,
+   "duration": 42
+  }
+ ],
+ "count": 12,
+ "savedAt": "2026-11-26T10:21:54.672Z"
+}

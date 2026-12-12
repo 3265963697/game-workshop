@@ -1,0 +1,68 @@
+{
+ "effect": "格挡弹开",
+ "size": [
+  40,
+  40
+ ],
+ "origin": [
+  20,
+  20
+ ],
+ "fps": 30,
+ "frames": 6,
+ "scale": 1,
+ "seed": 1,
+ "sheet": {
+  "w": 120,
+  "h": 80
+ },
+ "columns": 3,
+ "rows": 2,
+ "peakFrame": 1,
+ "peakInk": 3.56,
+ "lightPeakFrame": 0,
+ "lightPeakPct": 0,
+ "emptyFrames": 1,
+ "nearEmptyFrames": 1,
+ "deadTailFrames": 2,
+ "bleed": false,
+ "bounds": {
+  "x": -5,
+  "y": -16,
+  "width": 15,
+  "height": 33
+ },
+ "firstLastInk": [
+  1.88,
+  0
+ ],
+ "budget": {
+  "limits": {
+   "maxInkPct": 6,
+   "maxLightPct": 0,
+   "minEdgePx": 2,
+   "maxColors": 5
+  },
+  "measured": {
+   "maxInkPct": {
+    "value": 3.5625,
+    "frame": 1
+   },
+   "maxLightPct": {
+    "value": 0,
+    "frame": 0
+   },
+   "minEdgePx": {
+    "value": 3,
+    "frame": 4
+   },
+   "maxColors": {
+    "value": 5,
+    "frame": 0
+   }
+  }
+ },
+ "warnings": [
+  "1 帧完全空白（首尾空帧在播放时会闪一下）"
+ ]
+}
