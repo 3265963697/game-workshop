@@ -1,75 +1,126 @@
 # 游戏工坊 · Game Workshop
 
-在浏览器里制作 2D 游戏特效。你可以从预设开始调色、改节奏，也可以导入角色动画，在时间轴上叠加残影、拖尾和发光。编辑和渲染都在本机完成，作品可导出为透明序列帧、动图或游戏引擎资源。
+在浏览器里制作 **2D 像素特效和角色动画**。从预设开始调色、改节奏，也可以导入自己的动画，逐帧对齐拖尾、残影和音效。编辑与渲染在本机完成，可导出透明图集、动图、Cocos 和 Godot 资源。
 
-| [火龙卷 · 烈焰升腾](assets/vfx/fire-tornado-rise/) | [水护盾 · 回潮](assets/vfx/tideglass-shield/) | [成就徽章高光](assets/vfx/achievement-badge-shine/) |
-| :---: | :---: | :---: |
-| <img src="assets/vfx/fire-tornado-rise/preview.gif" width="192" alt="火焰旋转上升，火星从顶部散开"> | <img src="assets/vfx/tideglass-shield/preview.gif" width="192" alt="青蓝色水带沿圆形护盾循环翻卷"> | <img src="assets/vfx/achievement-badge-shine/preview.gif" width="192" alt="亮带扫过徽章，边缘闪出星点"> |
+[下载项目](https://github.com/95276657ccc/game-workshop/archive/refs/heads/main.zip) · [快速启动](#快速启动) · [跟着示例做](#跟着示例做) · [导出到游戏](#导出到游戏) · [完整使用说明](tools/game-workshop/docs/使用说明.md)
 
-[快速启动](#快速启动) · [第一个特效](#第一个特效) · [完整使用说明](tools/game-workshop/docs/使用说明.md) · [命令行](#命令行) · [开发与测试](#开发与测试)
+<table>
+<tr>
+<th width="33%">剑狱 · 八方锁杀</th>
+<th width="33%">龙翔九天</th>
+<th width="34%">圣剑裁决-破晓神谕</th>
+</tr>
+<tr>
+<td align="center"><a href="assets/vfx/eightfold-prison/preview.gif"><img src="assets/vfx/eightfold-prison/preview.gif" width="232" alt="八柄飞剑围成剑阵，后撤蓄力，分两批贯穿中心"></a></td>
+<td align="center"><a href="assets/vfx/nine-skies/preview.gif"><img src="assets/vfx/nine-skies/preview.gif" width="168" alt="青龙从云中盘旋而起，昂首吐珠，九道弧光化作星雨"></a></td>
+<td align="center"><a href="assets/vfx/dawn-sanctum/preview.gif"><img src="assets/vfx/dawn-sanctum/preview.gif" width="288" alt="圣剑垂直落下，击碎法印，蓝金色六翼从剑身两侧展开"></a></td>
+</tr>
+<tr>
+<td align="center">更换剑体，调整两击间隔<br><a href="assets/vfx/eightfold-prison/">素材说明</a> · <a href="tools/game-workshop/projects/剑狱___八方锁杀.json">工程</a></td>
+<td align="center">重配鳞片颜色，控制星屑数量<br><a href="assets/vfx/nine-skies/">素材说明</a> · <a href="tools/game-workshop/projects/龙翔九天.json">工程</a></td>
+<td align="center">让落剑、碎裂和钟声对准画面<br><a href="assets/vfx/dawn-sanctum/preview.mp4">有声视频</a> · <a href="tools/game-workshop/projects/圣剑裁决-破晓神谕.json">工程</a></td>
+</tr>
+</table>
+
+三段 GIF 循环展示，工程默认单次播放。启动后点右上角 **「我的作品」**，搜索作品名即可打开，不用另行下载素材。
 
 ## 快速启动
 
-安装 [Node.js](https://nodejs.org/) **24**，与仓库的自动化测试环境保持一致。基础编辑器支持 Node.js 18 及以上版本。日常使用无需运行 `npm install`。
+安装 [Node.js 24](https://nodejs.org/)，[下载 ZIP](https://github.com/95276657ccc/game-workshop/archive/refs/heads/main.zip) 并完整解压。使用编辑器无需运行 `npm install`，制作并导出 PNG 图集也无需安装 FFmpeg。
 
-[下载 ZIP](https://github.com/95276657ccc/game-workshop/archive/refs/heads/main.zip) 并完整解压，或用 Git 获取项目。
+**Windows** 用户双击 [启动游戏工坊.bat](tools/game-workshop/启动游戏工坊.bat)，浏览器会自动打开。使用期间请保留命令行窗口。
+
+**命令行启动** 可在 Windows、macOS 或 Linux 上运行。已有项目时，直接在仓库根目录执行最后一行。
 
 ```sh
 git clone https://github.com/95276657ccc/game-workshop.git
 cd game-workshop
-```
-
-**Windows** 可以直接双击 [启动游戏工坊.bat](tools/game-workshop/启动游戏工坊.bat)，浏览器会自动打开。使用期间请保留命令行窗口。
-
-**手动启动** 时，在仓库根目录运行以下命令。指定 `127.0.0.1` 可将访问范围限定在本机。
-
-```sh
 node tools/game-workshop/server.mjs --host 127.0.0.1 --port 8770
 ```
 
-打开 <http://127.0.0.1:8770/>，按 `Ctrl+C` 停止服务。如果端口被占用，可把命令和地址里的 `8770` 同时换成其他空闲端口。
+打开 <http://127.0.0.1:8770/>。服务只接受本机连接，按 `Ctrl+C` 停止。
 
-> 浏览器草稿按访问地址分别保存。`localhost`、`127.0.0.1` 和不同端口之间不会共享草稿。Windows 脚本遇到占用 8770 且缺少作品同步接口的旧服务时，会尝试使用 8772。更新或换地址前，请先在原窗口保存作品。旧快捷方式请指向上面的启动脚本。
+<details>
+<summary>端口被占用，或换地址后找不到草稿？</summary>
 
-## 第一个特效
+更换端口时，把启动命令和浏览器地址中的 `8770` 一起改成空闲端口。Windows 脚本遇到占用 8770 且缺少作品同步接口的旧服务时，会尝试 8772。
 
-用仓库自带的[水护盾示例](assets/vfx/tideglass-shield/)试一次从编辑到导出的流程，无需准备素材或安装 FFmpeg。
+浏览器按地址保存草稿，`localhost`、`127.0.0.1` 和不同端口的草稿相互独立。换地址或更新前，先在原窗口保存作品。已保存的工程可在同一份工坊的「我的作品」中找到。
 
-1. 打开「我的作品」，找到「水护盾 · 回潮」，点击「打开编辑」。
-2. 选中护盾图层，在右侧调整配色或水珠密度，播放预览，检查循环衔接。
-3. 点击「保存」，选择「另存为」，给自己的版本起名，保留原示例。
-4. 点击「导出」，范围选「整个画布」，再选「序列帧（图集 + JSON）」。
+</details>
 
-导出包包含 PNG 图集、逐帧图片和 JSON 帧表。图集把所有帧排在一张图上，帧表记录每帧的位置和播放时长。接入游戏时请一起保留。原版护盾每帧为 128 × 128 像素，48 帧循环播放 2 秒。
+## 跟着示例做
 
-### 按用途选择导出格式
+### 给圣剑落地配音
 
-| 用途 | 推荐格式 | 使用提示 |
+![破晓神谕编辑器实拍，左侧是图层，中间是第 38 帧，右侧列出音效触发点，底部帧条用音符标记声音](tools/game-workshop/docs/readme/dawn.png)
+
+1. 在「我的作品」搜索 **破晓神谕**，点「打开编辑」。点击底部帧条上的缩略图，观察落剑和展翼的先后顺序。
+2. 点底栏「编辑音效」。右侧列出 8 个触发点。点击「圣剑落地」旁的 **第 27 帧 · 867 ms**，画面会跳到命中瞬间。
+3. 对比下一帧的「重击落地」。展开它的「调整片段」，把音量设为 0，再点「试听整段」，听听少了这一层重击的区别。也可以调整毫秒偏移，让声音提前或延后。
+4. 点「保存」，填写新名称并「另存为」。再选「导出 → 导出选中图层 → 序列帧（图集 + JSON）」，点击下载生成的 ZIP。
+
+这个示例共 **72 帧、2.4 秒**。解压后用 `sheet.png` 和 `sheet.json` 播放动画，配套的 `sfx.wav` 从第一帧开始播放。`sfx.json` 记录各个声音的触发时刻，方便在引擎里分开控制。
+
+### 调整剑阵的两次命中
+
+打开 **剑狱 · 八方锁杀**，选中飞剑图层。原工程的两次命中在第 **43** 和 **50** 帧。把右侧「两击间隔（帧）」从 7 调到 6，重新播放，观察第二批飞剑何时穿过中心。
+
+点「更换剑体外观」可以换一套剑身。贴图剑保留 PNG 原色，切换配色只改变剑气、牵丝和火星。示例使用的[朱雀贴图](assets/sprites/xianxia-longswords-pixel/manifest.json)尚未核实供应方授权，商用前请确认条款或换成自己的贴图。
+
+<details>
+<summary>查看剑体外观、围阵半径和两击间隔的设置位置</summary>
+
+![剑狱第 29 帧，右侧显示围阵半径、蓄力后撤、两击间隔和朱雀剑体外观](tools/game-workshop/docs/readme/sword.png)
+
+</details>
+
+### 给青龙换色，调整星雨疏密
+
+打开 **龙翔九天**，在右侧「配色板」选一组新颜色，再展开「编辑色阶」微调单个颜色。保持随机种子不变，把「星屑数量」从 72 降到 24，播放后半段对比星雨疏密。调低「须鬃摆幅」还能让长须的摆动更轻。
+
+<details>
+<summary>查看青龙的配色板和生成参数</summary>
+
+![龙翔九天第 54 帧，右侧显示配色板、随机种子、辉光强度、须鬃摆幅与星屑数量](tools/game-workshop/docs/readme/dragon.png)
+
+</details>
+
+## 用自己的素材制作动画
+
+| 想做什么 | 在工坊里怎么操作 |
+| --- | --- |
+| 把插画做成像素角色 | 「图片转像素」中粘贴图片，框选主体，选择「精细」或「复古」。打开网格检查边缘，点色板替换同色像素，再「加入工坊图层」。 |
+| 给角色动作加拖尾 | 「导入动画」载入 PNG 序列、GIF、动图 WebP、APNG 或视频。在「攻击拖尾」选择外观并应用，至少在两帧中标注刀柄 A 和刀尖 B，工坊会连接轨迹。 |
+| 对齐角色和特效 | 开启「洋葱皮」对照相邻帧，切到「轨道视图」查看各图层的生效范围。点轨道上的一格即可同时切换图层和帧。 |
+| 组合已有作品 | 从「我的作品」选「添加到当前工程」，把已有作品叠到当前画布。拖动图层对齐位置，导出前检查是否有内容超出画布。 |
+| 复用调好的参数 | 点「存为预设」保存当前效果。需要跨设备继续编辑时，从「保存」导出 `.gwork`，在另一台电脑的同版本工坊里选「我的作品 → 导入工程包」。 |
+
+## 导出到游戏
+
+「导出整个画布」合成所有可见图层。「导出选中图层」只保留目标图层和附加效果。多图层整画布暂不混音，需要音效时可单独导出带声音的图层。
+
+| 目标 | 导出选项 | 使用提示 |
 | --- | --- | --- |
-| 在游戏中播放 | PNG 图集 + JSON | 需要单独处理某一帧时可用包内的逐帧 PNG |
-| 在聊天或文档中展示 | GIF 或动图 WebP | 需要 [FFmpeg](https://ffmpeg.org/download.html)，安装后确认终端能运行 `ffmpeg -version` |
-| 接入 Cocos Creator | Cocos | 包含图集、`.plist` 和 TypeScript 播放组件 |
-| 接入 Godot | Godot 烘焙帧或代码驱动包 | 要保留画布裁剪时选烘焙帧。代码驱动包适用于支持该模式的特效 |
+| 通用 2D 引擎 | 序列帧（图集 + JSON） | 按帧表读取位置、时长和锚点。保留半透明辉光时优先用 PNG。 |
+| 逐帧后期处理 | 拆分为图片 | 每帧一张透明 PNG，方便在其他编辑器中修改。 |
+| Cocos Creator | Cocos | 包含图集、`.plist` 和 TypeScript 播放组件。将 `frames.json` 拖进组件的 **Timing** 槽。 |
+| Godot | 烘焙帧或代码驱动包 | 本页三个示例都选「Godot（烘焙帧）」。支持代码驱动的预设还可导出可运行工程。 |
+| 分享预览 | GIF 或动图 WebP | 需安装 [FFmpeg](https://ffmpeg.org/download.html) 并加入 PATH。动图无声，音频可在「图层音效」中单独下载。 |
 
-「整个画布」合成所有可见图层。「选中图层」只导出目标图层及附加效果。带音效的工坊原创特效可单独下载 WAV，多图层整画布导出暂不混音。更多示例见 [特效素材库](assets/vfx/) 和 [角色素材库](assets/sprites/)。
-
-### 保存与备份
-
-- **继续编辑**　「保存」将工程写入 [projects/](tools/game-workshop/projects/)。在「我的作品 → 历史」中可以打开最近 10 次覆盖前的副本。
-- **换机或分享**　在「保存」窗口选择「导出工程包」，再到相同版本的工坊中选择「我的作品 → 导入工程包」，载入 `.gwork` 文件。
-- **提交代码前**　检查 `git status`。示例和个人作品共用工程目录，请确认要公开的文件。历史版本和渲染缓存由 Git 忽略。[存档与备份说明](tools/game-workshop/docs/使用说明.md#6-工程存取)
+**工程与备份**　工程保存在 [projects/](tools/game-workshop/projects/)，「我的作品 → 历史」可打开最近 10 次覆盖前的副本。示例、个人作品和部分导出文件共用这个目录，提交代码前请检查 `git status`。[查看存档与备份说明](tools/game-workshop/docs/使用说明.md#6-工程存取)
 
 ## 命令行
 
-批量制作素材时，可以直接调用 CLI，无需启动网页服务。下面的命令从仓库根目录查找冰霜新星、查看参数，再渲染一份带 Godot 示例的图集。
+无需启动网页服务。在仓库根目录查找「剑狱」、查看参数，再生成图集。
 
 ```sh
-node tools/game-workshop/cli.cjs list frost-nova
-node tools/game-workshop/cli.cjs inspect ice/frost-nova
-node tools/game-workshop/cli.cjs render ice/frost-nova --out ./frost-nova --godot
+node tools/game-workshop/cli.cjs list eightfold-prison
+node tools/game-workshop/cli.cjs inspect swords/eightfold-prison
+node tools/game-workshop/cli.cjs render swords/eightfold-prison --out ./sword-demo
 ```
 
-输出目录中会生成 `sheet.png`、`sheet.json` 和 `godot.zip`。解压后可用 Godot 4.4 或更高版本打开 `project.godot`。重复渲染会覆盖同名文件，请为不同版本指定不同的 `--out` 目录。
+输出目录包含 `sheet.png` 和 `sheet.json`。这条命令使用预设默认参数，网页示例另配了朱雀贴图和 72 帧时间轴。重复渲染会覆盖同名文件，请为不同版本指定不同目录。
 
 - 给已有动画添加效果，参考 [CLI 的 apply 示例](tools/game-workshop/README.md#apply-effects-to-sprite-frames)。CLI 直接读取单个图片文件需要 Python 3 和 Pillow，读取视频需要 `ffmpeg` 和 `ffprobe`。
 - 要设计新的形状或运动轨迹，参考 [自定义特效生成器指南](tools/vfx-gen/docs/需求到特效.md)。
